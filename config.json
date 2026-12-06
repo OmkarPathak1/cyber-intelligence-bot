@@ -1,0 +1,210 @@
+{
+  "keywords": {
+    "Vulnerability": [
+      "CVE",
+      "zero-day",
+      "0-day",
+      "RCE",
+      "authentication bypass",
+      "actively exploited",
+      "CISA KEV",
+      "privilege escalation"
+    ],
+    "Breach": [
+      "data breach",
+      "data leak",
+      "ransomware",
+      "cyberattack",
+      "supply chain attack",
+      "credential theft"
+    ],
+    "ThreatIntel": [
+      "APT",
+      "malware",
+      "botnet",
+      "infostealer",
+      "C2",
+      "phishing",
+      "threat actor",
+      "backdoor"
+    ],
+    "SOC": [
+      "SIEM",
+      "EDR",
+      "XDR",
+      "KQL",
+      "ES|QL",
+      "Sigma rules",
+      "threat hunting",
+      "detection engineering",
+      "MITRE ATT&CK"
+    ],
+    "Vendors": [
+      "Microsoft",
+      "Entra ID",
+      "Elastic",
+      "Sentinel",
+      "Fortinet",
+      "Cisco",
+      "Palo Alto",
+      "CrowdStrike",
+      "Darktrace",
+      "Ivanti"
+    ],
+    "India": [
+      "CERT-In",
+      "India cyberattack",
+      "Indian data breach",
+      "banking fraud",
+      "UPI fraud"
+    ]
+  },
+  "google_queries": [
+    "cybersecurity zero-day actively exploited",
+    "cybersecurity data breach ransomware",
+    "India cybersecurity CERT-In",
+    "SIEM detection engineering threat hunting",
+    "CERT-In security advisory",
+    "NIST NVD vulnerability CVE",
+    "DSCI India cybersecurity"
+  ],
+  "feeds": [
+    [
+      "BleepingComputer",
+      "https://www.bleepingcomputer.com/feed/",
+      true
+    ],
+    [
+      "The Hacker News",
+      "https://thehackernews.com/feeds/posts/default",
+      true
+    ],
+    [
+      "SecurityWeek",
+      "https://www.securityweek.com/feed/",
+      true
+    ],
+    [
+      "Dark Reading",
+      "https://www.darkreading.com/rss.xml",
+      false
+    ],
+    [
+      "KrebsOnSecurity",
+      "https://krebsonsecurity.com/feed/",
+      true
+    ],
+    [
+      "The Record",
+      "https://therecord.media/feed",
+      false
+    ],
+    [
+      "CISA",
+      "https://www.cisa.gov/cybersecurity-advisories/alerts.xml",
+      true
+    ],
+    [
+      "CVEFeed",
+      "https://cvefeed.io/rssfeed/severity/high.xml",
+      true
+    ],
+    [
+      "ZDI",
+      "https://www.zerodayinitiative.com/rss/published/",
+      true
+    ],
+    [
+      "MSRC",
+      "https://msrc.microsoft.com/blog/feed/",
+      true
+    ],
+    [
+      "Project Zero",
+      "https://googleprojectzero.blogspot.com/feeds/posts/default",
+      true
+    ],
+    [
+      "Microsoft Security",
+      "https://www.microsoft.com/en-us/security/blog/feed/",
+      true
+    ],
+    [
+      "Unit 42",
+      "https://unit42.paloaltonetworks.com/feed/",
+      true
+    ],
+    [
+      "Cisco Talos",
+      "https://blog.talosintelligence.com/rss/",
+      true
+    ],
+    [
+      "Securelist",
+      "https://securelist.com/feed/",
+      true
+    ],
+    [
+      "CrowdStrike",
+      "https://www.crowdstrike.com/en-us/blog/feed/",
+      false
+    ],
+    [
+      "Google Threat Intelligence",
+      "https://cloud.google.com/blog/topics/threat-intelligence/rss/",
+      true
+    ],
+    [
+      "Elastic Security Labs",
+      "https://www.elastic.co/security-labs/rss/feed.xml",
+      true
+    ],
+    [
+      "Splunk",
+      "https://www.splunk.com/en_us/blog/security.rss",
+      false
+    ],
+    [
+      "Red Canary",
+      "https://redcanary.com/feed/",
+      true
+    ],
+    [
+      "DFIR Report",
+      "https://thedfirreport.com/feed/",
+      true
+    ],
+    [
+      "SANS ISC",
+      "https://isc.sans.edu/rssfeed.xml",
+      true
+    ],
+    [
+      "Huntress",
+      "https://www.huntress.com/blog/rss.xml",
+      true
+    ],
+    [
+      "PortSwigger",
+      "https://portswigger.net/research/rss",
+      true
+    ],
+    [
+      "Check Point",
+      "https://research.checkpoint.com/feed/",
+      true
+    ],
+    [
+      "Trail of Bits",
+      "https://blog.trailofbits.com/feed/",
+      true
+    ],
+    [
+      "Rapid7",
+      "https://www.rapid7.com/blog/rss/",
+      false
+    ]
+  ],
+  "exclude": [],
+  "max_posts": 25
+}
