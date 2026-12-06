@@ -49,7 +49,32 @@
     "e48d2b968c090fedfc0cc2aae37e8f05d0d2100814050e31993811942a1443bf": "2026-12-06T10:16:46.016859+00:00",
     "6eea62001df21cd4ee35ba8ce33dddfd0c8abb49dca9aaf086cc7ad400b5bd76": "2026-12-06T10:16:46.016859+00:00",
     "dc6c0bc0d480b26c0b943c9ee1cc9ad2bad26581c938287ec4d6f2e986552672": "2026-12-06T10:16:46.016859+00:00",
-    "e399ddf28875a4c4f3be3947b3b70eb981666dbecdf9d25bae69a0785df4c036": "2026-12-06T10:16:46.016859+00:00"
+    "e399ddf28875a4c4f3be3947b3b70eb981666dbecdf9d25bae69a0785df4c036": "2026-12-06T10:16:46.016859+00:00",
+    "a78b3427b4b3fef1364d6f0e417f3820e7508f23c46b2af4e3d9a835e6313046": "2026-12-06T11:44:01.577148+00:00",
+    "249796040bf5cc32ba79c9bc65c9069bcc9a57d88ef5afa318b46812df202870": "2026-12-06T11:44:01.577148+00:00",
+    "4d6752de58a46c4544adc8049d108613bda513af796ea0c97b0f7cbee0f00929": "2026-12-06T11:44:01.577148+00:00",
+    "709837f7147839bb1b38a2d3ebfd6ce21720ba05e4e446934ce258ee71783142": "2026-12-06T11:44:01.577148+00:00",
+    "3053a064e3da2d36489f56768465a7a1321a1186e511084509fadeda688e411c": "2026-12-06T11:44:01.577148+00:00",
+    "353bb144dca0e4793f207f8f68d7561016a8013a964c570f208c6f53a06c362e": "2026-12-06T11:44:01.577148+00:00",
+    "ae222cd99fc68e817d1b123d189432a093e5b736aede6c20ea7accc134cdc463": "2026-12-06T11:44:01.577148+00:00",
+    "2d44705ebb8a0bcfaa1f1a23ab212ad8056966a58d2155e65c57e20682946145": "2026-12-06T11:44:01.577148+00:00",
+    "d896f99dd4cbb0db38706fba881e75ce52103181ba4972c3c6aeb59be457dc7d": "2026-12-06T11:44:01.577148+00:00",
+    "a47ec748191d0185ff7d31559c62ca2d2b51d64eaf60cf5b9245863060e3afb3": "2026-12-06T11:44:01.577148+00:00",
+    "8f5b64bde9d6aee9420f77f4e169547d2eef2de0b7a6012584f07c2a08b536d1": "2026-12-06T11:44:01.577148+00:00",
+    "c305945e63d81f28da4a31f64c838e2cd2f6b7f0aecef83735d7b945f56433c0": "2026-12-06T11:44:01.577148+00:00",
+    "1a7c66caa54029a84ed7f1cc8e5a32ee839b49bbbe69959f282c4616ca61abdd": "2026-12-06T11:44:01.577148+00:00",
+    "aed08a179ce440aa9683a516983a2f48e505716bede0ff91fb799b1fe284ea61": "2026-12-06T11:44:01.577148+00:00",
+    "607845bcbdd1bbdbf437696f0b40c1d41bf1767467a9ab3ae8c5d690bd47beb2": "2026-12-06T11:44:01.577148+00:00",
+    "186c742f480e5646d14baf962c9d2d7f9eb2a71ccdc80104e61a1acd4737684c": "2026-12-06T11:44:01.577148+00:00",
+    "9a2124922fa9e8e4c95e5057236d91182265ec88b74d55a7189ea402aff01065": "2026-12-06T11:44:01.577148+00:00",
+    "2a061ab754e9d6561c25be3d6b07f797278a3291510c8833def2a0478a21eb4e": "2026-12-06T11:44:01.577148+00:00",
+    "73cedc03e63019965669b96910df83f90299a2937bd722561fb3824efe0da94c": "2026-12-06T11:44:01.577148+00:00",
+    "1a4371454a0dc7216b2005e3c6348607916686e5c079e4c492ee4ffcad7c2554": "2026-12-06T11:44:01.577148+00:00",
+    "033c4846d81a1b377099840acae3aed40eb9e7c4798ffbee8ed4c897881b6cd8": "2026-12-06T11:44:01.577148+00:00",
+    "3a4ff5825a6944f9020f3cd2442dbfb8ea67270d81a140f27f13641ff0923b6d": "2026-12-06T11:44:01.577148+00:00",
+    "8e2cb5189b57715deffc00163a59856644c8f3999e115100e5e08e0638b7f353": "2026-12-06T11:44:01.577148+00:00",
+    "a066315a1fbb61b8ff5190d0edf00bd2b5381582ad156994d4f63bf12848bfe7": "2026-12-06T11:44:01.577148+00:00",
+    "ce117e8f366490be48dc4c4f6f2f773d0b759b6b6c070e1d293a5059ff6a597e": "2026-12-06T11:44:01.577148+00:00"
   },
   "history": [
     {
@@ -603,6 +628,281 @@
         "Vendors"
       ],
       "delivered": "2026-12-06T10:16:46.016859+00:00"
+    },
+    {
+      "id": "a78b3427b4b3fef1364d6f0e417f3820e7508f23c46b2af4e3d9a835e6313046",
+      "title": "CERT-In issues critical advisory, urges organisations to prepare for quantum-safe encryption - ET Enterprise AI",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUjU3S3BJNjN6cl9oZC1wQVBnYk9hb0JRQTF0djR2WnRQWTJ3ZUFuVmVrQXBZNHdXMk1QMWFKWmRkUFVRYnZHelY5bE9YVHdOXzdfLVpZaS1ORTBQWlZTd2ZOemNlRWhYYl9NVGtLXzRIeUw2S2FGZ0IwMzc4OS11aUlZSDBDZGF2ckhVV0gzdEg2eFZhbmlFY20zc1U0MFRIUGFBZjFWSXk1cXZTSHFvNl9Oc09iZGo1RkRkdnZwYXU3NDJ5bWg5SDlpNlhFTmZxM21uOF9QZk45a0dkRFJKeDI5ODMyMlJpQWZqdzJrVmk2VFBmVlFiZk5CYjZNd9IB_gFBVV95cUxQUjU3S3BJNjN6cl9oZC1wQVBnYk9hb0JRQTF0djR2WnRQWTJ3ZUFuVmVrQXBZNHdXMk1QMWFKWmRkUFVRYnZHelY5bE9YVHdOXzdfLVpZaS1ORTBQWlZTd2ZOemNlRWhYYl9NVGtLXzRIeUw2S2FGZ0IwMzc4OS11aUlZSDBDZGF2ckhVV0gzdEg2eFZhbmlFY20zc1U0MFRIUGFBZjFWSXk1cXZTSHFvNl9Oc09iZGo1RkRkdnZwYXU3NDJ5bWg5SDlpNlhFTmZxM21uOF9QZk45a0dkRFJKeDI5ODMyMlJpQWZqdzJrVmk2VFBmVlFiZk5CYjZNdw?oc=5",
+      "source": "Google News: India cybersecurity CERT-In",
+      "published": "2026-12-06T08:19:48+00:00",
+      "tags": [
+        "India"
+      ],
+      "delivered": "2026-12-06T11:44:01.577148+00:00"
+    },
+    {
+      "id": "249796040bf5cc32ba79c9bc65c9069bcc9a57d88ef5afa318b46812df202870",
+      "title": "DoorDash Hit by AI-Enabled Cyberattack as Hackers Access Customer Data; Company Says It 'Shut Down' Unauthorized Access - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNQkFNd1BfcHNvNEZoVGEzWUlnZjR4bmJxX3A2T1YxTHN4dTN5NmJZcl9kZmJOdDBfWHF6Z3Q1bGpTaVI2ZzlFZEpnLXgyZ2dHWnRBWHBnTlhlOWRUVVBjNU94WEFzeG9DLVBYTXhHQ2VxZVU0bW94OFNkRngwbEFSblRVcG5BUXJpVk1ndzFMSFNueDREamwta2dWY2UtejAwSW1Yb1dob28ybFZRRHprM29MRnRNSDVRV3p6d3VpcWR5bkpPSUxLTjY5LU9xMDBBdFBDNC1FZmw0SWc2V2xCU2VoNE1YWGotNGF3WnV3NXhydUdKM01vRWJVbnRUSzhRY2c?oc=5",
+      "source": "Google News: cybersecurity data breach ransomware",
+      "published": "2026-12-04T19:55:22+00:00",
+      "tags": [
+        "Breach"
+      ],
+      "delivered": "2026-12-06T11:44:01.577148+00:00"
+    },
+    {
+      "id": "4d6752de58a46c4544adc8049d108613bda513af796ea0c97b0f7cbee0f00929",
+      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+      "source": "BleepingComputer",
+      "published": "2026-12-04T19:18:19+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-06T11:44:01.577148+00:00"
+    },
+    {
+      "id": "709837f7147839bb1b38a2d3ebfd6ce21720ba05e4e446934ce258ee71783142",
+      "title": "OpenMage Zero-Day Lets Attackers Install Web Shell - Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE81d1VyN204cHhYZmZYcWRfdzlOeVliaTZMbTZnR1RyQUlkM0F2c2JJWjNDVW9RZFpnMGUyWU0xVTM3WDI3Zl93bm5XN0o2Z3lJRzd4bmkwMDZLOW1SSTB5clpjdEZxZjRJcjU1bzRpdlNQTm5Ic2k0RXM1c3RtUQ?oc=5",
+      "source": "Google News: cybersecurity zero-day actively exploited",
+      "published": "2026-12-04T19:12:00+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-06T11:44:01.577148+00:00"
+    },
+    {
+      "id": "3053a064e3da2d36489f56768465a7a1321a1186e511084509fadeda688e411c",
+      "title": "INC Ransom Lists Nvidia in New Ransomware Claim - www.tokenpost.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mVG92TXZEY0JFT19uYW9XREJ6bjVFTEJ6NThwTlZPa3RaOTlLakhOT2RDOXBNbC13Zi1XNFUxZWd2Yk9oNnpIcWY4bUZPWVZPeTM2cDRvbmJnbVU?oc=5",
+      "source": "Google News: cybersecurity data breach ransomware",
+      "published": "2026-12-04T18:32:09+00:00",
+      "tags": [
+        "Breach"
+      ],
+      "delivered": "2026-12-06T11:44:01.577148+00:00"
+    },
+    {
+      "id": "353bb144dca0e4793f207f8f68d7561016a8013a964c570f208c6f53a06c362e",
+      "title": "Nvidia reportedly hit by another data breach — but its bosses apparently aren't that bothered - TechRadar",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTkRHRWNFMHphTkJFeUhaWmZySzBUaWVSWDlaS1ZJLUp4QmZJdmhiZmlqUlR1eGxSS3pmLVUtUGsyU2Jib1lZdFl2VEtHazFNR0FERHptVW9ndXpJblI1a1BCLWloNXhLQUJsbDJ4NDlEdDRuMTJzODl0am9tUl9ScDIzZU9zVzJTTFdHTUZ0dl8zdVVIbWxncUp0MTlQQWZqVlpaTzJtQ0JWeUhHR0NZTnNTal9Kc2lOOGoyUFhxX1A0dXZvWE5PbQ?oc=5",
+      "source": "Google News: cybersecurity data breach ransomware",
+      "published": "2026-12-04T18:10:00+00:00",
+      "tags": [
+        "Breach"
+      ],
+      "delivered": "2026-12-06T11:44:01.577148+00:00"
+    },
+    {
+      "id": "ae222cd99fc68e817d1b123d189432a093e5b736aede6c20ea7accc134cdc463",
+      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+      "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+      "source": "BleepingComputer",
+      "published": "2026-12-04T18:09:49+00:00",
+      "tags": [
+        "CyberNews"
+      ],
+      "delivered": "2026-12-06T11:44:01.577148+00:00"
+    },
+    {
+      "id": "2d44705ebb8a0bcfaa1f1a23ab212ad8056966a58d2155e65c57e20682946145",
+      "title": "India's CERT-In advises mapping cryptography and adopting quantum-safe encryption - NewsBytes",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNWZHeWtKQ2V3SnQ4TGhyLXQ5Z3E1czFFcV9zZVZqY0duekxvWnVNRUhsdnB4Q2ZLclZKZDROeU8xTzI1d1piOGxhckx1WjZRNWViYW5FYjc2Vi1pMzg4SVVyMlpxcklIUVQzWVpZbHNjeHN4WDZMNEU4OXdRNGRlZDNxZmRubkpUM0hSWXc0Qnd1SjlCVE9LYWpGQTVUNjM2MXFTWVV2MVVkZkRzd0Z1Rkx1LUZNalF4X2NEWDg0bVBnN29pTVE?oc=5",
+      "source": "Google News: India cybersecurity CERT-In",
+      "published": "2026-12-04T17:28:04+00:00",
+      "tags": [
+        "India"
+      ],
+      "delivered": "2026-12-06T11:44:01.577148+00:00"
+    },
+    {
+      "id": "d896f99dd4cbb0db38706fba881e75ce52103181ba4972c3c6aeb59be457dc7d",
+      "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
+      "url": "https://isc.sans.edu/diary/rss/33576",
+      "source": "SANS ISC",
+      "published": "2026-12-04T17:26:31+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-06T11:44:01.577148+00:00"
+    },
+    {
+      "id": "a47ec748191d0185ff7d31559c62ca2d2b51d64eaf60cf5b9245863060e3afb3",
+      "title": "CERT-In Issues Critical Advisory on AI and Quantum Computing Security Risks - The 420.in",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1RZFVleVc3VEhnZXpTNUM5eVk1VW4wMEZKOVNyNWZvdjlxYUNnTUl3RF9qSXpHY2hiZzZCbkJVcGI0eUVfM0RXbk1kcVlZZzk4VkphdENaTkdmYUJiNm5qWGJmUUo0RmRLU09OSl9n?oc=5",
+      "source": "Google News: India cybersecurity CERT-In",
+      "published": "2026-12-04T17:15:37+00:00",
+      "tags": [
+        "India"
+      ],
+      "delivered": "2026-12-06T11:44:01.577148+00:00"
+    },
+    {
+      "id": "8f5b64bde9d6aee9420f77f4e169547d2eef2de0b7a6012584f07c2a08b536d1",
+      "title": "CERT-In asks organisations to map cryptographic assets, fast-track shift to quantum-safe encryption - Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYl9nSTZtRUJiR0NqOGY4aFNCWU9Od1JQMnZVWFVPUWNRdjFIWURsWXI0Q3JhMWt2eGtYMnVDd2txOF9kcWpRMERIQ2lxdDh1czRLSGFaa0dfaG1jNWt4aU11TU9pdTQxaEtsdks2Q2YwZXU1NWI2UklzaDRXdEZxVEhhUVNhWlZicko3cm1HSmNETFRRTnp0X2EyN09WZDBvR1hTc0gxRkh1UGFCdnFRY2UzM3ZwZmJOZThrdzA2d0Y4c0JvekFXSzNrSU5pcXNMMnpxM1hWZFlHeUJDd2pzeHVFTmtMQjZHYkt1RVVnZ1TSAfABQVVfeXFMTWJfZ0k2bUVCYkdDajhmOGhTQllPTndSUDJ2VVhVT1FjUXYxSFlEbFlyNENyYTFrdnhrWDJ1Q3drcThfZHFqUTBESENpcXQ4dXM0S0hhWmtHX2htYzVreGlNdU1PaXU0MWhLbHZLNkNmMGV1NTViNlJJc2g0V3RGcVRIYVFTYVpWYnJKN3JtR0pjRExUUU56dF9hMjdPVmQwb0dYU3NIMUZIdVBhQnZxUWNlMzN2cGZiTmU4a3cwNndGOHNCb3pBV0sza0lOaXFzTDJ6cTNYVmRZR3lCQ3dqc3h1RU5rTEI2R2JLdUVVZ2dU?oc=5",
+      "source": "Google News: India cybersecurity CERT-In",
+      "published": "2026-12-04T17:12:51+00:00",
+      "tags": [
+        "India"
+      ],
+      "delivered": "2026-12-06T11:44:01.577148+00:00"
+    },
+    {
+      "id": "c305945e63d81f28da4a31f64c838e2cd2f6b7f0aecef83735d7b945f56433c0",
+      "title": "CERT-In asks organisations to map cryptographic assets, fast-track shift to quantum-safe encryption - Moneycontrol.com",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZ0s4cTd2OUNsaVpaRGFsbnZiZlc3RjVpbUJPN2Zkb29MZmRlR1Q5ZmotdExjeHZpRHl5UTJuS1FJX0FsbXA2Sk92NjNLR1Z6VkxxV1lOTnNQMTlCNjRwWDZoOV9iWmRrQXFSZGxGM2dLLXlUSDFnTDNLYWlDRWMzeTBwLVlyMk54Sm8wdWFaVzZ2bW51cEhWNXpOZjNQSzM2cXJ4V0tRcFlnOHA3RVptTUNyYzkwVDIxUm1naFJpVWoyZzhhVkJqY280YUNaZENmSklacDJ3WnRodVV3bDJ4VHV0eWs5ZldFUjc40gHwAUFVX3lxTE1iX2dJNm1FQmJHQ2o4ZjhoU0JZT053UlAydlVYVU9RY1F2MUhZRGxZcjRDcmExa3Z4a1gydUN3a3E4X2RxalEwREhDaXF0OHVzNEtIYVprR19obWM1a3hpTXVNT2l1NDFoS2x2SzZDZjBldTU1YjZSSXNoNFd0RnFUSGFRU2FaVmJySjdybUdKY0RMVFFOenRfYTI3T1ZkMG9HWFNzSDFGSHVQYUJ2cVFjZTMzdnBmYk5lOGt3MDZ3RjhzQm96QVdLM2tJTmlxc0wyenEzWFZkWUd5QkN3anN4dUVOa0xCNkdiS3VFVWdnVA?oc=5",
+      "source": "Google News: CERT-In security advisory",
+      "published": "2026-12-04T17:12:51+00:00",
+      "tags": [
+        "India"
+      ],
+      "delivered": "2026-12-06T11:44:01.577148+00:00"
+    },
+    {
+      "id": "1a7c66caa54029a84ed7f1cc8e5a32ee839b49bbbe69959f282c4616ca61abdd",
+      "title": "November's Outages Are a Resilience Wake-up Call",
+      "url": "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
+      "source": "Dark Reading",
+      "published": "2026-12-04T16:25:19+00:00",
+      "tags": [
+        "Vendors"
+      ],
+      "delivered": "2026-12-06T11:44:01.577148+00:00"
+    },
+    {
+      "id": "aed08a179ce440aa9683a516983a2f48e505716bede0ff91fb799b1fe284ea61",
+      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+      "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+      "source": "The Hacker News",
+      "published": "2026-12-04T16:16:11+00:00",
+      "tags": [
+        "ThreatIntel"
+      ],
+      "delivered": "2026-12-06T11:44:01.577148+00:00"
+    },
+    {
+      "id": "607845bcbdd1bbdbf437696f0b40c1d41bf1767467a9ab3ae8c5d690bd47beb2",
+      "title": "What Cyber Resiliency Looks Like in the Age of AI and Ransomware - SecurityBrief Australia",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTkxxWkEtdFFuS1BDQXR6OTJIalVaMmpJYXNHSWdHOTdMN3otb0xWVlZ4ZWFEZUMtQzV1QUtfb0Vrd3IycUJPaVNhZW0wZ042TC1hbFJTS0hIc0hGRE1GRjJjN1JIeWxDOU90UVpWSThwN042b0lQUWtkN1djVzUwclUwTy1TeHdOOF9wbEd2YmZZRk1rTDVjVW8ybkhhYUZj?oc=5",
+      "source": "Google News: cybersecurity data breach ransomware",
+      "published": "2026-12-04T16:00:00+00:00",
+      "tags": [
+        "Breach"
+      ],
+      "delivered": "2026-12-06T11:44:01.577148+00:00"
+    },
+    {
+      "id": "186c742f480e5646d14baf962c9d2d7f9eb2a71ccdc80104e61a1acd4737684c",
+      "title": "Cisco, Atlassian, and Zimbra ETR coverage in a 15-module release",
+      "url": "https://www.rapid7.com/blog/post/pt-cisco-atlassian-and-zimbra-etr-coverage-in-a-15-module-release",
+      "source": "Rapid7",
+      "published": "2026-12-04T15:31:28+00:00",
+      "tags": [
+        "Vendors"
+      ],
+      "delivered": "2026-12-06T11:44:01.577148+00:00"
+    },
+    {
+      "id": "9a2124922fa9e8e4c95e5057236d91182265ec88b74d55a7189ea402aff01065",
+      "title": "Four AWS containment workflows that run on one analyst approval",
+      "url": "https://www.elastic.co/security-labs/blog/aws-remediation-workflows-analyst-approval",
+      "source": "Elastic Security Labs",
+      "published": "2026-12-04T15:30:00+00:00",
+      "tags": [
+        "Vendors"
+      ],
+      "delivered": "2026-12-06T11:44:01.577148+00:00"
+    },
+    {
+      "id": "2a061ab754e9d6561c25be3d6b07f797278a3291510c8833def2a0478a21eb4e",
+      "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
+      "url": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/",
+      "source": "SecurityWeek",
+      "published": "2026-12-04T15:13:53+00:00",
+      "tags": [
+        "CyberNews"
+      ],
+      "delivered": "2026-12-06T11:44:01.577148+00:00"
+    },
+    {
+      "id": "73cedc03e63019965669b96910df83f90299a2937bd722561fb3824efe0da94c",
+      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
+      "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+      "source": "BleepingComputer",
+      "published": "2026-12-04T15:00:10+00:00",
+      "tags": [
+        "CyberNews"
+      ],
+      "delivered": "2026-12-06T11:44:01.577148+00:00"
+    },
+    {
+      "id": "1a4371454a0dc7216b2005e3c6348607916686e5c079e4c492ee4ffcad7c2554",
+      "title": "Texas investigating cyberattack on state environmental agency",
+      "url": "https://therecord.media/texas-cyberattack-environmental-outage",
+      "source": "The Record",
+      "published": "2026-12-04T15:00:00+00:00",
+      "tags": [
+        "Breach"
+      ],
+      "delivered": "2026-12-06T11:44:01.577148+00:00"
+    },
+    {
+      "id": "033c4846d81a1b377099840acae3aed40eb9e7c4798ffbee8ed4c897881b6cd8",
+      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+      "source": "BleepingComputer",
+      "published": "2026-12-04T14:15:23+00:00",
+      "tags": [
+        "ThreatIntel"
+      ],
+      "delivered": "2026-12-06T11:44:01.577148+00:00"
+    },
+    {
+      "id": "3a4ff5825a6944f9020f3cd2442dbfb8ea67270d81a140f27f13641ff0923b6d",
+      "title": "ESDS empanelled by CERT-In as an Information Security Auditing Organisation - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUm02Q0lwY0tuTV9QemRLa1I1aUZ1akVaUjhoMGRXRDRTcjlNc281TzNVYTNnZmlRcG9VS1hNczFiQjRCWFBtYzJ4S3RhbTFWRXJlaG5qTk5jdk1OaVFWX0F3YjNyUUZ4Q3RJZUEtNW5NelZCZnRaT1FacGx2OXA1MDBydjlwUUxpZGZxakFGOTZsNWFyREdEQWtwZkhjSEg4eW9yYXZIaU13d3R0ZTNtVlRkZjZsR1MyUV8xUHBkNWRYWGlMcV9HSnhoLW8?oc=5",
+      "source": "Google News: India cybersecurity CERT-In",
+      "published": "2026-12-04T14:08:22+00:00",
+      "tags": [
+        "India"
+      ],
+      "delivered": "2026-12-06T11:44:01.577148+00:00"
+    },
+    {
+      "id": "8e2cb5189b57715deffc00163a59856644c8f3999e115100e5e08e0638b7f353",
+      "title": "Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players",
+      "url": "https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/",
+      "source": "Check Point",
+      "published": "2026-12-04T14:00:48+00:00",
+      "tags": [
+        "CyberNews"
+      ],
+      "delivered": "2026-12-06T11:44:01.577148+00:00"
+    },
+    {
+      "id": "a066315a1fbb61b8ff5190d0edf00bd2b5381582ad156994d4f63bf12848bfe7",
+      "title": "ClickFix Incident Response: A No-Shame Playbook | Huntress",
+      "url": "https://www.huntress.com/blog/clickfix-incident-response",
+      "source": "Huntress",
+      "published": "2026-12-04T14:00:00+00:00",
+      "tags": [
+        "CyberNews"
+      ],
+      "delivered": "2026-12-06T11:44:01.577148+00:00"
+    },
+    {
+      "id": "ce117e8f366490be48dc4c4f6f2f773d0b759b6b6c070e1d293a5059ff6a597e",
+      "title": "Nvidia Faces Ransomware Claim Involving Proprietary Chip Designs - The 420.in",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1FekNiU3RIMXlfdl84VDNrYVFmUEhjcUNSS3NldEJWY3lBZ1pnWUZUQ1laRlpURkc5cEU4Nl93ODlZZmwzZmw0bE5ZV25JTDN0cDhZclRvS3RabnZ0UXlmRkxTbw?oc=5",
+      "source": "Google News: cybersecurity data breach ransomware",
+      "published": "2026-12-04T13:32:44+00:00",
+      "tags": [
+        "Breach"
+      ],
+      "delivered": "2026-12-06T11:44:01.577148+00:00"
     }
   ],
   "health": {
@@ -642,7 +942,7 @@
     "Google News: NIST NVD vulnerability CVE": "OK",
     "Google News: DSCI India cybersecurity": "OK"
   },
-  "offset": 875456842,
+  "offset": 875456843,
   "kev": [
     "CVE-2026-139934",
     "CVE-2026-80325",
