@@ -24,7 +24,32 @@
     "f2d0258fb0ccf80a7b6e07a18b0397117184d226466e6b32333e6c5fc94eb660": "2026-12-06T10:14:36.150354+00:00",
     "40f7e0181d3656bf31ceac48e25091cce2771922578f33bad65979930f1ef92a": "2026-12-06T10:14:36.150354+00:00",
     "d5ba2927ce5ea18d05303bce2b71f3ecd61ef2cc1bad1f8d8e5dffb5f9183e84": "2026-12-06T10:14:36.150354+00:00",
-    "be27815aedb49f1c680a32fae0391ab5f76fbc351d01c609d7b382a9ae6c718c": "2026-12-06T10:14:36.150354+00:00"
+    "be27815aedb49f1c680a32fae0391ab5f76fbc351d01c609d7b382a9ae6c718c": "2026-12-06T10:14:36.150354+00:00",
+    "6c1da3403411f2409939f8be1dcb0241cec4168f2a80280e0e6c4da4db74be26": "2026-12-06T10:16:46.016859+00:00",
+    "392768f00e0405665540f99588482bf67dc53c67386cb4af598a5c43d77a389b": "2026-12-06T10:16:46.016859+00:00",
+    "11738206021b46128402752bc4e3bfb827bef06c363db0f27efa0ad6ebba8fc1": "2026-12-06T10:16:46.016859+00:00",
+    "90ab452b86fb6579ed1b6d216d510d555bbca5f1c26b8b5a3fbe8ded75d3e325": "2026-12-06T10:16:46.016859+00:00",
+    "ad779c493bda147c925fcc65dfdfb9f037b574dc5b1bf775fd10ec665b859e5d": "2026-12-06T10:16:46.016859+00:00",
+    "530b7167f645ae18a159744f3f2b26579a82565c959f21ece2bc2572daf3801a": "2026-12-06T10:16:46.016859+00:00",
+    "52730fd2110dafc71fde5ce1d48a77aa5ae0c767ca0d2e53ef7cc0844573bf70": "2026-12-06T10:16:46.016859+00:00",
+    "5c77d82f12d5ea516aadd129521aac503117dbfffca379e328fdddbc35835c21": "2026-12-06T10:16:46.016859+00:00",
+    "3ccc371bffd4038af5fafcd01290417159c2d13e777b3b37f1164a3fd42678b1": "2026-12-06T10:16:46.016859+00:00",
+    "37766c7789728925295d0957834fe8518571eb7c0f55bd3ae2c0ca76a212e448": "2026-12-06T10:16:46.016859+00:00",
+    "ef06b73befcbc69ee124a7bab875b9fd8b12654d44d7da67b0c597854101ad20": "2026-12-06T10:16:46.016859+00:00",
+    "df9b96d8fd1d1fa18e1f0993912dd849cdd850ee303a854dc2cc1f18c32d987e": "2026-12-06T10:16:46.016859+00:00",
+    "67437944d09646a51f053b95e8f2bfc2a29f82d271ea2bddf8af7a95814f6ee0": "2026-12-06T10:16:46.016859+00:00",
+    "400e7dc88988082ef9ea701bb68c8b50ee92d8f07e882779f7866ad37d6a1ec6": "2026-12-06T10:16:46.016859+00:00",
+    "c35a2012f81e600195b31b8ad8407a81c655006195a31f4b2ed5503d267bce35": "2026-12-06T10:16:46.016859+00:00",
+    "c73bbbf48813a4cb195ca59699370d93ece7dc53659f3af6284ac8084da35f15": "2026-12-06T10:16:46.016859+00:00",
+    "7f0a00258ceb5ee517446c0df4372453d321ba73092c38f8d0fc932babfb6a57": "2026-12-06T10:16:46.016859+00:00",
+    "161b9f91c0fec8d8ee8529e68d9a285ec6888ed2811f72cffcf2ee981c3821fd": "2026-12-06T10:16:46.016859+00:00",
+    "be2190c18d014ffdfa29866deb5c540c76c0a43f605a2a2e98010a75717049ab": "2026-12-06T10:16:46.016859+00:00",
+    "c74e8b56aef38a804199ed3d26ddd13cbf7e280a4c50dbea956ba35f587cb2b1": "2026-12-06T10:16:46.016859+00:00",
+    "23564d5b80c21cb30a37e026ed73819a4e8431930715e4b3af3a9420e8b74f1a": "2026-12-06T10:16:46.016859+00:00",
+    "e48d2b968c090fedfc0cc2aae37e8f05d0d2100814050e31993811942a1443bf": "2026-12-06T10:16:46.016859+00:00",
+    "6eea62001df21cd4ee35ba8ce33dddfd0c8abb49dca9aaf086cc7ad400b5bd76": "2026-12-06T10:16:46.016859+00:00",
+    "dc6c0bc0d480b26c0b943c9ee1cc9ad2bad26581c938287ec4d6f2e986552672": "2026-12-06T10:16:46.016859+00:00",
+    "e399ddf28875a4c4f3be3947b3b70eb981666dbecdf9d25bae69a0785df4c036": "2026-12-06T10:16:46.016859+00:00"
   },
   "history": [
     {
@@ -302,6 +327,282 @@
         "Vulnerability"
       ],
       "delivered": "2026-12-06T10:14:36.150354+00:00"
+    },
+    {
+      "id": "6c1da3403411f2409939f8be1dcb0241cec4168f2a80280e0e6c4da4db74be26",
+      "title": "CVE-2026-145607 - MONAI before 1.6.2 Code Execution via Auto3DSeg ckpt_path Evaluation",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-145607",
+      "source": "CVEFeed",
+      "published": "2026-12-06T01:18:15+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-06T10:16:46.016859+00:00"
+    },
+    {
+      "id": "392768f00e0405665540f99588482bf67dc53c67386cb4af598a5c43d77a389b",
+      "title": "CVE-2026-145606 - Contrast before 1.26.2 Guest Memory Disclosure via systemd-gpt-auto-generator",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-145606",
+      "source": "CVEFeed",
+      "published": "2026-12-06T01:18:15+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-06T10:16:46.016859+00:00"
+    },
+    {
+      "id": "11738206021b46128402752bc4e3bfb827bef06c363db0f27efa0ad6ebba8fc1",
+      "title": "CERT-In sounds quantum alarm, asks organisations to identify encryption gaps and upgrade systems - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQd25mS25sRWtiOWs5eUVzT01YcFNub1dLSnFyOTBvWWVqQU02OExRRVBwWHNGc2YybkZFcFU2Z0dYQmt1NWI1RVBGcGtCYkwwMUhRb25sR1BwS3lwQlJ4MTdneDV1ZG5MdTQzYkl1UWRpQWMzZmFTWDhHMVRGbGFXdUREVEFCS3JmMmhjYTdaeU4xSXp5R0E3TnpSY09rSkRhNmNkNTJwYjZqa3hac1QxVVJNMlg4OG1ZZ2xmRmlpMER4S0xrSWpCeHZkdk52bVhkR3lfaENqUEx5TkxRa3g0NmxQeTQ0QzZtRk9yelllUUVKbHdlMlE2WkZZX3EwbHRsWU1hUEFyX1FUeVNXcTBtamJzQdIBmAJBVV95cUxOeGVodXZXUmlOUHZrWnZpTDV1OW1WeDMzTGkxTi1GdlZ0ZTJFcEpNWG9pVkFKZ01lbER2c2R0alZESlY3akRHeUp6YUlOUU1LTG0yenFZSzlteE1ucTZQTGtKZi1MbE9Bbmk5aVRFX1RhNGJnZi10ZlVaMWZMcEZBZGdvV3FFMHB1RUdzUTRXSTFMQ1Z5WVQ3SkFPbXZGdW5nTUk3Vlh3c1dJcDlrSW13NEFuLWZzX0NOcXdQYWctNmZRbmpFLTRqWDljWm1pdU9MbnRnczIwc0hwT3BNekU4MmlQY19pTEJqNlBjOFctVkJiTFFoZ1E2cTBINk5aVDVXMkctZWtHOHlWeHNZT2wtWk44RUFkcEJL?oc=5",
+      "source": "Google News: India cybersecurity CERT-In",
+      "published": "2026-12-05T23:30:00+00:00",
+      "tags": [
+        "India"
+      ],
+      "delivered": "2026-12-06T10:16:46.016859+00:00"
+    },
+    {
+      "id": "90ab452b86fb6579ed1b6d216d510d555bbca5f1c26b8b5a3fbe8ded75d3e325",
+      "title": "Mixpanel discloses new security breach impacting customers",
+      "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+      "source": "BleepingComputer",
+      "published": "2026-12-05T20:33:30+00:00",
+      "tags": [
+        "CyberNews"
+      ],
+      "delivered": "2026-12-06T10:16:46.016859+00:00"
+    },
+    {
+      "id": "ad779c493bda147c925fcc65dfdfb9f037b574dc5b1bf775fd10ec665b859e5d",
+      "title": "CERT-In Quantum Advisory: Map Crypto Assets, Go Quantum-Safe - theopenpress.in",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOW16MzQ4QkVCYkJQYXp5MFVaNER1THdic2VDY3ZEVVNRWHFJXzRBd21RY29URkdOMXg3MU91NWxjdC16RlJjSFhrSGdkZjVNdzNXV2xsOERIYzhLRFVrT0ZoeW54V1QxcFY5X3YwMnMzWVZ4TmRQWjRfSHdlS2s0cXZLdVpWaG52N2RZdmlYdW0yZTRzQjJ6VQ?oc=5",
+      "source": "Google News: India cybersecurity CERT-In",
+      "published": "2026-12-05T19:37:05+00:00",
+      "tags": [
+        "India"
+      ],
+      "delivered": "2026-12-06T10:16:46.016859+00:00"
+    },
+    {
+      "id": "530b7167f645ae18a159744f3f2b26579a82565c959f21ece2bc2572daf3801a",
+      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "source": "BleepingComputer",
+      "published": "2026-12-05T19:29:11+00:00",
+      "tags": [
+        "CyberNews"
+      ],
+      "delivered": "2026-12-06T10:16:46.016859+00:00"
+    },
+    {
+      "id": "52730fd2110dafc71fde5ce1d48a77aa5ae0c767ca0d2e53ef7cc0844573bf70",
+      "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+      "url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+      "source": "SecurityWeek",
+      "published": "2026-12-05T18:48:22+00:00",
+      "tags": [
+        "CyberNews"
+      ],
+      "delivered": "2026-12-06T10:16:46.016859+00:00"
+    },
+    {
+      "id": "5c77d82f12d5ea516aadd129521aac503117dbfffca379e328fdddbc35835c21",
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "source": "The Hacker News",
+      "published": "2026-12-05T18:12:30+00:00",
+      "tags": [
+        "CyberNews"
+      ],
+      "delivered": "2026-12-06T10:16:46.016859+00:00"
+    },
+    {
+      "id": "3ccc371bffd4038af5fafcd01290417159c2d13e777b3b37f1164a3fd42678b1",
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "source": "The Hacker News",
+      "published": "2026-12-05T17:28:53+00:00",
+      "tags": [
+        "CyberNews"
+      ],
+      "delivered": "2026-12-06T10:16:46.016859+00:00"
+    },
+    {
+      "id": "37766c7789728925295d0957834fe8518571eb7c0f55bd3ae2c0ca76a212e448",
+      "title": "PH ransomware attacks more than double in 2026 - Newswav",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQemRUQlBEcUdwcnVjOEdoNHJqUEw2RTNmamJ0Yk1pWl9OODBPaWNWTHZiSGVnbFZxRllfYnZQYklUUDJXRlg2ZXVvSUNOVHYxQXhUYzA5UURUeDU5Q0tRQUxTTms4dWxoVTd2RVY4VG1fUzFydkdscDQ1RnFCNlN4R1NENDhzNzdvOU9YeTBHQW4?oc=5",
+      "source": "Google News: cybersecurity data breach ransomware",
+      "published": "2026-12-05T16:01:00+00:00",
+      "tags": [
+        "Breach"
+      ],
+      "delivered": "2026-12-06T10:16:46.016859+00:00"
+    },
+    {
+      "id": "ef06b73befcbc69ee124a7bab875b9fd8b12654d44d7da67b0c597854101ad20",
+      "title": "GL.iNet admits using reverse shells on routers during breach response",
+      "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+      "source": "BleepingComputer",
+      "published": "2026-12-05T15:05:15+00:00",
+      "tags": [
+        "CyberNews"
+      ],
+      "delivered": "2026-12-06T10:16:46.016859+00:00"
+    },
+    {
+      "id": "df9b96d8fd1d1fa18e1f0993912dd849cdd850ee303a854dc2cc1f18c32d987e",
+      "title": "American Bar Association takes website offline after AI-powered cyberattack - TechGig",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOLXJaaEdqNEdVZjZnODBWMl96dE4zZGU4WFo5ZS1aSG8zRjJBdVNSU1ZvY3Q2Q1RqV3RzZ21zZldGUlUtVzc1UFN5RVNvR3lwdkR2aG04QTRhSDdUcC1zSnp4YmNRaXFTMTI5dHdaOGF3TzBscmZxYUZ1UjVNbTY1YXpyYlhjWVZJTGlBZ3AxS0lBMWw1X1hUZ3VEdTZmY3gzY0p5WGdCOEFYSTNCMTZlQUdKLUNYR3B6NFRYb1NFc0J0d9IBxwFBVV95cUxOVklrQ3dKdWhmT3NqZTk5NEJpUzNzVkVZdUd5c2N5ZWZuaFRWdnBFaXNGb3piYmdtRGRoTGhUeEZidUdpTDloQUxUbkVHc2Y4aHV3TnZ0VXNoc2FzVENvYlluRFJ1a2xaenFFWl8yS0x1aDVyM1l2OWZVa0JrNzVaOWJrdTZVdFZhRVpHTmNMclFYOVhGdlIzcGFjdmlKdEU1MHRVUG9tZ1NwWlA3SUhWNjRLeTRHMTk4eTJHSmI4M0ZMd0hvYmxv?oc=5",
+      "source": "Google News: India cybersecurity CERT-In",
+      "published": "2026-12-05T14:21:52+00:00",
+      "tags": [
+        "Breach"
+      ],
+      "delivered": "2026-12-06T10:16:46.016859+00:00"
+    },
+    {
+      "id": "67437944d09646a51f053b95e8f2bfc2a29f82d271ea2bddf8af7a95814f6ee0",
+      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+      "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+      "source": "BleepingComputer",
+      "published": "2026-12-05T14:10:19+00:00",
+      "tags": [
+        "CyberNews"
+      ],
+      "delivered": "2026-12-06T10:16:46.016859+00:00"
+    },
+    {
+      "id": "400e7dc88988082ef9ea701bb68c8b50ee92d8f07e882779f7866ad37d6a1ec6",
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "source": "The Hacker News",
+      "published": "2026-12-05T11:17:01+00:00",
+      "tags": [
+        "CyberNews"
+      ],
+      "delivered": "2026-12-06T10:16:46.016859+00:00"
+    },
+    {
+      "id": "c35a2012f81e600195b31b8ad8407a81c655006195a31f4b2ed5503d267bce35",
+      "title": "The State of Cybersecurity in the Age of AI",
+      "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+      "source": "The Hacker News",
+      "published": "2026-12-05T11:16:48+00:00",
+      "tags": [
+        "CyberNews"
+      ],
+      "delivered": "2026-12-06T10:16:46.016859+00:00"
+    },
+    {
+      "id": "c73bbbf48813a4cb195ca59699370d93ece7dc53659f3af6284ac8084da35f15",
+      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "source": "The Hacker News",
+      "published": "2026-12-05T11:04:59+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-06T10:16:46.016859+00:00"
+    },
+    {
+      "id": "7f0a00258ceb5ee517446c0df4372453d321ba73092c38f8d0fc932babfb6a57",
+      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+      "source": "The Hacker News",
+      "published": "2026-12-05T05:55:22+00:00",
+      "tags": [
+        "CyberNews"
+      ],
+      "delivered": "2026-12-06T10:16:46.016859+00:00"
+    },
+    {
+      "id": "161b9f91c0fec8d8ee8529e68d9a285ec6888ed2811f72cffcf2ee981c3821fd",
+      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "source": "The Hacker News",
+      "published": "2026-12-05T05:51:09+00:00",
+      "tags": [
+        "Vulnerability",
+        "Vendors"
+      ],
+      "delivered": "2026-12-06T10:16:46.016859+00:00"
+    },
+    {
+      "id": "be2190c18d014ffdfa29866deb5c540c76c0a43f605a2a2e98010a75717049ab",
+      "title": "ESDS empanelled by CERT-In as an Information Security auditing organisation - Express Computer",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbEM4TjZUZ1B0ajIySWZVeHZjcG9aR0lLSzJLcWtqVjR5dldIUXlOS0p6SEc0eWMzSndRNThSVmE0aU9ZWnBybFltS0dZX3d6bXp5WnpBZjN4SEZPcFQ3TWxRbzhubHlyQ1djY3VNVzUzY1JmYnF2WWVJOWxzLXpqQncxUDZyWlo2RzNmRnRMZjExWG9qdTQtNGxqNkVHOFEzM2FyVDNYZV9WTFRhZ3ZuX3owMFFPcjBGOGVr?oc=5",
+      "source": "Google News: India cybersecurity CERT-In",
+      "published": "2026-12-05T04:30:32+00:00",
+      "tags": [
+        "India"
+      ],
+      "delivered": "2026-12-06T10:16:46.016859+00:00"
+    },
+    {
+      "id": "c74e8b56aef38a804199ed3d26ddd13cbf7e280a4c50dbea956ba35f587cb2b1",
+      "title": "Foxconn Data Breach: Hackers Demand Rs 139 Crore Bitcoin Ransom After Stealing 30,120 Files - theopenpress.in",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVjMxOVgyNks1MXZza1lYcHU2NHAteXIzbk1INUhscVNkV0xhd21LYzNGSmR5RENhRWpSQ0ltbzlORU0zb0NzWkFQY0JzY1hBd25acjBpUWo5bzRBR2R0M09EQXF4YzVKTmZwQXNMWDRKTEMwOFJzYnJ5bS0zTHRibmwwX0tISUlJaUdady03N0w?oc=5",
+      "source": "Google News: cybersecurity data breach ransomware",
+      "published": "2026-12-05T03:10:38+00:00",
+      "tags": [
+        "Breach"
+      ],
+      "delivered": "2026-12-06T10:16:46.016859+00:00"
+    },
+    {
+      "id": "23564d5b80c21cb30a37e026ed73819a4e8431930715e4b3af3a9420e8b74f1a",
+      "title": "Ransomware group Inception allegedly hacks pharma giants, threatens to release data - Neowin",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeFVELW9DQ1FjYld6Umg0ekQyalZ5bGlzb01nOTVwOVpXX1JDZ1F3X0w4OEZSM1M2VjZCOFg4azFxcTVwbk04UDBWS1pEdjFkYlJjTlJUQnR0V2JRR2hTV3hXOVk4enhFQW9kaVlJMEVGWFhCVnJ5YWtKSVdybU9wWE84VE1memVKc2h3ZDJCNVBUVTZpN0lSYm11MlNhTkpnYUZsQVkzWXhuaGFqOXZZWQ?oc=5",
+      "source": "Google News: cybersecurity data breach ransomware",
+      "published": "2026-12-05T03:05:45+00:00",
+      "tags": [
+        "Breach"
+      ],
+      "delivered": "2026-12-06T10:16:46.016859+00:00"
+    },
+    {
+      "id": "e48d2b968c090fedfc0cc2aae37e8f05d0d2100814050e31993811942a1443bf",
+      "title": "Accenture Investigates Ransomware Claims Amid Client Data Concerns - eSecurity Planet",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYlZCUVhVdVQzSS1XWUdjam9JUklNSGI2aF94WGloYWF3YmhDMElqaVZrX0ZiaUFEVDlLZ0g3dDJGTTdSVUxvdWpuRFB5ZXdQRkZDVXRzQWdBZHR0QmRCUzZ1X1hONUljWVhPVVdSYjBGMlVlakNwWFppZHU3Wl9JallPdkx2LXVvSzR2ZXJZTlVOdHpN?oc=5",
+      "source": "Google News: cybersecurity data breach ransomware",
+      "published": "2026-12-04T23:05:59+00:00",
+      "tags": [
+        "Breach"
+      ],
+      "delivered": "2026-12-06T10:16:46.016859+00:00"
+    },
+    {
+      "id": "6eea62001df21cd4ee35ba8ce33dddfd0c8abb49dca9aaf086cc7ad400b5bd76",
+      "title": "UK Plans Targeted Ransomware Payment Ban and Mandatory Reporting · cyber.hendryadrian.com - Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5vRzFzZHo1MHpOMU1QNFVsVVFhNEpGRFdYU1h0RWpZeFFfMUtpeGdVdGoxZHd6cVBRWkl3?oc=5",
+      "source": "Google News: cybersecurity data breach ransomware",
+      "published": "2026-12-04T22:10:58+00:00",
+      "tags": [
+        "Breach"
+      ],
+      "delivered": "2026-12-06T10:16:46.016859+00:00"
+    },
+    {
+      "id": "dc6c0bc0d480b26c0b943c9ee1cc9ad2bad26581c938287ec4d6f2e986552672",
+      "title": "G.SKILL website hacked to distribute malware in software downloads",
+      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+      "source": "BleepingComputer",
+      "published": "2026-12-04T21:56:42+00:00",
+      "tags": [
+        "ThreatIntel"
+      ],
+      "delivered": "2026-12-06T10:16:46.016859+00:00"
+    },
+    {
+      "id": "e399ddf28875a4c4f3be3947b3b70eb981666dbecdf9d25bae69a0785df4c036",
+      "title": "Huntress Selected to Help Protect America's Critical Infrastructure",
+      "url": "https://www.huntress.com/blog/huntress-blue-team-resilient-si",
+      "source": "Huntress",
+      "published": "2026-12-04T21:00:00+00:00",
+      "tags": [
+        "Vendors"
+      ],
+      "delivered": "2026-12-06T10:16:46.016859+00:00"
     }
   ],
   "health": {
@@ -341,7 +642,7 @@
     "Google News: NIST NVD vulnerability CVE": "OK",
     "Google News: DSCI India cybersecurity": "OK"
   },
-  "offset": 875456839,
+  "offset": 875456842,
   "kev": [
     "CVE-2026-139934",
     "CVE-2026-80325",
