@@ -74,7 +74,29 @@
     "3a4ff5825a6944f9020f3cd2442dbfb8ea67270d81a140f27f13641ff0923b6d": "2026-12-06T11:44:01.577148+00:00",
     "8e2cb5189b57715deffc00163a59856644c8f3999e115100e5e08e0638b7f353": "2026-12-06T11:44:01.577148+00:00",
     "a066315a1fbb61b8ff5190d0edf00bd2b5381582ad156994d4f63bf12848bfe7": "2026-12-06T11:44:01.577148+00:00",
-    "ce117e8f366490be48dc4c4f6f2f773d0b759b6b6c070e1d293a5059ff6a597e": "2026-12-06T11:44:01.577148+00:00"
+    "ce117e8f366490be48dc4c4f6f2f773d0b759b6b6c070e1d293a5059ff6a597e": "2026-12-06T11:44:01.577148+00:00",
+    "75d05deb5295f9679b1700d9c80701ce95e3e486507861b883d41f69012a16f6": "2026-12-06T19:31:29.327017+00:00",
+    "d969c555f3b1bf5a2dde6a294595b171dd4ada580a6a267d3d2d932f49cdbb08": "2026-12-06T19:31:29.327017+00:00",
+    "7f7841bf5831135059d75226aa76bcbab394777ed1a501688e7b77bcbf512fa9": "2026-12-06T19:31:29.327017+00:00",
+    "3a4c76285891f609a5e4ecdc79364674c66ca7e74931fef1d336e32ace40c6f2": "2026-12-06T19:31:29.327017+00:00",
+    "5bb28b071eba3b2d0172f12e6a1422d7b42814037fa7e50cdc4577ae2b32afd0": "2026-12-06T19:31:29.327017+00:00",
+    "d97c0d83ea37f1c4e6db23240119e4d2f8e6840a5efaf61444d9de8349230a64": "2026-12-06T19:31:29.327017+00:00",
+    "a10bbe64f4758a217152c61f09941458a8252f595811fe13801ee19fc658df14": "2026-12-06T19:31:29.327017+00:00",
+    "dd50342a6043c1222e420d61f214d05ae28343fa875cabef647c70a0b875d992": "2026-12-06T19:31:29.327017+00:00",
+    "47bb5fe1e9f7122c3949600ec72c668fe5ce0498164ea482115e3c0d0969c950": "2026-12-06T19:31:29.327017+00:00",
+    "4c1896149a2b6e5d12439a99ce2c526530676b2cf326a37eb38143b75626027b": "2026-12-06T19:31:29.327017+00:00",
+    "33cbbbb4b3f020b875d221658a595a252cffc5aa2095b5d1573b3c3346e4e42e": "2026-12-06T19:31:29.327017+00:00",
+    "c39dfd6cf1533794bf20dd5445c900fc9772dfef855b642bf14748d6065d6f4a": "2026-12-06T19:31:29.327017+00:00",
+    "6552164553f5dde22335389e00776b6e2d65c66b56cb26c799bdcac4beecb5d6": "2026-12-06T19:31:29.327017+00:00",
+    "0e960b9bc8f24319d86a1e8ece89a18fe0a9e32564ad7b472d5a05f20aa83de7": "2026-12-06T19:31:29.327017+00:00",
+    "8ee532e95843d6a7c6c1b8a6458e83a123bc0d2fe4156e8fb1785de2bcef7c5e": "2026-12-06T19:31:29.327017+00:00",
+    "0a69afcd0ea5ae420c0f2914be40f42dade4a1daa67c77f7c272bfefc01ca172": "2026-12-06T19:31:29.327017+00:00",
+    "e5f6f27cfa957bef67f2f54c1467304f45f2218b024c8963d706eaa615a8df59": "2026-12-06T19:31:29.327017+00:00",
+    "cd2e87280e9aafc4c82940b2f14d474991c539daefa60f70f3af9d152bc273f2": "2026-12-06T19:31:29.327017+00:00",
+    "02921340f5f270bca11eccdf9318e4c134dd661346194e2d2f2169054ab5d787": "2026-12-06T19:31:29.327017+00:00",
+    "14b3c9024a644bfeb89686c7e2fc3140d339e5007812f5e0d9a674969581daab": "2026-12-06T19:31:29.327017+00:00",
+    "3f1a893fa64c5c72e57667100745188c275e424c9ca7f5be0288f2094a6951b7": "2026-12-06T19:31:29.327017+00:00",
+    "c36cb0b78c43c5687fa54df5d2e376112c76663656efb3a4eeeae02692e449f4": "2026-12-06T19:31:29.327017+00:00"
   },
   "history": [
     {
@@ -903,6 +925,248 @@
         "Breach"
       ],
       "delivered": "2026-12-06T11:44:01.577148+00:00"
+    },
+    {
+      "id": "75d05deb5295f9679b1700d9c80701ce95e3e486507861b883d41f69012a16f6",
+      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+      "source": "BleepingComputer",
+      "published": "2026-12-06T18:36:49+00:00",
+      "tags": [
+        "Breach"
+      ],
+      "delivered": "2026-12-06T19:31:29.327017+00:00"
+    },
+    {
+      "id": "d969c555f3b1bf5a2dde6a294595b171dd4ada580a6a267d3d2d932f49cdbb08",
+      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+      "source": "BleepingComputer",
+      "published": "2026-12-06T17:23:14+00:00",
+      "tags": [
+        "CyberNews"
+      ],
+      "delivered": "2026-12-06T19:31:29.327017+00:00"
+    },
+    {
+      "id": "7f7841bf5831135059d75226aa76bcbab394777ed1a501688e7b77bcbf512fa9",
+      "title": "CVE-2026-145801 - gensio 2.1.2 through 2.8.15 and 3.0.0 before 3.0.5 Heap Memory Disclosure via mux",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-145801",
+      "source": "CVEFeed",
+      "published": "2026-12-06T15:16:45+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-06T19:31:29.327017+00:00"
+    },
+    {
+      "id": "3a4c76285891f609a5e4ecdc79364674c66ca7e74931fef1d336e32ace40c6f2",
+      "title": "CVE-2026-145800 - gensio 2.8.15 and 3.0.0 through 3.0.4 Heap Buffer Overflow via msgdelim Filter",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-145800",
+      "source": "CVEFeed",
+      "published": "2026-12-06T15:16:45+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-06T19:31:29.327017+00:00"
+    },
+    {
+      "id": "5bb28b071eba3b2d0172f12e6a1422d7b42814037fa7e50cdc4577ae2b32afd0",
+      "title": "CVE-2026-145797 - Pi-hole FTL 6.8 with Pi-hole Core before 6.6 OS Command Execution via SQL Injection in files.gravity",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-145797",
+      "source": "CVEFeed",
+      "published": "2026-12-06T15:16:44+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-06T19:31:29.327017+00:00"
+    },
+    {
+      "id": "d97c0d83ea37f1c4e6db23240119e4d2f8e6840a5efaf61444d9de8349230a64",
+      "title": "CVE-2026-145796 - Lcapy through 1.26 Code Injection via Netlist Component Values",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-145796",
+      "source": "CVEFeed",
+      "published": "2026-12-06T15:16:44+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-06T19:31:29.327017+00:00"
+    },
+    {
+      "id": "a10bbe64f4758a217152c61f09941458a8252f595811fe13801ee19fc658df14",
+      "title": "CVE-2026-145669 - JeecgBoot before 3.9.6 Missing Authorization via Online Form /online/api Endpoints",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-145669",
+      "source": "CVEFeed",
+      "published": "2026-12-06T15:16:43+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-06T19:31:29.327017+00:00"
+    },
+    {
+      "id": "dd50342a6043c1222e420d61f214d05ae28343fa875cabef647c70a0b875d992",
+      "title": "CVE-2026-145649 - JeecgBoot before 3.9.6 Password Reset SMS Code Brute Force via passwordChange",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-145649",
+      "source": "CVEFeed",
+      "published": "2026-12-06T15:16:42+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-06T19:31:29.327017+00:00"
+    },
+    {
+      "id": "47bb5fe1e9f7122c3949600ec72c668fe5ce0498164ea482115e3c0d0969c950",
+      "title": "Monash IVF data breach exposes fertility, patient data",
+      "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+      "source": "BleepingComputer",
+      "published": "2026-12-06T15:13:25+00:00",
+      "tags": [
+        "Breach"
+      ],
+      "delivered": "2026-12-06T19:31:29.327017+00:00"
+    },
+    {
+      "id": "4c1896149a2b6e5d12439a99ce2c526530676b2cf326a37eb38143b75626027b",
+      "title": "CVE-2026-144026 - WordPress WP Travel Engine plugin < 6.9.2 - Cross Site Request Forgery (CSRF) vulnerability",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-144026",
+      "source": "CVEFeed",
+      "published": "2026-12-06T13:17:17+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-06T19:31:29.327017+00:00"
+    },
+    {
+      "id": "33cbbbb4b3f020b875d221658a595a252cffc5aa2095b5d1573b3c3346e4e42e",
+      "title": "CVE-2026-144009 - WordPress Chat Help plugin < 3.8.4 - Cross Site Request Forgery (CSRF) vulnerability",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-144009",
+      "source": "CVEFeed",
+      "published": "2026-12-06T13:17:16+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-06T19:31:29.327017+00:00"
+    },
+    {
+      "id": "c39dfd6cf1533794bf20dd5445c900fc9772dfef855b642bf14748d6065d6f4a",
+      "title": "CVE-2026-144008 - WordPress WPCafe plugin < 3.1.1 - Cross Site Request Forgery (CSRF) vulnerability",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-144008",
+      "source": "CVEFeed",
+      "published": "2026-12-06T13:17:16+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-06T19:31:29.327017+00:00"
+    },
+    {
+      "id": "6552164553f5dde22335389e00776b6e2d65c66b56cb26c799bdcac4beecb5d6",
+      "title": "CVE-2026-144007 - WordPress EventPrime plugin < 4.4.1.0 - Cross Site Request Forgery (CSRF) vulnerability",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-144007",
+      "source": "CVEFeed",
+      "published": "2026-12-06T13:17:16+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-06T19:31:29.327017+00:00"
+    },
+    {
+      "id": "0e960b9bc8f24319d86a1e8ece89a18fe0a9e32564ad7b472d5a05f20aa83de7",
+      "title": "Fortinet Cybersecurity Predictions 2027 - TeknoGadyet",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYmE4QTFfSEIwb0N2ZmVVblZNcmwydmVTYllER2E5QV9HU0U2N2NxQ1NUTmJSZXFFV0NRM1h0Mmk4R1U2azFBakhhekVVempRSndYaURiNDJYNHRpUXdNczJqN1BLemtPLUhXZVlWemhUX2JxZ1V4akwwSXlDbUhhbGtMM3ZmQVE?oc=5",
+      "source": "Google News: cybersecurity zero-day actively exploited",
+      "published": "2026-12-06T11:45:00+00:00",
+      "tags": [
+        "Vendors"
+      ],
+      "delivered": "2026-12-06T19:31:29.327017+00:00"
+    },
+    {
+      "id": "8ee532e95843d6a7c6c1b8a6458e83a123bc0d2fe4156e8fb1785de2bcef7c5e",
+      "title": "CERT-In issues critical advisory, urges organisations to prepare for quantum-safe encryption - ET Enterprise AI",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOeHNNbDFkNXRXaUhsSW1tRVZlSW1MSFpEOEpIRDNxRHlmNzlHZmxtamJQYkk3XzVtMFVJcGtsQVhFdnU2Z01QUTFMYzZPbEM2a0FVRUpkekJLRWxpeHYxZ3dYZnJrZHNOSE9PczYzVWdVZW1QUGtDOE85SFkyYTlzMjNlZXpaMkNoWVJrR0puc1BQN3dJZnVfNDFtb2R4QTRFN2VPNGxfaHFuSENEaVk2a1hIRk5Gc1h6bXBPOFJZY2NqRGtXRTBQdEhKOFhpOHJKTkxfS3gtc0J4bkVGV0hSX1FBOWRKYlRzMlNDdE53eUdEMVI3TjQzeNIB_gFBVV95cUxQUjU3S3BJNjN6cl9oZC1wQVBnYk9hb0JRQTF0djR2WnRQWTJ3ZUFuVmVrQXBZNHdXMk1QMWFKWmRkUFVRYnZHelY5bE9YVHdOXzdfLVpZaS1ORTBQWlZTd2ZOemNlRWhYYl9NVGtLXzRIeUw2S2FGZ0IwMzc4OS11aUlZSDBDZGF2ckhVV0gzdEg2eFZhbmlFY20zc1U0MFRIUGFBZjFWSXk1cXZTSHFvNl9Oc09iZGo1RkRkdnZwYXU3NDJ5bWg5SDlpNlhFTmZxM21uOF9QZk45a0dkRFJKeDI5ODMyMlJpQWZqdzJrVmk2VFBmVlFiZk5CYjZNdw?oc=5",
+      "source": "Google News: India cybersecurity CERT-In",
+      "published": "2026-12-06T08:19:48+00:00",
+      "tags": [
+        "India"
+      ],
+      "delivered": "2026-12-06T19:31:29.327017+00:00"
+    },
+    {
+      "id": "0a69afcd0ea5ae420c0f2914be40f42dade4a1daa67c77f7c272bfefc01ca172",
+      "title": "PH ransomware attacks more than double in 2026 - The Manila Times",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPa3dDN1RUTFl1RFBIQ1pROUhaNXJuTW1WZldMMjk2TFYyLUZRWUdkVkgxdnpZYjU1Z2gxTm1sZTE2QzVFSTQtRzdTZkNoTnFZZ2dmejFrWWQzbE9QbVdidjNVQm5DOFZMeTFhZW9nbGVvMlpHNTdyRGV3eWd6N3JwSjdEeEpGNldBQ1Jkc18ybHM3SkpYeWJZbDJRakZvOHhGQ1BkMU1CcU91M2piQnhXQWNLai1CNlhRaFdKNW5oTE5uWXfSAcMBQVVfeXFMT2t3QzdUVExZdURQSENaUTlIWjVybk1tVmZXTDI5NkxWMi1GUVlHZFZIMXZ6WWI1NWdoMU5tbGUxNkM1RUk0LUc3U2ZDaE5xWWdnZnoxa1lkM2xPUG1XYnYzVUJuQzhWTHkxYWVvZ2xlbzJaRzU3ckRld3lnejdycEo3RHhKRjZXQUNSZHNfMmxzN0pKWHliWWwyUWpGbzh4RkNQZDFNQnFPdTNqYkJ4V0FjS2otQjZYUWhXSjVuaExObll3?oc=5",
+      "source": "Google News: cybersecurity data breach ransomware",
+      "published": "2026-12-05T16:01:00+00:00",
+      "tags": [
+        "Breach"
+      ],
+      "delivered": "2026-12-06T19:31:29.327017+00:00"
+    },
+    {
+      "id": "e5f6f27cfa957bef67f2f54c1467304f45f2218b024c8963d706eaa615a8df59",
+      "title": "UK to Ban Ransomware Payments by Hospitals, Councils and Schools - ShiftDelete.Net",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Db25zNEhVd0F2LU5aZkxSRkNFamV4YjZVeE5zT3YyMjBzWVFRWWNfSFk1S0hzdUZmZWd3amhNVG9vQnBtUzZUZG9teUc4SC1UTmJDdy1Wc1gzdUJrRGVzQ3RVOGVQRVVjSUJjaEloYU1qSEVN?oc=5",
+      "source": "Google News: cybersecurity data breach ransomware",
+      "published": "2026-12-05T05:50:18+00:00",
+      "tags": [
+        "Breach"
+      ],
+      "delivered": "2026-12-06T19:31:29.327017+00:00"
+    },
+    {
+      "id": "cd2e87280e9aafc4c82940b2f14d474991c539daefa60f70f3af9d152bc273f2",
+      "title": "CrowdStrike Named a Leader in the 2026 Frost Radar&trade; for Endpoint Security",
+      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-in-2026-frost-radar-endpoint-security/",
+      "source": "CrowdStrike",
+      "published": null,
+      "tags": [
+        "Vendors"
+      ],
+      "delivered": "2026-12-06T19:31:29.327017+00:00"
+    },
+    {
+      "id": "02921340f5f270bca11eccdf9318e4c134dd661346194e2d2f2169054ab5d787",
+      "title": "How CrowdStrike SafeMind Decision Models Catch Malicious Prompts at Scale",
+      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-safemind-decision-models-catch-malicious-prompts/",
+      "source": "CrowdStrike",
+      "published": null,
+      "tags": [
+        "Vendors"
+      ],
+      "delivered": "2026-12-06T19:31:29.327017+00:00"
+    },
+    {
+      "id": "14b3c9024a644bfeb89686c7e2fc3140d339e5007812f5e0d9a674969581daab",
+      "title": "CrowdStrike Secures AI Agents and the AWS Workloads Behind Them",
+      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-secures-ai-agents-and-aws-workloads/",
+      "source": "CrowdStrike",
+      "published": null,
+      "tags": [
+        "Vendors"
+      ],
+      "delivered": "2026-12-06T19:31:29.327017+00:00"
+    },
+    {
+      "id": "3f1a893fa64c5c72e57667100745188c275e424c9ca7f5be0288f2094a6951b7",
+      "title": "How Session Token Theft Works and How CrowdStrike Stops It",
+      "url": "https://www.crowdstrike.com/en-us/blog/how-session-token-theft-works-how-crowdstrike-stops-it/",
+      "source": "CrowdStrike",
+      "published": null,
+      "tags": [
+        "Vendors"
+      ],
+      "delivered": "2026-12-06T19:31:29.327017+00:00"
+    },
+    {
+      "id": "c36cb0b78c43c5687fa54df5d2e376112c76663656efb3a4eeeae02692e449f4",
+      "title": "At AWS re:Invent, CrowdStrike Connects Build to Runtime to Secure the Cloud AI Runs On",
+      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-connects-build-to-runtime-aws-reinvent/",
+      "source": "CrowdStrike",
+      "published": null,
+      "tags": [
+        "Vendors"
+      ],
+      "delivered": "2026-12-06T19:31:29.327017+00:00"
     }
   ],
   "health": {
