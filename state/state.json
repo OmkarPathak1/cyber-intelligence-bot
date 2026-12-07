@@ -121,7 +121,32 @@
     "35fc364d078f702907623979a38dc4a083d0c10f2bd33b667292519d9cb93069": "2026-12-07T01:28:37.088060+00:00",
     "b81f3e2314e9dcbfb0c19b046f5043b3a7f69b9194a0cbeb0fd52b20e341491e": "2026-12-07T01:28:37.088060+00:00",
     "24a4e5820ab496ce6389a9d875abde689431fdc61ef5272079e1469931ed3223": "2026-12-07T01:28:37.088060+00:00",
-    "9177f6a93915e92cbf469fb965c67ae0fa6cb94292d366a21d94be5e37cb133f": "2026-12-07T01:28:37.088060+00:00"
+    "9177f6a93915e92cbf469fb965c67ae0fa6cb94292d366a21d94be5e37cb133f": "2026-12-07T01:28:37.088060+00:00",
+    "7cd283492768bfed96738e06104b11356b15896cbc33d20eccc2f4f027b49554": "2026-12-07T10:29:22.216223+00:00",
+    "acdf0402b46ac0351a2642e263c59b629a900451919636513b7a12cf61263491": "2026-12-07T10:29:22.216223+00:00",
+    "74db4de0b5b0220678a2a496157b286e57775621daa57bf3dc9646e1610a7857": "2026-12-07T10:29:22.216223+00:00",
+    "7ecae252a787cf9274f122b92755661e02dd30fec81613543f9983730a6ec375": "2026-12-07T10:29:22.216223+00:00",
+    "df8b5bce1b8611436cde8adcb43424abaff657a37f5f9f1b2d5927721024b45d": "2026-12-07T10:29:22.216223+00:00",
+    "9d72acd79e5bf25db9cd5e634d61c8d346312cf5fd54f485cf4f30283a3f4b36": "2026-12-07T10:29:22.216223+00:00",
+    "c7d5592503bbad013c70e0fb1821935cd65076cadef7d4b3dbf9b29310b6895f": "2026-12-07T10:29:22.216223+00:00",
+    "48d7f6b9cdbd455dba1e601001f58fa110e17cf65d8873d892f55c0aa9f6b492": "2026-12-07T10:29:22.216223+00:00",
+    "7952af58a0195a5e6b4972396518d9c24796e3e0bd8cddd7f5ec97254fee90ea": "2026-12-07T10:29:22.216223+00:00",
+    "ac2b332fad8cee57e5725f02f727e6f4572cbecd7e51f738fde79097242c7950": "2026-12-07T10:29:22.216223+00:00",
+    "2342f865116cd207db264025e7c771b9259bd0fb636d8f43a6983945aa03df9a": "2026-12-07T10:29:22.216223+00:00",
+    "76c5de85f8b991fe3c3ca4cc11ef51f8acffb2e53f57d8f5bb174a3916c0e976": "2026-12-07T10:29:22.216223+00:00",
+    "e8bf863d763e9b774d6e6fb8f75ee278948514558cf7bdda9d23f8eb5dad472d": "2026-12-07T10:29:22.216223+00:00",
+    "8e4ff0a957b5a41ff5fa53cf712e77a5aa79e3e4d534c1275c8778dee28f79b8": "2026-12-07T10:29:22.216223+00:00",
+    "ad7f175eece379501376d849e42cbb1f286d993d3953727f902d67b0b6f07a23": "2026-12-07T10:29:22.216223+00:00",
+    "b7e2a9972b79143b07cca10016a7786fdb43f584cbecb5b1b462feaf9291ae51": "2026-12-07T10:29:22.216223+00:00",
+    "c6ea67c85e63ab9ca344cadb4697fbd6db3d0b77fa0999d98951f4cd3d9498c0": "2026-12-07T10:29:22.216223+00:00",
+    "047660a5c70eaf16fc24a377ba300d8b2384a2a77a3d66369e36eb2b7412a30a": "2026-12-07T10:29:22.216223+00:00",
+    "f4cd269b76c4346f62b4338f7666d0f8d61ea0b79fc1f245f55db83c3a56d830": "2026-12-07T10:29:22.216223+00:00",
+    "5dd4fd6857116406e1f8ad8b7e28b76d2c8067a0b6a005aeb85d528b88179ba9": "2026-12-07T10:29:22.216223+00:00",
+    "3b2f098769486fa452fcaa5fbb6f77413222e298542add72028bbeaca5b08d93": "2026-12-07T10:29:22.216223+00:00",
+    "b24b8e88084fd72fb30de52b1578512f46a81457b815c15ad1b61c125f54df1f": "2026-12-07T10:29:22.216223+00:00",
+    "ce17ef22e4d69085fa13284c2cda10e2c509a4f34aa1bcfeddb0a0b1c59e96a9": "2026-12-07T10:29:22.216223+00:00",
+    "37ccff9df7f216f9979d0fbe61c3398e358fdb1502c9211a496c0d45a4bdbd5c": "2026-12-07T10:29:22.216223+00:00",
+    "759c1285b52a274094fe2c8279a46046c534ff7684b74e7e9727a9cfe4b337e2": "2026-12-07T10:29:22.216223+00:00"
   },
   "history": [
     {
@@ -1467,6 +1492,289 @@
         "Vulnerability"
       ],
       "delivered": "2026-12-07T01:28:37.088060+00:00"
+    },
+    {
+      "id": "7cd283492768bfed96738e06104b11356b15896cbc33d20eccc2f4f027b49554",
+      "title": "Microsoft Exchange hit by zero-day critical vulnerability - Cybernews",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQT1F2Q0NPRFduVUN1SVRYZF9lNnJxSkdBX2hwMllpeTU4dXcyenNhaW1PN2FEOGN5NVlOYjNLek5wajNyUXZSUktGYzJvYmhWYlJWM3BFdHRnbnh5ZFZjNEg3T1BBQnU3UG1FTzN1WFNrTUVTQ3lrLTg5ZXVKaTk0XzB5RUhMT1VuSE9Sa0N4MTZ0ZjA?oc=5",
+      "source": "Google News: cybersecurity zero-day actively exploited",
+      "published": "2026-12-07T10:00:58+00:00",
+      "tags": [
+        "Vulnerability",
+        "Vendors"
+      ],
+      "delivered": "2026-12-07T10:29:22.216223+00:00"
+    },
+    {
+      "id": "acdf0402b46ac0351a2642e263c59b629a900451919636513b7a12cf61263491",
+      "title": "Where Are We on Ransomware Attacks? NordLaver Intelligence Has Data - - Insurance Edge",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMHBKSGg0YVhSdFhZaWZqUTg1OEFnTVhxWlFKZTlaTnUxX2JqYkk0dTBOYTRyR3FBQnh3SUsyaVVaMFVuQTE3SkVhNDhFNGRNamxkUHoxSlVHMEsxczdObjdKT3BRVUphVUhXenRNbkNnT2RVbkZHdHY5TWVXcFBlSlp5OW9wQUFOU0tkX1hpd01UREJzcUQ3TUllajlBdWhpMTc1M1c2enA?oc=5",
+      "source": "Google News: cybersecurity data breach ransomware",
+      "published": "2026-12-07T09:59:56+00:00",
+      "tags": [
+        "Breach"
+      ],
+      "delivered": "2026-12-07T10:29:22.216223+00:00"
+    },
+    {
+      "id": "74db4de0b5b0220678a2a496157b286e57775621daa57bf3dc9646e1610a7857",
+      "title": "Microsoft Active Directory Flaw Could Let Hackers Gain SYSTEM Privileges, PoC Released - CyberSecurityNews",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRUtZdXdtSjkzWkRSbEU4bUZSMkl2QU4yRHM1LXFOM2wxU2d5VTJVOGdxbmdlTHItdlZDUmd5VGFXd1FuSm05T2xEX2RsUlhqVVhFd3EzWEZMeU5FZ2ZyTXV0ZXFWU05pbkFkYm93Qi1zSGV6bXF1bW1IRWFrYWdSUtIBhgFBVV95cUxPWlhVQUVlQjBCUzY1aUNLRUdaMmEzcXloRWIxVElPblVjRU1sazZ0ZVd2d0VrUjYwanFsTGw5SEV0LTVyR05fa2VHOWtyUEpTYXFNZi1vX0Y5clRfNDB1NEJkdC05bTEyc3NjQWdKUzhyNjJmS1pFb3dqbW10bzI4Y2xJQTNndw?oc=5",
+      "source": "Google News: cybersecurity zero-day actively exploited",
+      "published": "2026-12-07T09:56:15+00:00",
+      "tags": [
+        "Vendors"
+      ],
+      "delivered": "2026-12-07T10:29:22.216223+00:00"
+    },
+    {
+      "id": "7ecae252a787cf9274f122b92755661e02dd30fec81613543f9983730a6ec375",
+      "title": "News - Accenture hit by INC ransomware attack, 35GB of corporate data stolen - teiss",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcmg3SHJtRHNTamZ5QTlVVWRiUDNWS1E2azB5MGRqNlhpdmdrVm1HeDhubkV2Q0RoU3ZWcmJIWWoyX21Fb3Vhd2Z4YkRHemdPOXdUU3lYbU8zWkM3eHJxS0o3TzhyZTlCbDd4aGlZSVNWOVVYcXozaE1MN0dWTVd6d05STTQ2VmgtcjAyMVVGazVid3JhWm81dzAxejVnNE82WHVNZ3NB?oc=5",
+      "source": "Google News: cybersecurity data breach ransomware",
+      "published": "2026-12-07T09:44:14+00:00",
+      "tags": [
+        "Breach"
+      ],
+      "delivered": "2026-12-07T10:29:22.216223+00:00"
+    },
+    {
+      "id": "df8b5bce1b8611436cde8adcb43424abaff657a37f5f9f1b2d5927721024b45d",
+      "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+      "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
+      "source": "SecurityWeek",
+      "published": "2026-12-07T09:35:00+00:00",
+      "tags": [
+        "CyberNews"
+      ],
+      "delivered": "2026-12-07T10:29:22.216223+00:00"
+    },
+    {
+      "id": "9d72acd79e5bf25db9cd5e634d61c8d346312cf5fd54f485cf4f30283a3f4b36",
+      "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+      "source": "BleepingComputer",
+      "published": "2026-12-07T09:34:17+00:00",
+      "tags": [
+        "Vulnerability",
+        "Vendors"
+      ],
+      "delivered": "2026-12-07T10:29:22.216223+00:00"
+    },
+    {
+      "id": "c7d5592503bbad013c70e0fb1821935cd65076cadef7d4b3dbf9b29310b6895f",
+      "title": "CISA warns of actively exploited Microsoft Azure vulnerability - BleepingComputer",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWHI0NTFLNFV5VDVRcDkzUXNZeXlWVVkxbDY2Z2ZMVENyZ0xlbmhCZURrcDctQzUtbzdkN0Rha3Bjb29obFZDVTF3dUhQUnQ0Yk1JUFFtWlhvbUFFQmRaMGV6ZWtwMWF2Zks0VC1qVFVza3dobk81ekNMd3RheDdoeFhjaF94TURrelZhb1dRRGNyN2t0U0YyNFdVU0pmZ0YxdDVaQWc2Rk04dHg3NUdF0gG0AUFVX3lxTE1ZMzJIXzJ1RUpqYlR0MndWdVRxWGZCU1JvcHhmYi03YmxjOU1BaTJJcTN5cEF5OWF1UHhCZV9mVWJsLXNRd3VsUDlRTlJCMjUtSW5UeTJiY0x2NHREU193NFpxcDNRcHhCVk9IdW9DNENGSXBMc2lZQzdTN1BsbWZONzIteVBkRDJOMmdSTnlYOUE4WHRhMzVGR1lqT3NReW9mWldWQ3BRWlFIOHBsTTZ3S2Uybg?oc=5",
+      "source": "Google News: cybersecurity zero-day actively exploited",
+      "published": "2026-12-07T09:34:17+00:00",
+      "tags": [
+        "Vulnerability",
+        "Vendors"
+      ],
+      "delivered": "2026-12-07T10:29:22.216223+00:00"
+    },
+    {
+      "id": "48d7f6b9cdbd455dba1e601001f58fa110e17cf65d8873d892f55c0aa9f6b492",
+      "title": "Microsoft Warns of an Exploited Exchange Server Zero-Day With No Patch Yet - gHacks",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNHlHeEx2dEF4NEMyLUFZQU1Nc1pJQnNKODVfSWFlUmV2LWh1ZmVoQ3h5bXZya1VRMHpDWFFzTEVqZkJDekE5S1R6bm15dWl5UU45d2NJUEVpQi0tRWNQVjF0RVJKTU5FcU9JSHdUQm5CUjBGbnI4bWZCNTRKSS15N3hHZWNtVHF1ZWxaNWRhTldVZ183V2hEU3J4RFRad3htYzR3RVJ4Q0lURGRaM2c?oc=5",
+      "source": "Google News: cybersecurity zero-day actively exploited",
+      "published": "2026-12-07T09:29:09+00:00",
+      "tags": [
+        "Vulnerability",
+        "Vendors"
+      ],
+      "delivered": "2026-12-07T10:29:22.216223+00:00"
+    },
+    {
+      "id": "7952af58a0195a5e6b4972396518d9c24796e3e0bd8cddd7f5ec97254fee90ea",
+      "title": "CVE-2026-146463 - Excellent Infotek｜Electronic Bulletin Board System - Arbitrary File Upload",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-146463",
+      "source": "CVEFeed",
+      "published": "2026-12-07T09:18:53+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-07T10:29:22.216223+00:00"
+    },
+    {
+      "id": "ac2b332fad8cee57e5725f02f727e6f4572cbecd7e51f738fde79097242c7950",
+      "title": "CVE-2026-146441 - Lookyloo Server-Side Request Forgery via Unrestricted Remote Lookyloo Push Endpoint",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-146441",
+      "source": "CVEFeed",
+      "published": "2026-12-07T09:18:52+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-07T10:29:22.216223+00:00"
+    },
+    {
+      "id": "2342f865116cd207db264025e7c771b9259bd0fb636d8f43a6983945aa03df9a",
+      "title": "CVE-2026-146432 - Pandora Missing Authorization Checks Allow Unauthenticated Access to Submission Data via Task UUID",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-146432",
+      "source": "CVEFeed",
+      "published": "2026-12-07T09:18:52+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-07T10:29:22.216223+00:00"
+    },
+    {
+      "id": "76c5de85f8b991fe3c3ca4cc11ef51f8acffb2e53f57d8f5bb174a3916c0e976",
+      "title": "CVE-2026-146430 - Lookyloo CapturePrivate endpoint re-issues access seeds for already-private captures without authorization",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-146430",
+      "source": "CVEFeed",
+      "published": "2026-12-07T09:18:52+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-07T10:29:22.216223+00:00"
+    },
+    {
+      "id": "e8bf863d763e9b774d6e6fb8f75ee278948514558cf7bdda9d23f8eb5dad472d",
+      "title": "CVE-2026-145875 - TOTOLINK LR350 cstecgi.cgi setModemImei os command injection",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-145875",
+      "source": "CVEFeed",
+      "published": "2026-12-07T09:18:51+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-07T10:29:22.216223+00:00"
+    },
+    {
+      "id": "8e4ff0a957b5a41ff5fa53cf712e77a5aa79e3e4d534c1275c8778dee28f79b8",
+      "title": "CVE-2026-142121 - Privilege Escalation from the ONLYOFFICE Service Account to Container Root",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-142121",
+      "source": "CVEFeed",
+      "published": "2026-12-07T09:18:45+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-07T10:29:22.216223+00:00"
+    },
+    {
+      "id": "ad7f175eece379501376d849e42cbb1f286d993d3953727f902d67b0b6f07a23",
+      "title": "CVE-2026-142119 - Unauthenticated Remote Code Execution Through ASP.NET ViewState",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-142119",
+      "source": "CVEFeed",
+      "published": "2026-12-07T09:18:45+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-07T10:29:22.216223+00:00"
+    },
+    {
+      "id": "b7e2a9972b79143b07cca10016a7786fdb43f584cbecb5b1b462feaf9291ae51",
+      "title": "CVE-2026-142118 - Authentication Token Forgery Due to a Shared Default Signing Key",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-142118",
+      "source": "CVEFeed",
+      "published": "2026-12-07T09:18:44+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-07T10:29:22.216223+00:00"
+    },
+    {
+      "id": "c6ea67c85e63ab9ca344cadb4697fbd6db3d0b77fa0999d98951f4cd3d9498c0",
+      "title": "Hackers Exploit OpenMage Magento Zero-Day Flaw to Install Web Shells on E-Commerce Servers - CyberSecurityNews",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpMnBJNzZUNnZfY3pQUGpRMmMySGM2MDVfdVRfMDVsYy1NMFhwemhULXZlV2FERG5IblRlQW5fQkZ1ZTU1c1pRY3BlUmt5QjdtQ2hIU1M3dm9lbTdOaUY4RXVuWlB3LXB5VXg3Wm530gFzQVVfeXFMTUUtMWZSU1M3ME1DRzJjX3RWaUUwNnJJYWZfNU9YRWwzbUw3S09DQWRCRy1zMFJ0NDhjU1B4aC1pTE1qdU10MFMtZ1ZOM3FHODIxVDc1XzVtNkJ6VUYyUDhuR0lPZnN4QWFjaG1vRnZfRXZXWQ?oc=5",
+      "source": "Google News: cybersecurity zero-day actively exploited",
+      "published": "2026-12-07T08:56:37+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-07T10:29:22.216223+00:00"
+    },
+    {
+      "id": "047660a5c70eaf16fc24a377ba300d8b2384a2a77a3d66369e36eb2b7412a30a",
+      "title": "Real-Time Enterprise Data Breach Tracker & Notification Ledger - Homeland411",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTWc4M3c3Z0VNRXlzdmRXZElObGxybHJTOWlOZHRnYXpyRWg0Y0lmZXRROXdvOUlQUklWaGpzNGdhelNfbEVtVnBBdV94WFBialdwSjA4QkFDOGdIZTBBSjRXZWQ1NVVRN1A2dkNvNkNocUtzOG9CaXlzd0FXX0lWdA?oc=5",
+      "source": "Google News: cybersecurity data breach ransomware",
+      "published": "2026-12-07T08:37:30+00:00",
+      "tags": [
+        "Breach"
+      ],
+      "delivered": "2026-12-07T10:29:22.216223+00:00"
+    },
+    {
+      "id": "f4cd269b76c4346f62b4338f7666d0f8d61ea0b79fc1f245f55db83c3a56d830",
+      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "published": "2026-12-07T08:30:41+00:00",
+      "tags": [
+        "Vulnerability",
+        "Vendors"
+      ],
+      "delivered": "2026-12-07T10:29:22.216223+00:00"
+    },
+    {
+      "id": "5dd4fd6857116406e1f8ad8b7e28b76d2c8067a0b6a005aeb85d528b88179ba9",
+      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks - BleepingComputer",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbmdxZFM0Vm9qV3N3ekhhOUpJTXFiaDN1bS1lVFFKazNLZ0kwWmdqSGJkRGVjYVA1TTlZZ0trWVFDVjRhSXZHRGVfeU5ia09XVmpMOEJIWFZiM0J1eEpyVkxGSXh2eTdjazdwYkdIR2pXTE5SV21SRlg3WXpQQ1JpVEE0RFZDeWhuNjdRZWI3WjdYWXpJdXE4cGNSSkNPU1F5SmlLY0ZfTnNGMVhkaVlUN0t30gG3AUFVX3lxTFBpQUJfTUNCUW9rNjNQdDJCSkJCU1pzUmczUFJXaHNYXzZibXZ6V2JRbDFYRmFFeXEzVFlfT0tHU1hHNjIwZnk4bExkRWJEM0dVUm41YzR0N05aYUotd0U3Q2UyczZCZUFtOU03Q3hpRVAyVldYVWFRTE10dzlRZDBGTnNjT0E4cEtwRUdhNFFuSV92alpWRlRJdVNkeThBX1VncnhfVzJsM2dfaE5HSXFnck8tOXdGdw?oc=5",
+      "source": "Google News: cybersecurity zero-day actively exploited",
+      "published": "2026-12-07T08:30:41+00:00",
+      "tags": [
+        "Vulnerability",
+        "Vendors"
+      ],
+      "delivered": "2026-12-07T10:29:22.216223+00:00"
+    },
+    {
+      "id": "3b2f098769486fa452fcaa5fbb6f77413222e298542add72028bbeaca5b08d93",
+      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+      "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+      "source": "The Hacker News",
+      "published": "2026-12-07T08:28:10+00:00",
+      "tags": [
+        "ThreatIntel"
+      ],
+      "delivered": "2026-12-07T10:29:22.216223+00:00"
+    },
+    {
+      "id": "b24b8e88084fd72fb30de52b1578512f46a81457b815c15ad1b61c125f54df1f",
+      "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+      "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+      "source": "SecurityWeek",
+      "published": "2026-12-07T07:48:45+00:00",
+      "tags": [
+        "Vulnerability",
+        "Vendors"
+      ],
+      "delivered": "2026-12-07T10:29:22.216223+00:00"
+    },
+    {
+      "id": "ce17ef22e4d69085fa13284c2cda10e2c509a4f34aa1bcfeddb0a0b1c59e96a9",
+      "title": "Microsoft Warns of Exploited Exchange Zero-Day - SecurityWeek",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ3Z0QWxWcTJIOHhDZlc2NmhjN2o1SFAwMDc0WVpiWnJCNmdCQkZid0RrTlVjSmR6VkFHcExPZ29iTUI5aVhBWEx1cjNPeU83WVU1TkREZGh6OGx5Q1pjaTdvaXpuZ0NMQlN3TUoycTdKSW01d19UYVBWTkhJV214S29n0gGHAUFVX3lxTE5EOFNPMkZpeGFuT3Zqc2xlMUk3Nko0T0hxR0VKQmI1ZTdIVXdvaXdlRzBobkh4QjFKWUNlaVp0cWVzLXZCdlVoWnBweUhlTzVWQkZVejZWUlA5dl9fWnBscHQxRFhZODRxN21yWUplb1lOdVo5cWV5ZldNYS1Sc0plMWJQVTU0NA?oc=5",
+      "source": "Google News: cybersecurity zero-day actively exploited",
+      "published": "2026-12-07T07:48:45+00:00",
+      "tags": [
+        "Vulnerability",
+        "Vendors"
+      ],
+      "delivered": "2026-12-07T10:29:22.216223+00:00"
+    },
+    {
+      "id": "37ccff9df7f216f9979d0fbe61c3398e358fdb1502c9211a496c0d45a4bdbd5c",
+      "title": "Hackers Are Actively Exploiting Exchange 0-Day Flaw to Target Outlook Webmail Users - CyberSecurityNews",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VTm04QWJYTWtVdkV6RHktNVB4ZlQtOUt2eW9zTkxBNFo4MlRhM2tqTGpSNmtzV0c1NEVUY2J4RmZGbnNIX1NDUU5HOVdaeHI1bUJtR2JlRHhpbkk3SkZDVVRnbXlneEJOa1puV1BNZ9IBdEFVX3lxTE5OQjdKSWhuWUozSnBfVXJ3OTBIemNlNk1RYTNLdnJfY2t5RlpZQ0ZMb3BxeGlKM2F6V25GRzFiVW1xcllBYjRwenZESWRZOHBSVlpxZHhiQXZ2WlNGa1VOR25OSk9FaS02aDdHaDRjeUlwTkVZ?oc=5",
+      "source": "Google News: cybersecurity zero-day actively exploited",
+      "published": "2026-12-07T07:31:37+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-07T10:29:22.216223+00:00"
+    },
+    {
+      "id": "759c1285b52a274094fe2c8279a46046c534ff7684b74e7e9727a9cfe4b337e2",
+      "title": "Hackers Use AntiFox AI Tool to Breach Microsoft IIS Servers and Steal AWS Credentials - CyberSecurityNews",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ENjVjRFlQa3NZcExDcDNBWmU5RHhSTTlyVjZOUjFhY1RWRUlhb2N5UUc2QWQ4M1pyYld6aG9ESGtwWWozYWEybTV5ZG9uUTB1aE0zSzZoYXAxRXl0Z2R0QklCQlF5aTl3aDFTYVVUTdIBb0FVX3lxTE9ENjVjRFlQa3NZcExDcDNBWmU5RHhSTTlyVjZOUjFhY1RWRUlhb2N5UUc2QWQ4M1pyYld6aG9ESGtwWWozYWEybTV5ZG9uUTB1aE0zSzZoYXAxRXl0Z2R0QklCQlF5aTl3aDFTYVVUTQ?oc=5",
+      "source": "Google News: cybersecurity zero-day actively exploited",
+      "published": "2026-12-07T07:23:36+00:00",
+      "tags": [
+        "Vendors"
+      ],
+      "delivered": "2026-12-07T10:29:22.216223+00:00"
     }
   ],
   "health": {
@@ -3325,6 +3633,6 @@
   ],
   "kev_initialized": true,
   "paused": false,
-  "digest": "2026-12-06",
+  "digest": "2026-12-07",
   "custom": {}
 }
