@@ -96,7 +96,32 @@
     "02921340f5f270bca11eccdf9318e4c134dd661346194e2d2f2169054ab5d787": "2026-12-06T19:31:29.327017+00:00",
     "14b3c9024a644bfeb89686c7e2fc3140d339e5007812f5e0d9a674969581daab": "2026-12-06T19:31:29.327017+00:00",
     "3f1a893fa64c5c72e57667100745188c275e424c9ca7f5be0288f2094a6951b7": "2026-12-06T19:31:29.327017+00:00",
-    "c36cb0b78c43c5687fa54df5d2e376112c76663656efb3a4eeeae02692e449f4": "2026-12-06T19:31:29.327017+00:00"
+    "c36cb0b78c43c5687fa54df5d2e376112c76663656efb3a4eeeae02692e449f4": "2026-12-06T19:31:29.327017+00:00",
+    "b9c7ccc4e5fec43adf0f7ad1291658a3a1bdedbd6ce0757c1fb52d92e213345f": "2026-12-07T01:28:37.088060+00:00",
+    "18795ca49bdc85265a15c3696e716a7bfb003dbd1d2d927ca241d4618c7ade3b": "2026-12-07T01:28:37.088060+00:00",
+    "2b10ccf8db47baa4649c4c68a4d7539801af9b9f54b92b711744b23304c8c05d": "2026-12-07T01:28:37.088060+00:00",
+    "b7db315819e26481f40aafa5194ffd837f4569ed83c511c4df4ea79090ff5830": "2026-12-07T01:28:37.088060+00:00",
+    "dbaedacd105c95534262fdb457760c58358cbc4f9b5bd63369294e26ddd14712": "2026-12-07T01:28:37.088060+00:00",
+    "afb17754f4a0037092da9bd62ff24899fbba581652471ec18de5468dd8d97cc9": "2026-12-07T01:28:37.088060+00:00",
+    "25ba6039cd751ca40a3e41b7f4595b0369c3891fbc5db3447c88d63fa036dd55": "2026-12-07T01:28:37.088060+00:00",
+    "efe981b207432ff0d402b0db4ef33c16b820c1e9a32cbea6fa12141bac642d60": "2026-12-07T01:28:37.088060+00:00",
+    "f5e673017c10da86834c4e336cbba4432a3f3f583d74917c5d15dc30f63790aa": "2026-12-07T01:28:37.088060+00:00",
+    "c501e7b4c11afa53b077d00d9374aee87c9c2e193e75ea98fdd96e250b1bc581": "2026-12-07T01:28:37.088060+00:00",
+    "5070dcf5cad772a14b09ea75d49cc0c3bf7a26c4e9de902cf986e788828d6305": "2026-12-07T01:28:37.088060+00:00",
+    "1222f05d1d49e96f7c938a2442ab0b677889bf26a39be5f5d2a4700242d95a3b": "2026-12-07T01:28:37.088060+00:00",
+    "9203aa5e53455ce27acd58c7f8a5cf70fda35e1dff087b82c7d13bf367f70791": "2026-12-07T01:28:37.088060+00:00",
+    "84b77dc3e80784e3369d9e7388c8152aa00540a2732e77f78797b1c11d568a52": "2026-12-07T01:28:37.088060+00:00",
+    "44e53004e6a655aaa7c0ac5780aa359b78c0d341bed2715ad171bb4f42c206c3": "2026-12-07T01:28:37.088060+00:00",
+    "43bc1d289fd69b3d88f2d5c32b8e222aa6668be6c6206bc89dc62cfbae362135": "2026-12-07T01:28:37.088060+00:00",
+    "05c347680964463251ab51f0e66ae0693876cbb7fc5ade0987ed1c2192c2afb6": "2026-12-07T01:28:37.088060+00:00",
+    "99fdc8c18cc89734f96e3e5b1225af9a29c7ee94f2667abb00ffdb515841a818": "2026-12-07T01:28:37.088060+00:00",
+    "e88fa1f9166fd42a76aa11b8714e9c5e38861ba7d66aefa008335aa6b365d53c": "2026-12-07T01:28:37.088060+00:00",
+    "5371e414012612c1b779a001b9d9a861c577c7e847c37448dbc61aaa8f467ed4": "2026-12-07T01:28:37.088060+00:00",
+    "1e2ca04ffcada873594d91c61256704bf97d36084b63739ca545751e6cde0251": "2026-12-07T01:28:37.088060+00:00",
+    "35fc364d078f702907623979a38dc4a083d0c10f2bd33b667292519d9cb93069": "2026-12-07T01:28:37.088060+00:00",
+    "b81f3e2314e9dcbfb0c19b046f5043b3a7f69b9194a0cbeb0fd52b20e341491e": "2026-12-07T01:28:37.088060+00:00",
+    "24a4e5820ab496ce6389a9d875abde689431fdc61ef5272079e1469931ed3223": "2026-12-07T01:28:37.088060+00:00",
+    "9177f6a93915e92cbf469fb965c67ae0fa6cb94292d366a21d94be5e37cb133f": "2026-12-07T01:28:37.088060+00:00"
   },
   "history": [
     {
@@ -1167,6 +1192,281 @@
         "Vendors"
       ],
       "delivered": "2026-12-06T19:31:29.327017+00:00"
+    },
+    {
+      "id": "b9c7ccc4e5fec43adf0f7ad1291658a3a1bdedbd6ce0757c1fb52d92e213345f",
+      "title": "India's CERT-In warns businesses about 'harvest now, decrypt later' threat - NewsBytes",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRHhJc3pfRnRxTVlhMTcyRDRQVFprMzItdXoyd2d5cEdhVEJPNjhjc3dCbmM2dEhTdHRGSmJPbWRfRXdVVUluLUVPY1NiVUExY0s2eXVucDA4ckdZdm9Fbk9VTk94SDhmN3dVdWExbWtFVlloMUVHZHNKTFE0YTFUWHhmaEhiYmJXaXRaT2Fwak8yZWlvRFd1RG5fejhxbUhVRHFYbTVmRkxHM1RMNWNjYXd2MURjWVlr?oc=5",
+      "source": "Google News: India cybersecurity CERT-In",
+      "published": "2026-12-07T01:15:53+00:00",
+      "tags": [
+        "India"
+      ],
+      "delivered": "2026-12-07T01:28:37.088060+00:00"
+    },
+    {
+      "id": "18795ca49bdc85265a15c3696e716a7bfb003dbd1d2d927ca241d4618c7ade3b",
+      "title": "Security Roundup: New AI Guidance, UK Ransomware Proposal and DPP Law Ruling · cyber.hendryadrian.com - Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB3cG82ZlI4U2FMUWdYSVMzdkJmUXFSNmoyd3FkeTl2Q0FvSGd2Qm95OVBlSmk3R2RRcklj?oc=5",
+      "source": "Google News: cybersecurity data breach ransomware",
+      "published": "2026-12-07T00:50:21+00:00",
+      "tags": [
+        "Breach"
+      ],
+      "delivered": "2026-12-07T01:28:37.088060+00:00"
+    },
+    {
+      "id": "2b10ccf8db47baa4649c4c68a4d7539801af9b9f54b92b711744b23304c8c05d",
+      "title": "CVE-2026-144700 - Octopus Server Active Directory Authentication Improper Input Validation",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-144700",
+      "source": "CVEFeed",
+      "published": "2026-12-06T23:39:09+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-07T01:28:37.088060+00:00"
+    },
+    {
+      "id": "b7db315819e26481f40aafa5194ffd837f4569ed83c511c4df4ea79090ff5830",
+      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "source": "BleepingComputer",
+      "published": "2026-12-06T21:27:55+00:00",
+      "tags": [
+        "CyberNews"
+      ],
+      "delivered": "2026-12-07T01:28:37.088060+00:00"
+    },
+    {
+      "id": "dbaedacd105c95534262fdb457760c58358cbc4f9b5bd63369294e26ddd14712",
+      "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
+      "url": "https://isc.sans.edu/diary/rss/33578",
+      "source": "SANS ISC",
+      "published": "2026-12-06T21:21:01+00:00",
+      "tags": [
+        "CyberNews"
+      ],
+      "delivered": "2026-12-07T01:28:37.088060+00:00"
+    },
+    {
+      "id": "afb17754f4a0037092da9bd62ff24899fbba581652471ec18de5468dd8d97cc9",
+      "title": "Liberty Mutual investigates data breach after hackers email customers",
+      "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "source": "BleepingComputer",
+      "published": "2026-12-06T21:01:30+00:00",
+      "tags": [
+        "Breach"
+      ],
+      "delivered": "2026-12-07T01:28:37.088060+00:00"
+    },
+    {
+      "id": "25ba6039cd751ca40a3e41b7f4595b0369c3891fbc5db3447c88d63fa036dd55",
+      "title": "Acronis Patches Actively Exploited Backup Flaw - Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ3g1M05TZVI1MXpIUEpQU3Q2ZWZ0bW1NckFmSWpMUUU3bU9LaUFOWDIwOWJyMlFnQlV0SjlZZnhpUzc2TFpvdWphelhYM3hKQ20tYmo2T215TGxCd2lLZ0lJSXRjQzlzengwWE5EZ2FGQ19JQm1ORDdCRi05ay1fc3ZrZnJJTzZMSGFoY0F2cw?oc=5",
+      "source": "Google News: cybersecurity zero-day actively exploited",
+      "published": "2026-12-06T20:03:00+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-07T01:28:37.088060+00:00"
+    },
+    {
+      "id": "efe981b207432ff0d402b0db4ef33c16b820c1e9a32cbea6fa12141bac642d60",
+      "title": "CVE-2026-145832 - Team Fortress 2 before build 26876676 Heap Overflow via VScript NetProps.SetPropString",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-145832",
+      "source": "CVEFeed",
+      "published": "2026-12-06T19:17:01+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-07T01:28:37.088060+00:00"
+    },
+    {
+      "id": "f5e673017c10da86834c4e336cbba4432a3f3f583d74917c5d15dc30f63790aa",
+      "title": "CVE-2026-145831 - Tbed through 20240319 Path Traversal File Deletion via Upload Filename",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-145831",
+      "source": "CVEFeed",
+      "published": "2026-12-06T19:17:01+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-07T01:28:37.088060+00:00"
+    },
+    {
+      "id": "c501e7b4c11afa53b077d00d9374aee87c9c2e193e75ea98fdd96e250b1bc581",
+      "title": "CVE-2026-145829 - Contrast through 1.28.1 Attestation Evidence Not Bound to TLS Handshake",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-145829",
+      "source": "CVEFeed",
+      "published": "2026-12-06T19:17:00+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-07T01:28:37.088060+00:00"
+    },
+    {
+      "id": "5070dcf5cad772a14b09ea75d49cc0c3bf7a26c4e9de902cf986e788828d6305",
+      "title": "CVE-2026-145826 - Assinador Serpro before 4.6.0 Improper TLS Certificate Validation Enabling MITM",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-145826",
+      "source": "CVEFeed",
+      "published": "2026-12-06T19:17:00+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-07T01:28:37.088060+00:00"
+    },
+    {
+      "id": "1222f05d1d49e96f7c938a2442ab0b677889bf26a39be5f5d2a4700242d95a3b",
+      "title": "CVE-2026-145825 - Memphis through 1.4.4 Default Root Password Authentication Bypass",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-145825",
+      "source": "CVEFeed",
+      "published": "2026-12-06T19:16:59+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-07T01:28:37.088060+00:00"
+    },
+    {
+      "id": "9203aa5e53455ce27acd58c7f8a5cf70fda35e1dff087b82c7d13bf367f70791",
+      "title": "CVE-2026-145824 - Red Star OS 3.0 Local Privilege Escalation via securityd Socket",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-145824",
+      "source": "CVEFeed",
+      "published": "2026-12-06T19:16:59+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-07T01:28:37.088060+00:00"
+    },
+    {
+      "id": "84b77dc3e80784e3369d9e7388c8152aa00540a2732e77f78797b1c11d568a52",
+      "title": "CVE-2026-145823 - Red Star OS 3.0 OS Command Injection via duid Shared Memory",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-145823",
+      "source": "CVEFeed",
+      "published": "2026-12-06T19:16:59+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-07T01:28:37.088060+00:00"
+    },
+    {
+      "id": "44e53004e6a655aaa7c0ac5780aa359b78c0d341bed2715ad171bb4f42c206c3",
+      "title": "CVE-2026-145822 - Red Star OS 3.0 OS Command Injection via imagemount Privilege Escalation",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-145822",
+      "source": "CVEFeed",
+      "published": "2026-12-06T19:16:59+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-07T01:28:37.088060+00:00"
+    },
+    {
+      "id": "43bc1d289fd69b3d88f2d5c32b8e222aa6668be6c6206bc89dc62cfbae362135",
+      "title": "CVE-2026-145821 - Sim before 0.9.65 Path Traversal via /api/files/serve Public Prefix Check",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-145821",
+      "source": "CVEFeed",
+      "published": "2026-12-06T19:16:59+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-07T01:28:37.088060+00:00"
+    },
+    {
+      "id": "05c347680964463251ab51f0e66ae0693876cbb7fc5ade0987ed1c2192c2afb6",
+      "title": "CVE-2026-145820 - Dragonfly through 2.1.0 Pre-Authentication Memory Exhaustion via RESP Bulk Length Header",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-145820",
+      "source": "CVEFeed",
+      "published": "2026-12-06T19:16:58+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-07T01:28:37.088060+00:00"
+    },
+    {
+      "id": "99fdc8c18cc89734f96e3e5b1225af9a29c7ee94f2667abb00ffdb515841a818",
+      "title": "CVE-2026-145814 - MeterSphere 3.6.4-lts through 3.6.10-lts Authentication Bypass via ApiKeyHandler.getUser",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-145814",
+      "source": "CVEFeed",
+      "published": "2026-12-06T19:16:57+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-07T01:28:37.088060+00:00"
+    },
+    {
+      "id": "e88fa1f9166fd42a76aa11b8714e9c5e38861ba7d66aefa008335aa6b365d53c",
+      "title": "CVE-2026-145813 - Aptos Go SDK through 1.14.0 and 2.3.0 MultiKey BCS Deserialization Memory Exhaustion",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-145813",
+      "source": "CVEFeed",
+      "published": "2026-12-06T19:16:57+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-07T01:28:37.088060+00:00"
+    },
+    {
+      "id": "5371e414012612c1b779a001b9d9a861c577c7e847c37448dbc61aaa8f467ed4",
+      "title": "CVE-2026-145811 - Mycodo before 8.18.0 Missing Authentication on Pyro5 Daemon RPC Service",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-145811",
+      "source": "CVEFeed",
+      "published": "2026-12-06T19:16:57+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-07T01:28:37.088060+00:00"
+    },
+    {
+      "id": "1e2ca04ffcada873594d91c61256704bf97d36084b63739ca545751e6cde0251",
+      "title": "CVE-2026-145810 - NebulaGraph through 3.8.0 Missing Authentication in metad User Management RPCs",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-145810",
+      "source": "CVEFeed",
+      "published": "2026-12-06T19:16:56+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-07T01:28:37.088060+00:00"
+    },
+    {
+      "id": "35fc364d078f702907623979a38dc4a083d0c10f2bd33b667292519d9cb93069",
+      "title": "CVE-2026-145808 - Hugging Face Transformers before 5.25.0 Model Pin Bypass via /load_model",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-145808",
+      "source": "CVEFeed",
+      "published": "2026-12-06T19:16:56+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-07T01:28:37.088060+00:00"
+    },
+    {
+      "id": "b81f3e2314e9dcbfb0c19b046f5043b3a7f69b9194a0cbeb0fd52b20e341491e",
+      "title": "CVE-2026-145805 - FiftyOne through 1.22.1 CSRF RCE via /operators/execute Endpoint",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-145805",
+      "source": "CVEFeed",
+      "published": "2026-12-06T19:16:56+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-07T01:28:37.088060+00:00"
+    },
+    {
+      "id": "24a4e5820ab496ce6389a9d875abde689431fdc61ef5272079e1469931ed3223",
+      "title": "Transnet declares force majeure as malware disrupts five port terminals - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUWh0SGpWelgxWWRlVzQ5WGdKeFNhTUEtMVlNbm9LaHZFM21pcGgtSXdpRkZxR0pxWlhyT0Y1VThfUVF6N3hHU0lqell2M1RvdW0xVXF5S094aUYteUxCanNHc0tqY09hdGRLaTRGN2RTbFJxYmtCdUI5NmNpR1RJYjFiek12UHpsSmdpWlpUOExqMmJ4YldB?oc=5",
+      "source": "Google News: cybersecurity data breach ransomware",
+      "published": "2026-12-06T16:27:06+00:00",
+      "tags": [
+        "ThreatIntel"
+      ],
+      "delivered": "2026-12-07T01:28:37.088060+00:00"
+    },
+    {
+      "id": "9177f6a93915e92cbf469fb965c67ae0fa6cb94292d366a21d94be5e37cb133f",
+      "title": "CISA gives federal agencies until 7 December to fix three actively exploited Azure and PingIDM flaws - Business Upturn",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTTVPc1JMQlBsbW9qdFBmbkloTjFWVWNCVGp2VHlQUmhMeDU4cTBqS2dvZkplVlhIbnJ6blZBdzJjRlh3TGR1ekl6MUNidnV3YzA5bXdpd3dGTWNZa2p5VG1vR1Y2eXlCUHJJbmFVb2l0bkRCLWpZQ1VCcjQxOWdtQXU3WnQ4RE5qV3dCQ0V6aWx2MlFMU1VuaVlIbk1WMEI2Nk1zN3VTSUdVS01hQ0dka09WcXd4VkpZc0N3cE5HMnl2TkR6U0ktekdHTktKQXVlRVFfMm1iQXV4LTlxa3NOd2szeTlrUGEtVHc?oc=5",
+      "source": "Google News: cybersecurity zero-day actively exploited",
+      "published": "2026-12-06T14:55:23+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-07T01:28:37.088060+00:00"
     }
   ],
   "health": {
