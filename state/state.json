@@ -172,7 +172,32 @@
     "078e7df35e4bb81ac7f9adf89faac7c391422334b2d4ca6c2d541cf24eb9dd1c": "2026-12-07T23:59:58.835742+00:00",
     "33858efc2b7556a9c83dcbff3b7de8606736ebf36e551debc4f763ba06f49439": "2026-12-07T23:59:58.835742+00:00",
     "39b6178b51806d3d742389b13891f627a463f2fd52dece7d971e00ead6287929": "2026-12-07T23:59:58.835742+00:00",
-    "7638eff61e0e5b6740d9997c98cca813f0d5aa8e35feaf2765c39e06bf4e5c91": "2026-12-07T23:59:58.835742+00:00"
+    "7638eff61e0e5b6740d9997c98cca813f0d5aa8e35feaf2765c39e06bf4e5c91": "2026-12-07T23:59:58.835742+00:00",
+    "63a1306f02510b3a70da94417a7e125c68bf8a100a2973487daed761f3373c71": "2026-12-08T10:50:11.499271+00:00",
+    "fa9790d8472128eb3ab432cfcf83e3f66af8abc1af337249575acd4754306038": "2026-12-08T10:50:11.499271+00:00",
+    "66e45b108d3df6ff46003575e702870109d302ef4c6780ef49cc22d86080b90a": "2026-12-08T10:50:11.499271+00:00",
+    "3fe1e57a51d70c560ef6e81e6853f4e8e6844605fcd4bf506001a13b40345e88": "2026-12-08T10:50:11.499271+00:00",
+    "7456a532f7e7513893934404ab7e8b0f396d707ca762a06e789173c84fc2b771": "2026-12-08T10:50:11.499271+00:00",
+    "00bcc5cb5d2596f296686fc9623a2234c3fb7ca3a50611ce7f8ece2df5be47d7": "2026-12-08T10:50:11.499271+00:00",
+    "8e90fc33241c096e7bc60540274a9b37eefeec7fd747e87595adfada6e190392": "2026-12-08T10:50:11.499271+00:00",
+    "4c7cee641544cd684ab6d284ae0e81eb991c937b84203a379e95b902d3be4c7a": "2026-12-08T10:50:11.499271+00:00",
+    "f4df952927e00344bdf901b07733c9335df28532ff2b3a7ee550349a2a6d280f": "2026-12-08T10:50:11.499271+00:00",
+    "a0fbb068def7df9f1ff311659f57a443e2629deab889292e1efc1c04d489990c": "2026-12-08T10:50:11.499271+00:00",
+    "78c56aec1e1a1aec57578d4d74fa7c636123fe55eeaf8d011cd2ca5eab685bd4": "2026-12-08T10:50:11.499271+00:00",
+    "c7f053f4216cc0a4fb3832d950b18518bea9e9e626a31ee7d9b371bf726245c9": "2026-12-08T10:50:11.499271+00:00",
+    "8c58909327f7d5b739eb756a45d18fc6941346bce42bb1b195bb096a809eba2b": "2026-12-08T10:50:11.499271+00:00",
+    "17b287ebd44e62722d89fe3dea36d4ea546d689b66e430bc6b5e5cec8aa32647": "2026-12-08T10:50:11.499271+00:00",
+    "429a3ddc07f02750eac98fb94ca2f89cbdc3f5d146bfd10c04c128842c53cd59": "2026-12-08T10:50:11.499271+00:00",
+    "779a33069ae6f143b349e84e44c88feeb70c9bbea208458a0ac6c91c57e85439": "2026-12-08T10:50:11.499271+00:00",
+    "993d16f93a779a994c948c993ffe65c6836f283d714b6eb42dbf77c3ea431e1c": "2026-12-08T10:50:11.499271+00:00",
+    "aaf3b8d4c63f8191532d04d0963ae5e2f972eaae423e3424a6ab0874502fa88d": "2026-12-08T10:50:11.499271+00:00",
+    "814b9eed8b98e71955456863fc7a2ff2d68812f72cf4c5bdf692bc6cd2971e75": "2026-12-08T10:50:11.499271+00:00",
+    "1a99703fab2d95ab5e98576304fa85321ce9f8798a5a93160f04ee8b741971f6": "2026-12-08T10:50:11.499271+00:00",
+    "68af4b2c567d14d8a50fccde592271c6dadd6ab26ad01ab06be2138e147105ec": "2026-12-08T10:50:11.499271+00:00",
+    "6691177746984081f39a8be992088229022a1a3dff39228c993505fa8f95e734": "2026-12-08T10:50:11.499271+00:00",
+    "c1eee64061975d4c6b8817d5ed39e716f9e867147fcf27834d7ec1b39b901591": "2026-12-08T10:50:11.499271+00:00",
+    "98ad8776ae4e0717c128d9f12cdf2133a903f20bc254a43774045aa14ea122b2": "2026-12-08T10:50:11.499271+00:00",
+    "4f4c6e42a21ed15fb58712c9adb72003055daa753e45898766aefeb860e265bf": "2026-12-08T10:50:11.499271+00:00"
   },
   "history": [
     {
@@ -2090,6 +2115,281 @@
         "Vulnerability"
       ],
       "delivered": "2026-12-07T23:59:58.835742+00:00"
+    },
+    {
+      "id": "63a1306f02510b3a70da94417a7e125c68bf8a100a2973487daed761f3373c71",
+      "title": "Researcher Earns $75,000 for Google.com Vulnerability",
+      "url": "https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/",
+      "source": "SecurityWeek",
+      "published": "2026-12-08T10:40:24+00:00",
+      "tags": [
+        "CyberNews"
+      ],
+      "delivered": "2026-12-08T10:50:11.499271+00:00"
+    },
+    {
+      "id": "fa9790d8472128eb3ab432cfcf83e3f66af8abc1af337249575acd4754306038",
+      "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
+      "url": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
+      "source": "SecurityWeek",
+      "published": "2026-12-08T10:30:19+00:00",
+      "tags": [
+        "Breach"
+      ],
+      "delivered": "2026-12-08T10:50:11.499271+00:00"
+    },
+    {
+      "id": "66e45b108d3df6ff46003575e702870109d302ef4c6780ef49cc22d86080b90a",
+      "title": "Australia Post discloses data breach affecting 5 million customers",
+      "url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+      "source": "BleepingComputer",
+      "published": "2026-12-08T09:57:06+00:00",
+      "tags": [
+        "Breach"
+      ],
+      "delivered": "2026-12-08T10:50:11.499271+00:00"
+    },
+    {
+      "id": "3fe1e57a51d70c560ef6e81e6853f4e8e6844605fcd4bf506001a13b40345e88",
+      "title": "CVE-2026-86557 - ZTE SCP Improper Interface Access Control Vulnerability",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-86557",
+      "source": "CVEFeed",
+      "published": "2026-12-08T09:18:10+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-08T10:50:11.499271+00:00"
+    },
+    {
+      "id": "7456a532f7e7513893934404ab7e8b0f396d707ca762a06e789173c84fc2b771",
+      "title": "CVE-2026-144296 - XWiki Platform vulnerable to remote code execution via ReleaseSheetHeader",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-144296",
+      "source": "CVEFeed",
+      "published": "2026-12-08T09:18:10+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-08T10:50:11.499271+00:00"
+    },
+    {
+      "id": "00bcc5cb5d2596f296686fc9623a2234c3fb7ca3a50611ce7f8ece2df5be47d7",
+      "title": "CVE-2026-144158 - WordPress Seriously Simple Podcasting plugin < 3.18.0 - Local File Inclusion vulnerability",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-144158",
+      "source": "CVEFeed",
+      "published": "2026-12-08T09:18:09+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-08T10:50:11.499271+00:00"
+    },
+    {
+      "id": "8e90fc33241c096e7bc60540274a9b37eefeec7fd747e87595adfada6e190392",
+      "title": "CVE-2026-137167 - ORCA Management Organization JMA Standard Receipt Software Improper Input Validation Vulnerability",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-137167",
+      "source": "CVEFeed",
+      "published": "2026-12-08T09:18:05+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-08T10:50:11.499271+00:00"
+    },
+    {
+      "id": "4c7cee641544cd684ab6d284ae0e81eb991c937b84203a379e95b902d3be4c7a",
+      "title": "CVE-2026-115670 - Reliance on Untrusted Inputs in a Security Decision Vulnerability in JP1/Automatic Job Management System 3 - Manager",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-115670",
+      "source": "CVEFeed",
+      "published": "2026-12-08T09:18:04+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-08T10:50:11.499271+00:00"
+    },
+    {
+      "id": "f4df952927e00344bdf901b07733c9335df28532ff2b3a7ee550349a2a6d280f",
+      "title": "CVE-2026-115666 - Stack-based Buffer Overflow Vulnerability in JP1/Automatic Job Management System 3",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-115666",
+      "source": "CVEFeed",
+      "published": "2026-12-08T09:18:04+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-08T10:50:11.499271+00:00"
+    },
+    {
+      "id": "a0fbb068def7df9f1ff311659f57a443e2629deab889292e1efc1c04d489990c",
+      "title": "CVE-2026-115665 - Out-of-Bounds Write Vulnerability in JP1/Automatic Job Management System 3 - Manager",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-115665",
+      "source": "CVEFeed",
+      "published": "2026-12-08T09:18:03+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-08T10:50:11.499271+00:00"
+    },
+    {
+      "id": "78c56aec1e1a1aec57578d4d74fa7c636123fe55eeaf8d011cd2ca5eab685bd4",
+      "title": "CVE-2026-115663 - Heap-based Buffer Overflow Vulnerability in JP1/Automatic Job Management System 3 - Manager",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-115663",
+      "source": "CVEFeed",
+      "published": "2026-12-08T09:18:03+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-08T10:50:11.499271+00:00"
+    },
+    {
+      "id": "c7f053f4216cc0a4fb3832d950b18518bea9e9e626a31ee7d9b371bf726245c9",
+      "title": "CVE-2026-115307 - Predictable from Observable State Vulnerability in JP1 Products",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-115307",
+      "source": "CVEFeed",
+      "published": "2026-12-08T09:18:02+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-08T10:50:11.499271+00:00"
+    },
+    {
+      "id": "8c58909327f7d5b739eb756a45d18fc6941346bce42bb1b195bb096a809eba2b",
+      "title": "CVE-2026-115306 - External Control of File Path Vulnerability in JP1 Products",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-115306",
+      "source": "CVEFeed",
+      "published": "2026-12-08T09:18:02+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-08T10:50:11.499271+00:00"
+    },
+    {
+      "id": "17b287ebd44e62722d89fe3dea36d4ea546d689b66e430bc6b5e5cec8aa32647",
+      "title": "CVE-2026-114780 - External Control of File Path Vulnerability in Hitachi Advanced Database",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-114780",
+      "source": "CVEFeed",
+      "published": "2026-12-08T09:18:02+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-08T10:50:11.499271+00:00"
+    },
+    {
+      "id": "429a3ddc07f02750eac98fb94ca2f89cbdc3f5d146bfd10c04c128842c53cd59",
+      "title": "CVE-2026-114779 - Incorrect Permission Assignment Vulnerability in Hitachi Advanced Database and Hitachi Advanced Data Binder",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-114779",
+      "source": "CVEFeed",
+      "published": "2026-12-08T09:18:02+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-08T10:50:11.499271+00:00"
+    },
+    {
+      "id": "779a33069ae6f143b349e84e44c88feeb70c9bbea208458a0ac6c91c57e85439",
+      "title": "CVE-2026-114775 - Improper Authorization Vulnerability in Hitachi Advanced Database and Hitachi Advanced Data Binder",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-114775",
+      "source": "CVEFeed",
+      "published": "2026-12-08T09:18:01+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-08T10:50:11.499271+00:00"
+    },
+    {
+      "id": "993d16f93a779a994c948c993ffe65c6836f283d714b6eb42dbf77c3ea431e1c",
+      "title": "CVE-2026-114773 - Improper Authentication Information Validation Vulnerability in Hitachi Advanced Database",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-114773",
+      "source": "CVEFeed",
+      "published": "2026-12-08T09:18:01+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-08T10:50:11.499271+00:00"
+    },
+    {
+      "id": "aaf3b8d4c63f8191532d04d0963ae5e2f972eaae423e3424a6ab0874502fa88d",
+      "title": "CVE-2026-114772 - Authentication Bypass Vulnerability in Hitachi Advanced Database and Hitachi Advanced Data Binder",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-114772",
+      "source": "CVEFeed",
+      "published": "2026-12-08T09:18:01+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-08T10:50:11.499271+00:00"
+    },
+    {
+      "id": "814b9eed8b98e71955456863fc7a2ff2d68812f72cf4c5bdf692bc6cd2971e75",
+      "title": "CVE-2026-114771 - Authentication Bypass Vulnerability in Hitachi Advanced Database and Hitachi Advanced Data Binder",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-114771",
+      "source": "CVEFeed",
+      "published": "2026-12-08T09:18:00+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-08T10:50:11.499271+00:00"
+    },
+    {
+      "id": "1a99703fab2d95ab5e98576304fa85321ce9f8798a5a93160f04ee8b741971f6",
+      "title": "CVE-2026-114766 - Out-of-bounds Read Vulnerability in Hitachi Advanced Database and Hitachi Advanced Data Binder",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-114766",
+      "source": "CVEFeed",
+      "published": "2026-12-08T09:18:00+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-08T10:50:11.499271+00:00"
+    },
+    {
+      "id": "68af4b2c567d14d8a50fccde592271c6dadd6ab26ad01ab06be2138e147105ec",
+      "title": "CVE-2026-114765 - Out-of-bounds Write Vulnerability in Hitachi Advanced Database and Hitachi Advanced Data Binder",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-114765",
+      "source": "CVEFeed",
+      "published": "2026-12-08T09:17:59+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-08T10:50:11.499271+00:00"
+    },
+    {
+      "id": "6691177746984081f39a8be992088229022a1a3dff39228c993505fa8f95e734",
+      "title": "CVE-2026-114764 - Out-of-bounds Write Vulnerability in Hitachi Advanced Database and Hitachi Advanced Data Binder",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-114764",
+      "source": "CVEFeed",
+      "published": "2026-12-08T09:17:59+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-08T10:50:11.499271+00:00"
+    },
+    {
+      "id": "c1eee64061975d4c6b8817d5ed39e716f9e867147fcf27834d7ec1b39b901591",
+      "title": "CVE-2026-114760 - Out-of-bounds Write Vulnerability in Hitachi Advanced Database and Hitachi Advanced Data Binder",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-114760",
+      "source": "CVEFeed",
+      "published": "2026-12-08T09:17:59+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-08T10:50:11.499271+00:00"
+    },
+    {
+      "id": "98ad8776ae4e0717c128d9f12cdf2133a903f20bc254a43774045aa14ea122b2",
+      "title": "CVE-2026-114755 - Out-of-bounds Write Vulnerability in Hitachi Advanced Database and Hitachi Advanced Data Binder",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-114755",
+      "source": "CVEFeed",
+      "published": "2026-12-08T09:17:58+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-08T10:50:11.499271+00:00"
+    },
+    {
+      "id": "4f4c6e42a21ed15fb58712c9adb72003055daa753e45898766aefeb860e265bf",
+      "title": "CVE-2026-114753 - Out-of-bounds Write Vulnerability in Hitachi Advanced Database and Hitachi Advanced Data Binder",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-114753",
+      "source": "CVEFeed",
+      "published": "2026-12-08T09:17:58+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-08T10:50:11.499271+00:00"
     }
   ],
   "health": {
@@ -2102,7 +2402,7 @@
     "The Record": "OK",
     "CISA": "HTTPError",
     "CVEFeed": "OK",
-    "ZDI": "ConnectTimeout",
+    "ZDI": "OK",
     "MSRC": "ValueError",
     "Project Zero": "OK",
     "Microsoft Security": "OK",
@@ -3949,6 +4249,6 @@
   ],
   "kev_initialized": true,
   "paused": false,
-  "digest": "2026-12-07",
+  "digest": "2026-12-08",
   "custom": {}
 }
