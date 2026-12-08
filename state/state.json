@@ -146,7 +146,33 @@
     "b24b8e88084fd72fb30de52b1578512f46a81457b815c15ad1b61c125f54df1f": "2026-12-07T10:29:22.216223+00:00",
     "ce17ef22e4d69085fa13284c2cda10e2c509a4f34aa1bcfeddb0a0b1c59e96a9": "2026-12-07T10:29:22.216223+00:00",
     "37ccff9df7f216f9979d0fbe61c3398e358fdb1502c9211a496c0d45a4bdbd5c": "2026-12-07T10:29:22.216223+00:00",
-    "759c1285b52a274094fe2c8279a46046c534ff7684b74e7e9727a9cfe4b337e2": "2026-12-07T10:29:22.216223+00:00"
+    "759c1285b52a274094fe2c8279a46046c534ff7684b74e7e9727a9cfe4b337e2": "2026-12-07T10:29:22.216223+00:00",
+    "kev:CVE-2026-145693": "2026-12-07T23:59:58.835742+00:00",
+    "c304e90fa04003d0436031df6f642c66b84523bbe530670eeb928952775f29b1": "2026-12-07T23:59:58.835742+00:00",
+    "0541ad89c8fee70489e53eb9962425245cc0ddceca7615327398c79005ad33f1": "2026-12-07T23:59:58.835742+00:00",
+    "844d5a02c4c4828b620445567c196ba59af6f2848e7d2547203180b6cc469e06": "2026-12-07T23:59:58.835742+00:00",
+    "8e3ff0d3df948cf949517e90aa0c71117ad44d1686a20cd3807548069d942fc9": "2026-12-07T23:59:58.835742+00:00",
+    "49fefcb3e0be85e46114dd8430a8fbe6f96ec32900a4864f63d5f520dee7466c": "2026-12-07T23:59:58.835742+00:00",
+    "56dd78dfffd6d21b145d63313d91f67e9fdbbae0a79cea0ab5f2f4d7e4c03408": "2026-12-07T23:59:58.835742+00:00",
+    "d99835046015da89436c56ac1c8a12c6d90b8dc4eb7fdfd8522fabd968355e07": "2026-12-07T23:59:58.835742+00:00",
+    "cd004a7a69d37267976979269eb9234420720e89463388a19d294914f496b00f": "2026-12-07T23:59:58.835742+00:00",
+    "c1cb39095077fe88f6cd4d31e43c9598ac7e78a8fb161e5186abb184d7f16da8": "2026-12-07T23:59:58.835742+00:00",
+    "900f3d1f311fe0aa02ca3ec4c527635311da40b4525b334e2b5de7eb8cd8c1df": "2026-12-07T23:59:58.835742+00:00",
+    "7b3fb7808a9685c9028953ae950037aa92b98782053c31fca7c4e98fed9ecb6b": "2026-12-07T23:59:58.835742+00:00",
+    "b822830290cda4cef13d8af95a70b48dcb94fc892688024cbe8ff977162cee80": "2026-12-07T23:59:58.835742+00:00",
+    "ed85044b7aa8b9414c134938434f5b8c0f678ac858f27b73d1c000f36b57c959": "2026-12-07T23:59:58.835742+00:00",
+    "e029855627536bc1c9d632130d42eab85bfde37371c7cf2171138e7f09a23d66": "2026-12-07T23:59:58.835742+00:00",
+    "8fedabbbd4e938ca2af1da8e757a8923cd9005b7e80ef2bbdfd64a8abf92050a": "2026-12-07T23:59:58.835742+00:00",
+    "d70699eb13600cc19dc2f287ead6b9d9fb55c35ac6b6edc977585097a4b09c92": "2026-12-07T23:59:58.835742+00:00",
+    "779ff912cc6c5e884d9d4a08770338c655b3c8e1b33eb49546ab691036885130": "2026-12-07T23:59:58.835742+00:00",
+    "19c011e716fef668d241682f8748b34bc2c93a6319d357155697bace8cd9e011": "2026-12-07T23:59:58.835742+00:00",
+    "ae25413e19a5d7d9278e4651fd635d7964f3e41cab5632d5be87d182fab0c828": "2026-12-07T23:59:58.835742+00:00",
+    "04456df00f642988a1926238b6e633e17ebfe3fd3d2ecd6fa20fe5136fd2b95c": "2026-12-07T23:59:58.835742+00:00",
+    "3c2349ad17a07144b7fe375e18dfd8ddbade2882c6d0d6b3b0566b18a8a58398": "2026-12-07T23:59:58.835742+00:00",
+    "078e7df35e4bb81ac7f9adf89faac7c391422334b2d4ca6c2d541cf24eb9dd1c": "2026-12-07T23:59:58.835742+00:00",
+    "33858efc2b7556a9c83dcbff3b7de8606736ebf36e551debc4f763ba06f49439": "2026-12-07T23:59:58.835742+00:00",
+    "39b6178b51806d3d742389b13891f627a463f2fd52dece7d971e00ead6287929": "2026-12-07T23:59:58.835742+00:00",
+    "7638eff61e0e5b6740d9997c98cca813f0d5aa8e35feaf2765c39e06bf4e5c91": "2026-12-07T23:59:58.835742+00:00"
   },
   "history": [
     {
@@ -1775,6 +1801,295 @@
         "Vendors"
       ],
       "delivered": "2026-12-07T10:29:22.216223+00:00"
+    },
+    {
+      "id": "kev:CVE-2026-145693",
+      "title": "CVE-2026-145693 — Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability (KEV added 2026-12-07)",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "source": "CISA KEV",
+      "published": null,
+      "tags": [
+        "CISAKEV",
+        "ActiveExploitation"
+      ],
+      "delivered": "2026-12-07T23:59:58.835742+00:00"
+    },
+    {
+      "id": "c304e90fa04003d0436031df6f642c66b84523bbe530670eeb928952775f29b1",
+      "title": "Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack: No Patch Yet, Check OWA Mitigation Now - PaidFreeDroid",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVE9ZaGdUSEVOd1YyTXlIWWIxcnd6NTI3S1V1QndiZXFfWnhnbUNMc0NyYUpoeExfZG9zM3I0QWV5ZldvSkM2clRiQnRFS3A5STc3dmdrcVplR0tHZWNIMFBzSXhPY19qNGxsYkhjQU1HVHdteEMtM0thXzJFWTlrb3JQRWZNeXRBT3RTS2F2WGE5eFVHUy1GR3YwYVpKQQ?oc=5",
+      "source": "Google News: CERT-In security advisory",
+      "published": "2026-12-07T23:13:46+00:00",
+      "tags": [
+        "Vulnerability",
+        "Vendors"
+      ],
+      "delivered": "2026-12-07T23:59:58.835742+00:00"
+    },
+    {
+      "id": "0541ad89c8fee70489e53eb9962425245cc0ddceca7615327398c79005ad33f1",
+      "title": "Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference",
+      "url": "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/",
+      "source": "Unit 42",
+      "published": "2026-12-07T23:00:42+00:00",
+      "tags": [
+        "Vendors"
+      ],
+      "delivered": "2026-12-07T23:59:58.835742+00:00"
+    },
+    {
+      "id": "844d5a02c4c4828b620445567c196ba59af6f2848e7d2547203180b6cc469e06",
+      "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
+      "source": "Dark Reading",
+      "published": "2026-12-07T22:53:21+00:00",
+      "tags": [
+        "Vendors"
+      ],
+      "delivered": "2026-12-07T23:59:58.835742+00:00"
+    },
+    {
+      "id": "8e3ff0d3df948cf949517e90aa0c71117ad44d1686a20cd3807548069d942fc9",
+      "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+      "source": "BleepingComputer",
+      "published": "2026-12-07T22:32:02+00:00",
+      "tags": [
+        "ThreatIntel"
+      ],
+      "delivered": "2026-12-07T23:59:58.835742+00:00"
+    },
+    {
+      "id": "49fefcb3e0be85e46114dd8430a8fbe6f96ec32900a4864f63d5f520dee7466c",
+      "title": "CVE-2026-96784 - MaxKey: Passkey Binding Does Not Verify User Identity or Login State, Allowing Pre-authentication Administrator Account Takeover",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-96784",
+      "source": "CVEFeed",
+      "published": "2026-12-07T22:19:05+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-07T23:59:58.835742+00:00"
+    },
+    {
+      "id": "56dd78dfffd6d21b145d63313d91f67e9fdbbae0a79cea0ab5f2f4d7e4c03408",
+      "title": "CVE-2026-96783 - MaxKey: Hard-coded Default Private Key Allows Impersonation of Any Existing Enabled User",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-96783",
+      "source": "CVEFeed",
+      "published": "2026-12-07T22:19:05+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-07T23:59:58.835742+00:00"
+    },
+    {
+      "id": "d99835046015da89436c56ac1c8a12c6d90b8dc4eb7fdfd8522fabd968355e07",
+      "title": "CVE-2026-96782 - MaxKey: Tenant Administrator Can Modify Another Tenant User's Account State by Username",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-96782",
+      "source": "CVEFeed",
+      "published": "2026-12-07T22:19:05+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-07T23:59:58.835742+00:00"
+    },
+    {
+      "id": "cd004a7a69d37267976979269eb9234420720e89463388a19d294914f496b00f",
+      "title": "CVE-2026-96781 - MaxKey OpenAPI Credentials Can Reset Any User Password",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-96781",
+      "source": "CVEFeed",
+      "published": "2026-12-07T22:19:05+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-07T23:59:58.835742+00:00"
+    },
+    {
+      "id": "c1cb39095077fe88f6cd4d31e43c9598ac7e78a8fb161e5186abb184d7f16da8",
+      "title": "CVE-2026-77476 - MaxKey: Application Login Ticket Does Not Verify Whether It Matches the Target Application, Allowing Bypass",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-77476",
+      "source": "CVEFeed",
+      "published": "2026-12-07T22:19:04+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-07T23:59:58.835742+00:00"
+    },
+    {
+      "id": "900f3d1f311fe0aa02ca3ec4c527635311da40b4525b334e2b5de7eb8cd8c1df",
+      "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+      "source": "BleepingComputer",
+      "published": "2026-12-07T22:15:18+00:00",
+      "tags": [
+        "CyberNews"
+      ],
+      "delivered": "2026-12-07T23:59:58.835742+00:00"
+    },
+    {
+      "id": "7b3fb7808a9685c9028953ae950037aa92b98782053c31fca7c4e98fed9ecb6b",
+      "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw - Dark Reading",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNWg1QzFFN1RnaXkxc3FySHlfZ3ZCbF81OW1paTJGS2luY09POTh6U1BqYjhsRGc3REpJTGZ2Yl9VT3ZhWTBPZ18zWTFfUVBJeW9qWHRrZ3VKWlUxaVFSVkd0YlBORENzcWxub1Jicno0QS1XRzZQUWNfLWRPNnZOOV9RdXhPU2V3SXY3cDk0Mm1BbUl4UzFSTHB2cl9mZjg?oc=5",
+      "source": "Google News: cybersecurity zero-day actively exploited",
+      "published": "2026-12-07T22:05:28+00:00",
+      "tags": [
+        "Vulnerability",
+        "Vendors"
+      ],
+      "delivered": "2026-12-07T23:59:58.835742+00:00"
+    },
+    {
+      "id": "b822830290cda4cef13d8af95a70b48dcb94fc892688024cbe8ff977162cee80",
+      "title": "Shoulders I Have Stood Upon, (Mon, Dec 7th)",
+      "url": "https://isc.sans.edu/diary/rss/33584",
+      "source": "SANS ISC",
+      "published": "2026-12-07T21:49:52+00:00",
+      "tags": [
+        "CyberNews"
+      ],
+      "delivered": "2026-12-07T23:59:58.835742+00:00"
+    },
+    {
+      "id": "ed85044b7aa8b9414c134938434f5b8c0f678ac858f27b73d1c000f36b57c959",
+      "title": "Microsoft Confirms Active Exploitation of Exchange Server Zero Day - www.suaralandak.co.id",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1DSlJMcVRjbnRtRkxUckJmY1JuSlo2eWswZHUtTTlOM3FaRThOM0QtT1U0Q3FJV0JNdFJYUS1VWFJLVnJhdkNXUXduUmlDUy14bEppRnUzRkYtN2pTYWR3Qlk0Tms5MWw1OHRLT3FOVlNQRHhxUHNNSTk1aVNNQQ?oc=5",
+      "source": "Google News: cybersecurity zero-day actively exploited",
+      "published": "2026-12-07T21:34:00+00:00",
+      "tags": [
+        "Vendors"
+      ],
+      "delivered": "2026-12-07T23:59:58.835742+00:00"
+    },
+    {
+      "id": "e029855627536bc1c9d632130d42eab85bfde37371c7cf2171138e7f09a23d66",
+      "title": "Nestlé is probing a possible ransomware attack after $80 million demand - Quartz",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mS2ljQUVrZ3JldWRYTUpmRDVpNFRzMmgtRzRtdENzNUt4bExFbDNKOFVhNkl2Mml4VkpGTmMzS1VRdU52V1ExLVJVb2xsZXE2dTAtclo1QldWQWRUczBDMDIxZEVOdWRRM3VwbDZDUm5PY0hKU3BPQ21zVDNzQWs?oc=5",
+      "source": "Google News: cybersecurity data breach ransomware",
+      "published": "2026-12-07T21:20:05+00:00",
+      "tags": [
+        "Breach"
+      ],
+      "delivered": "2026-12-07T23:59:58.835742+00:00"
+    },
+    {
+      "id": "8fedabbbd4e938ca2af1da8e757a8923cd9005b7e80ef2bbdfd64a8abf92050a",
+      "title": "CVE-2026-82401 - Gogs: Arbitrary file write via git diff --output argument injection in DiffBinary",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-82401",
+      "source": "CVEFeed",
+      "published": "2026-12-07T21:17:51+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-07T23:59:58.835742+00:00"
+    },
+    {
+      "id": "d70699eb13600cc19dc2f287ead6b9d9fb55c35ac6b6edc977585097a4b09c92",
+      "title": "CVE-2026-62970 - Nextcloud MCP Server: Unauthenticated cross-user scope tampering & disclosure on the user-management API (`/users/{id}/scopes` & `/access`)",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-62970",
+      "source": "CVEFeed",
+      "published": "2026-12-07T21:17:51+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-07T23:59:58.835742+00:00"
+    },
+    {
+      "id": "779ff912cc6c5e884d9d4a08770338c655b3c8e1b33eb49546ab691036885130",
+      "title": "CVE-2026-126195 - Ray Data read_numpy deserialization of untrusted data via hardcoded allow_pickle=True",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-126195",
+      "source": "CVEFeed",
+      "published": "2026-12-07T21:17:44+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-07T23:59:58.835742+00:00"
+    },
+    {
+      "id": "19c011e716fef668d241682f8748b34bc2c93a6319d357155697bace8cd9e011",
+      "title": "CVE-2026-123983 - HP Linux Imaging and Printing (HPLIP) Software - Multiple Vulnerabilities",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-123983",
+      "source": "CVEFeed",
+      "published": "2026-12-07T21:17:43+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-07T23:59:58.835742+00:00"
+    },
+    {
+      "id": "ae25413e19a5d7d9278e4651fd635d7964f3e41cab5632d5be87d182fab0c828",
+      "title": "CVE-2026-123980 - HP Linux Imaging and Printing (HPLIP) Software - Multiple Vulnerabilities",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-123980",
+      "source": "CVEFeed",
+      "published": "2026-12-07T21:17:43+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-07T23:59:58.835742+00:00"
+    },
+    {
+      "id": "04456df00f642988a1926238b6e633e17ebfe3fd3d2ecd6fa20fe5136fd2b95c",
+      "title": "CVE-2026-123979 - HP Linux Imaging and Printing (HPLIP) Software - Multiple Vulnerabilities",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-123979",
+      "source": "CVEFeed",
+      "published": "2026-12-07T21:17:43+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-07T23:59:58.835742+00:00"
+    },
+    {
+      "id": "3c2349ad17a07144b7fe375e18dfd8ddbade2882c6d0d6b3b0566b18a8a58398",
+      "title": "CVE-2026-119327 - uv: Removal of emSign root certificate",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-119327",
+      "source": "CVEFeed",
+      "published": "2026-12-07T21:17:42+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-07T23:59:58.835742+00:00"
+    },
+    {
+      "id": "078e7df35e4bb81ac7f9adf89faac7c391422334b2d4ca6c2d541cf24eb9dd1c",
+      "title": "CVE-2026-104883 - Contao privilege escalation: non-admin can self-grant theme_import",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-104883",
+      "source": "CVEFeed",
+      "published": "2026-12-07T21:17:41+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-07T23:59:58.835742+00:00"
+    },
+    {
+      "id": "33858efc2b7556a9c83dcbff3b7de8606736ebf36e551debc4f763ba06f49439",
+      "title": "Cyber Crisis Protocols for Ransomware and Data Breaches in Mexico - Mexico Business News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQ19SVHFTdXZUZ2FMMm0weUlDY09jbTZYX3IySEZSVmNscURPQzN1UXg0cWlmUURUWTlpM3pWMUxwdkstZ0p1RUwxZkNMU2NmWng5M0FaUTFJMDRkRGNtTldsR3pNQVNwM0lUOU13bm5GeTNJbFNyNGJCY0hSQTJjYVBUY2hVc2VzZWVyRzB2NEFOZkdZOE9fTHQwdDRHTjBjQ2Z3?oc=5",
+      "source": "Google News: cybersecurity data breach ransomware",
+      "published": "2026-12-07T20:47:44+00:00",
+      "tags": [
+        "Breach"
+      ],
+      "delivered": "2026-12-07T23:59:58.835742+00:00"
+    },
+    {
+      "id": "39b6178b51806d3d742389b13891f627a463f2fd52dece7d971e00ead6287929",
+      "title": "LG Energy Solution cyberattack disrupts global production",
+      "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+      "source": "BleepingComputer",
+      "published": "2026-12-07T20:30:40+00:00",
+      "tags": [
+        "Breach"
+      ],
+      "delivered": "2026-12-07T23:59:58.835742+00:00"
+    },
+    {
+      "id": "7638eff61e0e5b6740d9997c98cca813f0d5aa8e35feaf2765c39e06bf4e5c91",
+      "title": "CVE-2026-67534 - frontmcp install writes outside ~/.frontmcp via manifest name path traversal",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-67534",
+      "source": "CVEFeed",
+      "published": "2026-12-07T20:18:11+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-07T23:59:58.835742+00:00"
     }
   ],
   "health": {
@@ -1787,7 +2102,7 @@
     "The Record": "OK",
     "CISA": "HTTPError",
     "CVEFeed": "OK",
-    "ZDI": "OK",
+    "ZDI": "ConnectTimeout",
     "MSRC": "ValueError",
     "Project Zero": "OK",
     "Microsoft Security": "OK",
@@ -3629,7 +3944,8 @@
     "CVE-2021-40539",
     "CVE-2020-10189",
     "CVE-2019-8394",
-    "CVE-2020-29583"
+    "CVE-2020-29583",
+    "CVE-2026-145693"
   ],
   "kev_initialized": true,
   "paused": false,
