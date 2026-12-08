@@ -197,7 +197,32 @@
     "6691177746984081f39a8be992088229022a1a3dff39228c993505fa8f95e734": "2026-12-08T10:50:11.499271+00:00",
     "c1eee64061975d4c6b8817d5ed39e716f9e867147fcf27834d7ec1b39b901591": "2026-12-08T10:50:11.499271+00:00",
     "98ad8776ae4e0717c128d9f12cdf2133a903f20bc254a43774045aa14ea122b2": "2026-12-08T10:50:11.499271+00:00",
-    "4f4c6e42a21ed15fb58712c9adb72003055daa753e45898766aefeb860e265bf": "2026-12-08T10:50:11.499271+00:00"
+    "4f4c6e42a21ed15fb58712c9adb72003055daa753e45898766aefeb860e265bf": "2026-12-08T10:50:11.499271+00:00",
+    "9ebed00afa5a857923ad21cf6da63c37339dc0eee8b4042e447bea8c725a9f5a": "2026-12-08T22:08:18.889184+00:00",
+    "dd726f606f42e20e66a5ce79c2ef30af0f9494a5b22480df88d9f7eded2e9ddc": "2026-12-08T22:08:18.889184+00:00",
+    "13201af30ecff296b122eb289e2d444ff2f4ac5a8a5044678b42d9c712a14789": "2026-12-08T22:08:18.889184+00:00",
+    "d0c18a1b7896d205d1250a18d4e9b929362bc92d016114c8a1dd0f24a68b6817": "2026-12-08T22:08:18.889184+00:00",
+    "4d2292de07735eda09eb149a6f3c80e53e3bbd572b6565b8fdf50b8cd8e5ab60": "2026-12-08T22:08:18.889184+00:00",
+    "4b735738f25ccc00db13bd0c880ea952a82eae8c5c1ae37a715c129438416322": "2026-12-08T22:08:18.889184+00:00",
+    "d45fe1896b6bb853a243043ffd8dc9ecd5a2c306cc758a71e0efe3bc5c947254": "2026-12-08T22:08:18.889184+00:00",
+    "20045a5125a017f2465dde663d7ed2f6d00ceaa0d38930b7ecc7490360a6450b": "2026-12-08T22:08:18.889184+00:00",
+    "ef980f7bc49d71560fa26158ec70dda192a635cfdc73b4bec4e251ecd4076d00": "2026-12-08T22:08:18.889184+00:00",
+    "862f0deda41e863e37a702ccc1904ac734b06a4cdf8f52add0f53a2d2cfc8112": "2026-12-08T22:08:18.889184+00:00",
+    "64529ec8b2d7edb041f181c348a13acad686adbbc30ee6ab54957077066be2ad": "2026-12-08T22:08:18.889184+00:00",
+    "f8b2518a88a9311877dc5623fd6bb3f2bbaa80af51d708910ab4a512ae56b220": "2026-12-08T22:08:18.889184+00:00",
+    "546005d6061e5661d6c41a618e8d7e24c52ece006ce6b03ad39970045a9be426": "2026-12-08T22:08:18.889184+00:00",
+    "84a250190b40223fa079f856657ac87257f0baa87fd406a34cb96d779f7cf237": "2026-12-08T22:08:18.889184+00:00",
+    "82a5c0a95534ddc6bdd9f4aca256afc96c142a372850b9b4c7096b2e5f5e98c8": "2026-12-08T22:08:18.889184+00:00",
+    "5b9bf45f41fb8573175788be210b1686202bc1e4c2a26f7f74bcfd9aef4380de": "2026-12-08T22:08:18.889184+00:00",
+    "7ea9b05aaaac7928a16be7a775a66ae736fe16d58ff854f2cac66efdb615d898": "2026-12-08T22:08:18.889184+00:00",
+    "1f4b4e1582ce53ae7ad784bdcd4e9ea140297cb4d9fe19844d75df00e0842eb0": "2026-12-08T22:08:18.889184+00:00",
+    "b3d4c84e8599afe77f085ff2b986fa3c3faefc8ff10ae920614a0126a0ea5583": "2026-12-08T22:08:18.889184+00:00",
+    "a99ea14d595a7235684e68130735e5d99a2cb2432147614bd0b476ae3df5ce7f": "2026-12-08T22:08:18.889184+00:00",
+    "27d5a00f8e121be936304102e89d3843a99d0b56fbbe929f895cde0052aa4aee": "2026-12-08T22:08:18.889184+00:00",
+    "bb3ea0aafe1e32eb665c594a13a23c5d57406cd5f8a1461d6b4ba6ee7eb0a7ef": "2026-12-08T22:08:18.889184+00:00",
+    "d79bf9c2cb801a72f4b99f3677fdea3b0b7b2d292111ac42cc5242722d351673": "2026-12-08T22:08:18.889184+00:00",
+    "c2fc7677332ef66fcbdbf33927e8a53705e723fc7f37320bbd720b2244b60350": "2026-12-08T22:08:18.889184+00:00",
+    "f6703d3183f82bc01638ffc4812e8337e61f16e9409c26d7bd595187a0e29f48": "2026-12-08T22:08:18.889184+00:00"
   },
   "history": [
     {
@@ -2390,6 +2415,281 @@
         "Vulnerability"
       ],
       "delivered": "2026-12-08T10:50:11.499271+00:00"
+    },
+    {
+      "id": "9ebed00afa5a857923ad21cf6da63c37339dc0eee8b4042e447bea8c725a9f5a",
+      "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+      "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+      "source": "BleepingComputer",
+      "published": "2026-12-08T21:55:55+00:00",
+      "tags": [
+        "Breach"
+      ],
+      "delivered": "2026-12-08T22:08:18.889184+00:00"
+    },
+    {
+      "id": "dd726f606f42e20e66a5ce79c2ef30af0f9494a5b22480df88d9f7eded2e9ddc",
+      "title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
+      "url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
+      "source": "Cisco Talos",
+      "published": "2026-12-08T21:47:53+00:00",
+      "tags": [
+        "Vendors"
+      ],
+      "delivered": "2026-12-08T22:08:18.889184+00:00"
+    },
+    {
+      "id": "13201af30ecff296b122eb289e2d444ff2f4ac5a8a5044678b42d9c712a14789",
+      "title": "Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)",
+      "url": "https://isc.sans.edu/diary/rss/33588",
+      "source": "SANS ISC",
+      "published": "2026-12-08T21:45:23+00:00",
+      "tags": [
+        "Vendors"
+      ],
+      "delivered": "2026-12-08T22:08:18.889184+00:00"
+    },
+    {
+      "id": "d0c18a1b7896d205d1250a18d4e9b929362bc92d016114c8a1dd0f24a68b6817",
+      "title": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
+      "url": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
+      "source": "Dark Reading",
+      "published": "2026-12-08T21:19:05+00:00",
+      "tags": [
+        "ThreatIntel"
+      ],
+      "delivered": "2026-12-08T22:08:18.889184+00:00"
+    },
+    {
+      "id": "4d2292de07735eda09eb149a6f3c80e53e3bbd572b6565b8fdf50b8cd8e5ab60",
+      "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+      "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+      "source": "BleepingComputer",
+      "published": "2026-12-08T20:55:48+00:00",
+      "tags": [
+        "Breach"
+      ],
+      "delivered": "2026-12-08T22:08:18.889184+00:00"
+    },
+    {
+      "id": "4b735738f25ccc00db13bd0c880ea952a82eae8c5c1ae37a715c129438416322",
+      "title": "CVE-2025-3274 - Improper Session Invalidation After Logout in OpenText Advanced Authentication",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2025-3274",
+      "source": "CVEFeed",
+      "published": "2026-12-08T20:42:45+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-08T22:08:18.889184+00:00"
+    },
+    {
+      "id": "d45fe1896b6bb853a243043ffd8dc9ecd5a2c306cc758a71e0efe3bc5c947254",
+      "title": "CVE-2026-129245 - GeoServer: Unauthenticated remote command execution via WFS stored query chain",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-129245",
+      "source": "CVEFeed",
+      "published": "2026-12-08T20:42:00+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-08T22:08:18.889184+00:00"
+    },
+    {
+      "id": "20045a5125a017f2465dde663d7ed2f6d00ceaa0d38930b7ecc7490360a6450b",
+      "title": "CVE-2026-147583 - Pre-auth remote crash of MongoDB Server mongod",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-147583",
+      "source": "CVEFeed",
+      "published": "2026-12-08T20:32:51+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-08T22:08:18.889184+00:00"
+    },
+    {
+      "id": "ef980f7bc49d71560fa26158ec70dda192a635cfdc73b4bec4e251ecd4076d00",
+      "title": "CVE-2026-147582 - Unauthenticated logical time updates can make MongoDB Server sharded clusters unavailable",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-147582",
+      "source": "CVEFeed",
+      "published": "2026-12-08T20:32:50+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-08T22:08:18.889184+00:00"
+    },
+    {
+      "id": "862f0deda41e863e37a702ccc1904ac734b06a4cdf8f52add0f53a2d2cfc8112",
+      "title": "CVE-2026-147581 - Missing authentication for a diagnostic command in MongoDB Server",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-147581",
+      "source": "CVEFeed",
+      "published": "2026-12-08T20:32:49+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-08T22:08:18.889184+00:00"
+    },
+    {
+      "id": "64529ec8b2d7edb041f181c348a13acad686adbbc30ee6ab54957077066be2ad",
+      "title": "CVE-2026-141644 - Unauthenticated remote crash via unchecked return value in X.509 distinguished-name parsing",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-141644",
+      "source": "CVEFeed",
+      "published": "2026-12-08T20:32:41+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-08T22:08:18.889184+00:00"
+    },
+    {
+      "id": "f8b2518a88a9311877dc5623fd6bb3f2bbaa80af51d708910ab4a512ae56b220",
+      "title": "CVE-2026-141621 - Duplicate BSON field names — writer updates one element, oplog applier updates all; replicas diverge or the set loses its primary",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-141621",
+      "source": "CVEFeed",
+      "published": "2026-12-08T20:32:15+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-08T22:08:18.889184+00:00"
+    },
+    {
+      "id": "546005d6061e5661d6c41a618e8d7e24c52ece006ce6b03ad39970045a9be426",
+      "title": "CVE-2026-141618 - Certificate-embedded X.509 roles bypass inherited authentication restrictions",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-141618",
+      "source": "CVEFeed",
+      "published": "2026-12-08T20:32:11+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-08T22:08:18.889184+00:00"
+    },
+    {
+      "id": "84a250190b40223fa079f856657ac87257f0baa87fd406a34cb96d779f7cf237",
+      "title": "CVE-2026-147356 - Edimax BR-6478AC goform webs setWAN stack-based overflow",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-147356",
+      "source": "CVEFeed",
+      "published": "2026-12-08T20:30:22+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-08T22:08:18.889184+00:00"
+    },
+    {
+      "id": "82a5c0a95534ddc6bdd9f4aca256afc96c142a372850b9b4c7096b2e5f5e98c8",
+      "title": "CVE-2026-136817 - Security Advisory 0238",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-136817",
+      "source": "CVEFeed",
+      "published": "2026-12-08T20:29:52+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-08T22:08:18.889184+00:00"
+    },
+    {
+      "id": "5b9bf45f41fb8573175788be210b1686202bc1e4c2a26f7f74bcfd9aef4380de",
+      "title": "CVE-2026-136813 - Security Advisory 0237",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-136813",
+      "source": "CVEFeed",
+      "published": "2026-12-08T20:29:50+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-08T22:08:18.889184+00:00"
+    },
+    {
+      "id": "7ea9b05aaaac7928a16be7a775a66ae736fe16d58ff854f2cac66efdb615d898",
+      "title": "CVE-2026-136812 - Security Advisory 0237",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-136812",
+      "source": "CVEFeed",
+      "published": "2026-12-08T20:29:50+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-08T22:08:18.889184+00:00"
+    },
+    {
+      "id": "1f4b4e1582ce53ae7ad784bdcd4e9ea140297cb4d9fe19844d75df00e0842eb0",
+      "title": "CVE-2026-136811 - Security Advisory 0236",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-136811",
+      "source": "CVEFeed",
+      "published": "2026-12-08T20:29:49+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-08T22:08:18.889184+00:00"
+    },
+    {
+      "id": "b3d4c84e8599afe77f085ff2b986fa3c3faefc8ff10ae920614a0126a0ea5583",
+      "title": "CVE-2026-136809 - Security Advisory 0232",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-136809",
+      "source": "CVEFeed",
+      "published": "2026-12-08T20:29:49+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-08T22:08:18.889184+00:00"
+    },
+    {
+      "id": "a99ea14d595a7235684e68130735e5d99a2cb2432147614bd0b476ae3df5ce7f",
+      "title": "CVE-2026-136807 - Security Advisory 0235",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-136807",
+      "source": "CVEFeed",
+      "published": "2026-12-08T20:29:48+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-08T22:08:18.889184+00:00"
+    },
+    {
+      "id": "27d5a00f8e121be936304102e89d3843a99d0b56fbbe929f895cde0052aa4aee",
+      "title": "CVE-2026-136805 - Security Advisory 0234",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-136805",
+      "source": "CVEFeed",
+      "published": "2026-12-08T20:29:47+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-08T22:08:18.889184+00:00"
+    },
+    {
+      "id": "bb3ea0aafe1e32eb665c594a13a23c5d57406cd5f8a1461d6b4ba6ee7eb0a7ef",
+      "title": "CVE-2026-136774 - Security Advisory 0233",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-136774",
+      "source": "CVEFeed",
+      "published": "2026-12-08T20:29:46+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-08T22:08:18.889184+00:00"
+    },
+    {
+      "id": "d79bf9c2cb801a72f4b99f3677fdea3b0b7b2d292111ac42cc5242722d351673",
+      "title": "CVE-2026-136773 - Security Advisory 0233",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-136773",
+      "source": "CVEFeed",
+      "published": "2026-12-08T20:29:46+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-08T22:08:18.889184+00:00"
+    },
+    {
+      "id": "c2fc7677332ef66fcbdbf33927e8a53705e723fc7f37320bbd720b2244b60350",
+      "title": "CVE-2026-108394 - Misskey: Moderators can take over administrator account (privilege elevation)",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-108394",
+      "source": "CVEFeed",
+      "published": "2026-12-08T20:29:12+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-08T22:08:18.889184+00:00"
+    },
+    {
+      "id": "f6703d3183f82bc01638ffc4812e8337e61f16e9409c26d7bd595187a0e29f48",
+      "title": "CVE-2026-81173 - matrix-hookshot: Potential Denial of Service when certain integrations are enabled",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-81173",
+      "source": "CVEFeed",
+      "published": "2026-12-08T20:18:38+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-08T22:08:18.889184+00:00"
     }
   ],
   "health": {
@@ -2421,13 +2721,13 @@
     "Check Point": "OK",
     "Trail of Bits": "OK",
     "Rapid7": "OK",
-    "Google News: cybersecurity zero-day actively exploited": "OK",
-    "Google News: cybersecurity data breach ransomware": "OK",
-    "Google News: India cybersecurity CERT-In": "OK",
-    "Google News: SIEM detection engineering threat hunting": "OK",
-    "Google News: CERT-In security advisory": "OK",
-    "Google News: NIST NVD vulnerability CVE": "OK",
-    "Google News: DSCI India cybersecurity": "OK"
+    "Google News: cybersecurity zero-day actively exploited": "RetryError",
+    "Google News: cybersecurity data breach ransomware": "RetryError",
+    "Google News: India cybersecurity CERT-In": "RetryError",
+    "Google News: SIEM detection engineering threat hunting": "RetryError",
+    "Google News: CERT-In security advisory": "RetryError",
+    "Google News: NIST NVD vulnerability CVE": "RetryError",
+    "Google News: DSCI India cybersecurity": "RetryError"
   },
   "offset": 875456843,
   "kev": [
