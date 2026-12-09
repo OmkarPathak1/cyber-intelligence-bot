@@ -247,7 +247,38 @@
     "3419119790f3632bdddbb7869497ad0ac8abd4db3cbd7a91b0829fc3a177ce48": "2026-12-09T06:50:56.195302+00:00",
     "4beafe87923c2505e3369b5e95db0e8ab721dd9c93298543cda1c597d38f3b1f": "2026-12-09T06:50:56.195302+00:00",
     "06fb9c50a862b308eda483beec69d8e7ca6b5d7c513fb4f088d999b11a9e0b88": "2026-12-09T06:50:56.195302+00:00",
-    "cd70c962cdc70b8422f6bcaad9486719989849913114f474c5c2dfb05cbb1a8c": "2026-12-09T06:50:56.195302+00:00"
+    "cd70c962cdc70b8422f6bcaad9486719989849913114f474c5c2dfb05cbb1a8c": "2026-12-09T06:50:56.195302+00:00",
+    "kev:CVE-2026-23871": "2026-12-09T21:53:40.170987+00:00",
+    "kev:CVE-2026-52910": "2026-12-09T21:53:40.170987+00:00",
+    "kev:CVE-2026-142748": "2026-12-09T21:53:40.170987+00:00",
+    "kev:CVE-2026-145717": "2026-12-09T21:53:40.170987+00:00",
+    "kev:CVE-2026-144435": "2026-12-09T21:53:40.170987+00:00",
+    "kev:CVE-2026-131530": "2026-12-09T21:53:40.170987+00:00",
+    "8902966597b86741519af005d6d725ca3b69e3dd9f76608a0dabeb65320ab3b9": "2026-12-09T21:53:40.170987+00:00",
+    "d7f671f053257b08ba641efe9c717a33e20baf1efa9380971df5ebe05a7db0e7": "2026-12-09T21:53:40.170987+00:00",
+    "e75dea6ef166db657f4223df183d528740a718fdbb369a9c34074604485ba9cf": "2026-12-09T21:53:40.170987+00:00",
+    "712bdc7b49f57cac1b4213058ba4a75a716448fbd84e0cb7c6f4e176e9171345": "2026-12-09T21:53:40.170987+00:00",
+    "f5dd9f0dc79deb1f07dfc6af9f03d77a596f292a08c7c5bd2b5b49b2578f5a1c": "2026-12-09T21:53:40.170987+00:00",
+    "1d173eed296308242cae8c2208bd6d605102c2528876a426b376ba47c4e78495": "2026-12-09T21:53:40.170987+00:00",
+    "c7dd5d615b8269f53f67117f80307d089325e53642539ddee3585399cbeacce6": "2026-12-09T21:53:40.170987+00:00",
+    "c77518a82a104e3527d754448927ecfe58bbf993e72ca134d538a780c0443955": "2026-12-09T21:53:40.170987+00:00",
+    "23eb29b82ac350cac16301798960f850d2f2de981075f2ab940ea3e7b9fe461f": "2026-12-09T21:53:40.170987+00:00",
+    "cb45efda55bc40a765ea6bb1549d196fffa9e9b7edc2c10db0d4959f974fdfb9": "2026-12-09T21:53:40.170987+00:00",
+    "ea8321b9a2021a590ee54497c66aa64e53f655691e1ff455154a8d7f02420673": "2026-12-09T21:53:40.170987+00:00",
+    "b8498df977a49118a165244c9e6853b9a71d2fe87e07e4d646527f85968b4cc2": "2026-12-09T21:53:40.170987+00:00",
+    "e573f4c3bc0d2a1f6213cd2f7545beffd76b631bfe4c0d0d8f8e3466306d3f8f": "2026-12-09T21:53:40.170987+00:00",
+    "954022a3fc41c900ca89a76a5f977473f7d77b967ea89d5c9ddea54b7f37ecfa": "2026-12-09T21:53:40.170987+00:00",
+    "ff3d2297ee115b178af8cdf033d8e31210bf5fa420421a032efeb4abfe1290d2": "2026-12-09T21:53:40.170987+00:00",
+    "aa2aad5971bde1dc1b37d98f015f3d439700efd9957adb4d9ff3cf275cbd00b6": "2026-12-09T21:53:40.170987+00:00",
+    "622a94cd1852bd9b16863780ef87810304e08726fd55a8b5a29b4bbc519929c1": "2026-12-09T21:53:40.170987+00:00",
+    "ea6fdc2b9d73f34f8f9f60e3142adcb19b6928ba3d5de015cb2079dd9a3c63b8": "2026-12-09T21:53:40.170987+00:00",
+    "c5c7e306777637f170e74f7d7d76243629013eea0e0f01e50b4de0c1c4be6bef": "2026-12-09T21:53:40.170987+00:00",
+    "dd0156817c4994c1206baddd2a339cf33bbfde55bab1801b964d7dde401c8349": "2026-12-09T21:53:40.170987+00:00",
+    "4a5c4faf9e0b4dd9bf0e559a0ab3c8f15b40c5147ffd1e0f3b1649b04898f790": "2026-12-09T21:53:40.170987+00:00",
+    "f55aa18b283a3520b2e9a0ca23c8fcc064591b41b47268c903bb7bcf5081209b": "2026-12-09T21:53:40.170987+00:00",
+    "1ebe7f6cb31f34c3a2e11db5c621e85472564c7e179a99cfbb739973c5300de0": "2026-12-09T21:53:40.170987+00:00",
+    "438bbc5a70eedf23241d4b141d397f75bc423e0c409480388c5d1189ab3edeb2": "2026-12-09T21:53:40.170987+00:00",
+    "145a6cf0193fb63ce882c17c92aaa6e43ed9abeffc82afb5f2c2a5d3d7a34ee8": "2026-12-09T21:53:40.170987+00:00"
   },
   "history": [
     {
@@ -2992,6 +3023,353 @@
         "Vulnerability"
       ],
       "delivered": "2026-12-09T06:50:56.195302+00:00"
+    },
+    {
+      "id": "kev:CVE-2026-23871",
+      "title": "CVE-2026-23871 — Meta Platforms WhatsApp Improper Input Validation Vulnerability (KEV added 2026-12-09)",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "source": "CISA KEV",
+      "published": null,
+      "tags": [
+        "CISAKEV",
+        "ActiveExploitation"
+      ],
+      "delivered": "2026-12-09T21:53:40.170987+00:00"
+    },
+    {
+      "id": "kev:CVE-2026-52910",
+      "title": "CVE-2026-52910 — Linux Kernel BPF Reuseport Race Condition Vulnerability (KEV added 2026-12-09)",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "source": "CISA KEV",
+      "published": null,
+      "tags": [
+        "CISAKEV",
+        "ActiveExploitation"
+      ],
+      "delivered": "2026-12-09T21:53:40.170987+00:00"
+    },
+    {
+      "id": "kev:CVE-2026-142748",
+      "title": "CVE-2026-142748 — Microsoft .NET Framework Code Injection Vulnerability (KEV added 2026-12-09)",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "source": "CISA KEV",
+      "published": null,
+      "tags": [
+        "CISAKEV",
+        "ActiveExploitation"
+      ],
+      "delivered": "2026-12-09T21:53:40.170987+00:00"
+    },
+    {
+      "id": "kev:CVE-2026-145717",
+      "title": "CVE-2026-145717 — F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability (KEV added 2026-12-09)",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "source": "CISA KEV",
+      "published": null,
+      "tags": [
+        "CISAKEV",
+        "ActiveExploitation"
+      ],
+      "delivered": "2026-12-09T21:53:40.170987+00:00"
+    },
+    {
+      "id": "kev:CVE-2026-144435",
+      "title": "CVE-2026-144435 — F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability (KEV added 2026-12-09)",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "source": "CISA KEV",
+      "published": null,
+      "tags": [
+        "CISAKEV",
+        "ActiveExploitation"
+      ],
+      "delivered": "2026-12-09T21:53:40.170987+00:00"
+    },
+    {
+      "id": "kev:CVE-2026-131530",
+      "title": "CVE-2026-131530 — Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability (KEV added 2026-12-09)",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "source": "CISA KEV",
+      "published": null,
+      "tags": [
+        "CISAKEV",
+        "ActiveExploitation"
+      ],
+      "delivered": "2026-12-09T21:53:40.170987+00:00"
+    },
+    {
+      "id": "8902966597b86741519af005d6d725ca3b69e3dd9f76608a0dabeb65320ab3b9",
+      "title": "CVE-2026-96633 - AdminNeo SQLite Database-List Drop Arbitrary File Deletion",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-96633",
+      "source": "CVEFeed",
+      "published": "2026-12-09T21:41:55+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-09T21:53:40.170987+00:00"
+    },
+    {
+      "id": "d7f671f053257b08ba641efe9c717a33e20baf1efa9380971df5ebe05a7db0e7",
+      "title": "CVE-2026-96632 - AdminNeo: XSS via Rogue MySQL Server Version String (CSP Nonce Bypass)",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-96632",
+      "source": "CVEFeed",
+      "published": "2026-12-09T21:41:55+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-09T21:53:40.170987+00:00"
+    },
+    {
+      "id": "e75dea6ef166db657f4223df183d528740a718fdbb369a9c34074604485ba9cf",
+      "title": "CVE-2026-96631 - AdminNeo: Cookie Attribute Injection via Unsanitized X-Forwarded-Prefix in Set-Cookie Headers",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-96631",
+      "source": "CVEFeed",
+      "published": "2026-12-09T21:41:54+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-09T21:53:40.170987+00:00"
+    },
+    {
+      "id": "712bdc7b49f57cac1b4213058ba4a75a716448fbd84e0cb7c6f4e176e9171345",
+      "title": "CVE-2026-77402 - Spiral Framework: Session id path traversal in spiral/session leading to arbitrary file write",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-77402",
+      "source": "CVEFeed",
+      "published": "2026-12-09T21:41:50+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-09T21:53:40.170987+00:00"
+    },
+    {
+      "id": "f5dd9f0dc79deb1f07dfc6af9f03d77a596f292a08c7c5bd2b5b49b2578f5a1c",
+      "title": "CVE-2026-149019 - Regressions in the fixes released in 18.00.0007 and 18.00.0008",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-149019",
+      "source": "CVEFeed",
+      "published": "2026-12-09T21:41:44+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-09T21:53:40.170987+00:00"
+    },
+    {
+      "id": "1d173eed296308242cae8c2208bd6d605102c2528876a426b376ba47c4e78495",
+      "title": "CVE-2026-122257 - PicPeak: Known example JWT signing secret accepted at startup",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-122257",
+      "source": "CVEFeed",
+      "published": "2026-12-09T21:41:21+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-09T21:53:40.170987+00:00"
+    },
+    {
+      "id": "c7dd5d615b8269f53f67117f80307d089325e53642539ddee3585399cbeacce6",
+      "title": "CVE-2026-122256 - PicPeak: Stored XSS through PDF logo upload and logoPath mass assignment",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-122256",
+      "source": "CVEFeed",
+      "published": "2026-12-09T21:41:20+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-09T21:53:40.170987+00:00"
+    },
+    {
+      "id": "c77518a82a104e3527d754448927ecfe58bbf993e72ca134d538a780c0443955",
+      "title": "CVE-2026-122251 - PicPeak: Weak temporary administrator passwords and incomplete mandatory password-change enforcement",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-122251",
+      "source": "CVEFeed",
+      "published": "2026-12-09T21:41:20+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-09T21:53:40.170987+00:00"
+    },
+    {
+      "id": "23eb29b82ac350cac16301798960f850d2f2de981075f2ab940ea3e7b9fe461f",
+      "title": "CVE-2026-122249 - PicPeak: Privilege escalation through unrestricted administrator role assignment",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-122249",
+      "source": "CVEFeed",
+      "published": "2026-12-09T21:41:19+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-09T21:53:40.170987+00:00"
+    },
+    {
+      "id": "cb45efda55bc40a765ea6bb1549d196fffa9e9b7edc2c10db0d4959f974fdfb9",
+      "title": "Ransomware’s new threat: Hackers target university data without breaking encryption - Digital Journal",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOFhmSGJuengyYkhPRnB1R2NUUGstbVJOeVJORWE5T2VOZC1NVXFlRGt5UW5SUElTN3FtcjVKVUNnVG43dXdabFM0ZW92S1hraGU1c3V5NGF6blllQ1JwcUw0VFg2emkyaDJhejFCa2NYRHp6bFZMR3pxeFIyWWVkSXp0X3NzT1VvVmJIWTdJQ09SaWZkQ0JTREg2Yk5WZFU4SUM0UXlORzBkQmd2blBXWXdaYlJJVEwyS29XTkpB?oc=5",
+      "source": "Google News: cybersecurity data breach ransomware",
+      "published": "2026-12-09T21:40:58+00:00",
+      "tags": [
+        "Breach"
+      ],
+      "delivered": "2026-12-09T21:53:40.170987+00:00"
+    },
+    {
+      "id": "ea8321b9a2021a590ee54497c66aa64e53f655691e1ff455154a8d7f02420673",
+      "title": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
+      "source": "Dark Reading",
+      "published": "2026-12-09T21:14:07+00:00",
+      "tags": [
+        "Breach"
+      ],
+      "delivered": "2026-12-09T21:53:40.170987+00:00"
+    },
+    {
+      "id": "b8498df977a49118a165244c9e6853b9a71d2fe87e07e4d646527f85968b4cc2",
+      "title": "Exploited Linux Kernel BPF Flaw (CVE-2026-52910) Gives Local Root Access - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcjdMWmMyT3k5bldYX1d3UTNJekpXa2U1Ti1FSkdpTjcyS19xWEc5OVBvaXI5dTI3NzMxamUtVktYSHFkYVpRWnBzR1NZLUdOVnVhbXBTTzVyQnNCbi1PWlhhbnpjanlRRjFXbzRFNzgzVW5lbWkwVGpON193akJHR2hMTnBOeUR3Q3dvb0NxS212cUp4WEE?oc=5",
+      "source": "Google News: cybersecurity zero-day actively exploited",
+      "published": "2026-12-09T21:12:11+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-09T21:53:40.170987+00:00"
+    },
+    {
+      "id": "e573f4c3bc0d2a1f6213cd2f7545beffd76b631bfe4c0d0d8f8e3466306d3f8f",
+      "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+      "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+      "source": "BleepingComputer",
+      "published": "2026-12-09T20:57:15+00:00",
+      "tags": [
+        "Breach"
+      ],
+      "delivered": "2026-12-09T21:53:40.170987+00:00"
+    },
+    {
+      "id": "954022a3fc41c900ca89a76a5f977473f7d77b967ea89d5c9ddea54b7f37ecfa",
+      "title": "CVE-2026-92218 - Server-Side Template Injection via two-pass non-sandboxed Jinja render",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-92218",
+      "source": "CVEFeed",
+      "published": "2026-12-09T20:32:14+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-09T21:53:40.170987+00:00"
+    },
+    {
+      "id": "ff3d2297ee115b178af8cdf033d8e31210bf5fa420421a032efeb4abfe1290d2",
+      "title": "CVE-2026-92148 - SkillTree: Privilege escalation to root admin via Inception token endpoint IDOR",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-92148",
+      "source": "CVEFeed",
+      "published": "2026-12-09T20:32:13+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-09T21:53:40.170987+00:00"
+    },
+    {
+      "id": "aa2aad5971bde1dc1b37d98f015f3d439700efd9957adb4d9ff3cf275cbd00b6",
+      "title": "CVE-2026-87049 - operator-foundry: Over-permissive GITHUB_TOKEN and GCP WIF secrets granted to third-party reusable workflow on untrusted-triggerable events",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-87049",
+      "source": "CVEFeed",
+      "published": "2026-12-09T20:31:38+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-09T21:53:40.170987+00:00"
+    },
+    {
+      "id": "622a94cd1852bd9b16863780ef87810304e08726fd55a8b5a29b4bbc519929c1",
+      "title": "CVE-2026-86528 - Authenticated RCE in the Smart Polling WMI functionality in Guardian/CMC before 26.5.0",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-86528",
+      "source": "CVEFeed",
+      "published": "2026-12-09T20:31:38+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-09T21:53:40.170987+00:00"
+    },
+    {
+      "id": "ea6fdc2b9d73f34f8f9f60e3142adcb19b6928ba3d5de015cb2079dd9a3c63b8",
+      "title": "CVE-2026-86525 - Argument injection in sandbox archive extraction in Guardian/CMC before 26.5.0",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-86525",
+      "source": "CVEFeed",
+      "published": "2026-12-09T20:31:38+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-09T21:53:40.170987+00:00"
+    },
+    {
+      "id": "c5c7e306777637f170e74f7d7d76243629013eea0e0f01e50b4de0c1c4be6bef",
+      "title": "CVE-2026-86402 - Out-of-bounds write vulnerability in Forcepoint NGFW Security Engine",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-86402",
+      "source": "CVEFeed",
+      "published": "2026-12-09T20:31:38+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-09T21:53:40.170987+00:00"
+    },
+    {
+      "id": "dd0156817c4994c1206baddd2a339cf33bbfde55bab1801b964d7dde401c8349",
+      "title": "CVE-2026-85480 - IDS DoS through crafted Modbus response in Guardian/CMC before 26.5.0",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-85480",
+      "source": "CVEFeed",
+      "published": "2026-12-09T20:30:57+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-09T21:53:40.170987+00:00"
+    },
+    {
+      "id": "4a5c4faf9e0b4dd9bf0e559a0ab3c8f15b40c5147ffd1e0f3b1649b04898f790",
+      "title": "CVE-2026-84468 - PicPeak: Broken access control in legacy /api/events router discloses gallery PII and allows takeover of any gallery",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-84468",
+      "source": "CVEFeed",
+      "published": "2026-12-09T20:30:48+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-09T21:53:40.170987+00:00"
+    },
+    {
+      "id": "f55aa18b283a3520b2e9a0ca23c8fcc064591b41b47268c903bb7bcf5081209b",
+      "title": "CVE-2026-84455 - PicPeak: ZIP Slip in Archive Restore",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-84455",
+      "source": "CVEFeed",
+      "published": "2026-12-09T20:30:47+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-09T21:53:40.170987+00:00"
+    },
+    {
+      "id": "1ebe7f6cb31f34c3a2e11db5c621e85472564c7e179a99cfbb739973c5300de0",
+      "title": "CVE-2026-84454 - PicPeak: Admin Account Takeover via Malicious Backup Restore in /api/admin/picpeak/import",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-84454",
+      "source": "CVEFeed",
+      "published": "2026-12-09T20:30:47+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-09T21:53:40.170987+00:00"
+    },
+    {
+      "id": "438bbc5a70eedf23241d4b141d397f75bc423e0c409480388c5d1189ab3edeb2",
+      "title": "CVE-2026-84453 - PicPeak: Path Traversal via Unsanitized Filename in Chunked Upload",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-84453",
+      "source": "CVEFeed",
+      "published": "2026-12-09T20:30:47+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-09T21:53:40.170987+00:00"
+    },
+    {
+      "id": "145a6cf0193fb63ce882c17c92aaa6e43ed9abeffc82afb5f2c2a5d3d7a34ee8",
+      "title": "CVE-2026-84407 - Argument injection in a network interface configuration script in Guardian/CMC before 26.5.0",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-84407",
+      "source": "CVEFeed",
+      "published": "2026-12-09T20:30:47+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-09T21:53:40.170987+00:00"
     }
   ],
   "health": {
@@ -4847,7 +5225,13 @@
     "CVE-2020-10189",
     "CVE-2019-8394",
     "CVE-2020-29583",
-    "CVE-2026-145693"
+    "CVE-2026-145693",
+    "CVE-2026-23871",
+    "CVE-2026-52910",
+    "CVE-2026-142748",
+    "CVE-2026-145717",
+    "CVE-2026-144435",
+    "CVE-2026-131530"
   ],
   "kev_initialized": true,
   "paused": false,
