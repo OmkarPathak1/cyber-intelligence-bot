@@ -278,7 +278,32 @@
     "f55aa18b283a3520b2e9a0ca23c8fcc064591b41b47268c903bb7bcf5081209b": "2026-12-09T21:53:40.170987+00:00",
     "1ebe7f6cb31f34c3a2e11db5c621e85472564c7e179a99cfbb739973c5300de0": "2026-12-09T21:53:40.170987+00:00",
     "438bbc5a70eedf23241d4b141d397f75bc423e0c409480388c5d1189ab3edeb2": "2026-12-09T21:53:40.170987+00:00",
-    "145a6cf0193fb63ce882c17c92aaa6e43ed9abeffc82afb5f2c2a5d3d7a34ee8": "2026-12-09T21:53:40.170987+00:00"
+    "145a6cf0193fb63ce882c17c92aaa6e43ed9abeffc82afb5f2c2a5d3d7a34ee8": "2026-12-09T21:53:40.170987+00:00",
+    "ebd29a50883209e1edb89a6ed112a34f6dac60a126723757f2b7c664846f4300": "2026-12-10T10:20:44.579026+00:00",
+    "1a578732042e0b348e084f59219cc0dff98dd7b35401687b4e938ec8a76aa018": "2026-12-10T10:20:44.579026+00:00",
+    "0ac630ac1f361150bc102fbdf87abf30fd86a7fa4a65efec711bcfc84b9871d0": "2026-12-10T10:20:44.579026+00:00",
+    "86ab55a4cc2611f09da05a8f70d1d09f74bf667c79f4502cbc55dbdb29365ca5": "2026-12-10T10:20:44.579026+00:00",
+    "4f904abc063b0c0dc3e5449f544ae9af170c2c2f3dea387ce1957e6dba3ec190": "2026-12-10T10:20:44.579026+00:00",
+    "93246effb0b16ca97eb85c969b92256c7846ddbe24c030bb20b74c68269a22f2": "2026-12-10T10:20:44.579026+00:00",
+    "b2cdafc73b0d385fc35bc3788ef44676393abab268a2bebb6aecc84189e455d9": "2026-12-10T10:20:44.579026+00:00",
+    "d0afffdf9a39bd230c4d096ad64473bfde0d16cd954c210cffee538cd19beca4": "2026-12-10T10:20:44.579026+00:00",
+    "90fff54611066014213b2617c3068d9214128697991b90e64fa995977d9e1442": "2026-12-10T10:20:44.579026+00:00",
+    "20c353de265fe1c2000aa882821ebe6bfaae3fc372643b106647b04e68b9a2a4": "2026-12-10T10:20:44.579026+00:00",
+    "440e227b38305941fa551decc053c1974b94d0cd2a4e3ed61d78ed7fe478ed9b": "2026-12-10T10:20:44.579026+00:00",
+    "6cf55435c0d0b425169f13e9ce5295b0919640707590d0dd38a709fb103e8b2a": "2026-12-10T10:20:44.579026+00:00",
+    "9ba76b79524c4cbccd0b50440d9d12cffb999af7c942215b86f5bad4d0b345a9": "2026-12-10T10:20:44.579026+00:00",
+    "450ca99656749021b48ba38b8541f8edefcc0bf7467180434e31980ed0c64437": "2026-12-10T10:20:44.579026+00:00",
+    "3839f95bebc63cfcc745d8329ae299a55dd966aa11157ec936633f7c9e3779ec": "2026-12-10T10:20:44.579026+00:00",
+    "162952dfcef95f7afa2a19df0584cea62573fe067cb48446b59f8cc5c8814750": "2026-12-10T10:20:44.579026+00:00",
+    "6edbe006cae9e8886164cdfd6ac0c8eda6fda0c72d23e3367fae3ee386d3faa3": "2026-12-10T10:20:44.579026+00:00",
+    "cfdeccbe76ff7d640b67657bdc7c4425a0c905948af48263a446f8acf58aa968": "2026-12-10T10:20:44.579026+00:00",
+    "b2e6b8f5a3476740e012b5676c39f7b887363c742aeb492386029277d2c0ff74": "2026-12-10T10:20:44.579026+00:00",
+    "5fb42c433e37ca9a85b5d8e986831bee07b049f9d1bb21460b6a35627c88f6ed": "2026-12-10T10:20:44.579026+00:00",
+    "8d523bf100168ee2a1c9054ab7e21c6d254b257bd17d6c26f87f41c86a5dd441": "2026-12-10T10:20:44.579026+00:00",
+    "21a5478e6905fd89b679592fcdf4ef5d7eaec9b6e06e718c3cd9016fc0ef961a": "2026-12-10T10:20:44.579026+00:00",
+    "37d2927d0d8237573a14c7464723db51d43034c756ac582202d9a98c8bc4b1f2": "2026-12-10T10:20:44.579026+00:00",
+    "dfc768aefd1c474599c52840415788874406fa0be5a4be488e8bd8ce39b34fd3": "2026-12-10T10:20:44.579026+00:00",
+    "35c3cef3576b1f692dfe3f92d70c26948baff9d387d3f81798466e1ec48723a2": "2026-12-10T10:20:44.579026+00:00"
   },
   "history": [
     {
@@ -3370,6 +3395,287 @@
         "Vulnerability"
       ],
       "delivered": "2026-12-09T21:53:40.170987+00:00"
+    },
+    {
+      "id": "ebd29a50883209e1edb89a6ed112a34f6dac60a126723757f2b7c664846f4300",
+      "title": "CVE-2026-141957 - Joomla Extension - extensionsforjoomla.com - Unauthenticated unrestricted file upload in custom fields in VikAppointments extension 1.0.0-1.7.11",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-141957",
+      "source": "CVEFeed",
+      "published": "2026-12-10T09:50:52+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-10T10:20:44.579026+00:00"
+    },
+    {
+      "id": "1a578732042e0b348e084f59219cc0dff98dd7b35401687b4e938ec8a76aa018",
+      "title": "CVE-2026-136772 - Joomla Extension - joomboost.com - Unrestricted file upload via grabbed files in JoomGrabber extension 1.0.0-6.1.7",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-136772",
+      "source": "CVEFeed",
+      "published": "2026-12-10T09:50:51+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-10T10:20:44.579026+00:00"
+    },
+    {
+      "id": "0ac630ac1f361150bc102fbdf87abf30fd86a7fa4a65efec711bcfc84b9871d0",
+      "title": "CVE-2026-141215 - Joomla Extension - joomunited.com - Unrestricted file upload in chunked upload handler in Dropfiles extension 1.0.0-6.5.15",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-141215",
+      "source": "CVEFeed",
+      "published": "2026-12-10T09:50:10+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-10T10:20:44.579026+00:00"
+    },
+    {
+      "id": "86ab55a4cc2611f09da05a8f70d1d09f74bf667c79f4502cbc55dbdb29365ca5",
+      "title": "CVE-2026-137392 - Joomla Extension - joomboost.com - Authenticated SQL injection in administrator screens in JoomGrabber extension 1.0.0-6.1.7",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-137392",
+      "source": "CVEFeed",
+      "published": "2026-12-10T09:49:09+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-10T10:20:44.579026+00:00"
+    },
+    {
+      "id": "4f904abc063b0c0dc3e5449f544ae9af170c2c2f3dea387ce1957e6dba3ec190",
+      "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "published": "2026-12-10T09:44:22+00:00",
+      "tags": [
+        "Vulnerability",
+        "Vendors"
+      ],
+      "delivered": "2026-12-10T10:20:44.579026+00:00"
+    },
+    {
+      "id": "93246effb0b16ca97eb85c969b92256c7846ddbe24c030bb20b74c68269a22f2",
+      "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks - BleepingComputer",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdDFvZmZSajBkUnBCYUJ3MGU5QkJHN19zamR5TVc4OXQ4MjFnQ3FCaVFPRnBtazE4U01pNnhINXhRaHVYWVhPbURoQlY4VkVqTE5VX0EwenFYWTRkQVBqQkM2bGpmdWNoYlhxc2hTanMwVV9PdjF2WG4yeHQyaDYwbmI0bW9vWFNvZFRBZENmcGVMUjFybmNkbnJQNHRqY1ZvZ043a2NBY0toY2szR0lfX19lVVhuY2dJ0gG-AUFVX3lxTFBKdno0Q2ZkanhfNEhuMXNXRGlqRFB5SWRwS1kyamtYc1QtNFBZRTl5SXJLY25ic1h5VV96NFJWSEdZZ0NuMHNaLVhLVUJaV3F0RGp5enNKNlFXM1NuQVVEUEtxNTA5OWRhblRZMGhWd00zaDR4Q0U4UFg1UGhKR3l6WWhENTJtYVpISmk0cXNCenhvS1dRcnM3Sm9ZRTVRb1UxNmI0ZmV1Z1ctdFIxalRqN0NoeWRhVVVORmZ1aWc?oc=5",
+      "source": "Google News: cybersecurity zero-day actively exploited",
+      "published": "2026-12-10T09:44:22+00:00",
+      "tags": [
+        "Vulnerability",
+        "Vendors"
+      ],
+      "delivered": "2026-12-10T10:20:44.579026+00:00"
+    },
+    {
+      "id": "b2cdafc73b0d385fc35bc3788ef44676393abab268a2bebb6aecc84189e455d9",
+      "title": "CVE-2026-94303 - Missing firmware authenticity verification in Janitza UMG 500 and 600 series PRO devices",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-94303",
+      "source": "CVEFeed",
+      "published": "2026-12-10T09:32:07+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-10T10:20:44.579026+00:00"
+    },
+    {
+      "id": "d0afffdf9a39bd230c4d096ad64473bfde0d16cd954c210cffee538cd19beca4",
+      "title": "CVE-2026-94302 - Unauthenticated configuration writes in Janitza UMG 500 and 600 series PRO devices",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-94302",
+      "source": "CVEFeed",
+      "published": "2026-12-10T09:31:50+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-10T10:20:44.579026+00:00"
+    },
+    {
+      "id": "90fff54611066014213b2617c3068d9214128697991b90e64fa995977d9e1442",
+      "title": "CVE-2026-10728 - Incorrect Validation of X.509 Certificates in Mbed TLS",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-10728",
+      "source": "CVEFeed",
+      "published": "2026-12-10T09:18:32+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-10T10:20:44.579026+00:00"
+    },
+    {
+      "id": "20c353de265fe1c2000aa882821ebe6bfaae3fc372643b106647b04e68b9a2a4",
+      "title": "CVE-2026-129842 - SQL Injection in Signum Technology's windesk.fm",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-129842",
+      "source": "CVEFeed",
+      "published": "2026-12-10T09:17:34+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-10T10:20:44.579026+00:00"
+    },
+    {
+      "id": "440e227b38305941fa551decc053c1974b94d0cd2a4e3ed61d78ed7fe478ed9b",
+      "title": "35,000 Microsoft Exchange Email Servers Still Open to Zero-Day Attacks - CyberSecurityNews",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQX29VeTRlRFUyejJYQjd1eFBGZ0NSWUxDQnloeVo1ZTBVSmNfaDZKbTFRdm9nZ21EbHVFTTI4RzRteXlmUFl6ZGlKUl9hb2x1ME10UllhUm0yNXV4VklQRE5SOUxweUJnSUZzMlpJMTlTbmNDOUcxRUF1cDExWk5fcXZB0gGHAUFVX3lxTE5HREhKTFZRS1N5SU5YRVZhTXpZeUp4b1ZoUmYxd2dYbmdTb3VyYnNpWWh5d0UwTkJDdnZxcHp4elNzOUJycDNScGV3MXMwQzNOX0ZybXNSWHoxWVQ0aTRvVHc2LVdMemJqbzBIMVhqdUNZcXMzQ1I3WDBVcTFDRkloRExOdzhwcw?oc=5",
+      "source": "Google News: cybersecurity zero-day actively exploited",
+      "published": "2026-12-10T09:12:25+00:00",
+      "tags": [
+        "Vulnerability",
+        "Vendors"
+      ],
+      "delivered": "2026-12-10T10:20:44.579026+00:00"
+    },
+    {
+      "id": "6cf55435c0d0b425169f13e9ce5295b0919640707590d0dd38a709fb103e8b2a",
+      "title": "Microsoft confirms Bluetooth issues after December Windows updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
+      "source": "BleepingComputer",
+      "published": "2026-12-10T08:40:20+00:00",
+      "tags": [
+        "Vendors"
+      ],
+      "delivered": "2026-12-10T10:20:44.579026+00:00"
+    },
+    {
+      "id": "9ba76b79524c4cbccd0b50440d9d12cffb999af7c942215b86f5bad4d0b345a9",
+      "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+      "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+      "source": "BleepingComputer",
+      "published": "2026-12-10T08:01:11+00:00",
+      "tags": [
+        "CyberNews"
+      ],
+      "delivered": "2026-12-10T10:20:44.579026+00:00"
+    },
+    {
+      "id": "450ca99656749021b48ba38b8541f8edefcc0bf7467180434e31980ed0c64437",
+      "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
+      "url": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
+      "source": "SecurityWeek",
+      "published": "2026-12-10T07:40:54+00:00",
+      "tags": [
+        "Vulnerability",
+        "Vendors"
+      ],
+      "delivered": "2026-12-10T10:20:44.579026+00:00"
+    },
+    {
+      "id": "3839f95bebc63cfcc745d8329ae299a55dd966aa11157ec936633f7c9e3779ec",
+      "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "published": "2026-12-10T07:35:31+00:00",
+      "tags": [
+        "Vendors"
+      ],
+      "delivered": "2026-12-10T10:20:44.579026+00:00"
+    },
+    {
+      "id": "162952dfcef95f7afa2a19df0584cea62573fe067cb48446b59f8cc5c8814750",
+      "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+      "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+      "source": "The Hacker News",
+      "published": "2026-12-10T07:27:01+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-10T10:20:44.579026+00:00"
+    },
+    {
+      "id": "6edbe006cae9e8886164cdfd6ac0c8eda6fda0c72d23e3367fae3ee386d3faa3",
+      "title": "CVE-2026-137278 - Ultimate Classified Listings <= 2.5 - Authenticated (Subscriber+) Privilege Escalation to Administrator via allow_attachment_actions() 'user_has_cap' Callback",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-137278",
+      "source": "CVEFeed",
+      "published": "2026-12-10T07:18:03+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-10T10:20:44.579026+00:00"
+    },
+    {
+      "id": "cfdeccbe76ff7d640b67657bdc7c4425a0c905948af48263a446f8acf58aa968",
+      "title": "CVE-2026-130636 - Infocob CRM Forms <= 2.7.0 - Unauthenticated Arbitrary File Upload via Missing File Type Validation in persistFiles",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-130636",
+      "source": "CVEFeed",
+      "published": "2026-12-10T07:18:01+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-10T10:20:44.579026+00:00"
+    },
+    {
+      "id": "b2e6b8f5a3476740e012b5676c39f7b887363c742aeb492386029277d2c0ff74",
+      "title": "CVE-2026-125310 - CFDB Form Notifier <= 2.5.2 - Unauthenticated Arbitrary File Deletion via CF7 Form Field Value",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-125310",
+      "source": "CVEFeed",
+      "published": "2026-12-10T07:18:01+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-10T10:20:44.579026+00:00"
+    },
+    {
+      "id": "5fb42c433e37ca9a85b5d8e986831bee07b049f9d1bb21460b6a35627c88f6ed",
+      "title": "CVE-2026-121719 - Shibboleth <= 2.5.4 - Unauthenticated Authentication Bypass via Forged HTTP Headers",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-121719",
+      "source": "CVEFeed",
+      "published": "2026-12-10T07:18:00+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-10T10:20:44.579026+00:00"
+    },
+    {
+      "id": "8d523bf100168ee2a1c9054ab7e21c6d254b257bd17d6c26f87f41c86a5dd441",
+      "title": "CVE-2026-116625 - LocateAndFilter <= 1.7.1 - Unauthenticated Remote Code Execution via 'locate-anything-marker-symbol' Parameter",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-116625",
+      "source": "CVEFeed",
+      "published": "2026-12-10T07:17:59+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-10T10:20:44.579026+00:00"
+    },
+    {
+      "id": "21a5478e6905fd89b679592fcdf4ef5d7eaec9b6e06e718c3cd9016fc0ef961a",
+      "title": "Cisco Patches Critical Secure Email Gateway Flaw Under Active Exploitation - Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQ19XVXhoSHJTbkNvZktnWGVlTFJ5b3dRVGtXR19mbENRMGlHOEloSG1DeXd0RjdtVjl2TmNqbzFnM09pODRUTDRpM0gzMEkzTFBNQ2RaLWdfYzNNUm5sNVAzLS1SemRXRm9XVnFyeEI2T2VBcnE5bjBCQzJ3UnVKWnRB?oc=5",
+      "source": "Google News: cybersecurity zero-day actively exploited",
+      "published": "2026-12-10T06:46:00+00:00",
+      "tags": [
+        "Vendors"
+      ],
+      "delivered": "2026-12-10T10:20:44.579026+00:00"
+    },
+    {
+      "id": "37d2927d0d8237573a14c7464723db51d43034c756ac582202d9a98c8bc4b1f2",
+      "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+      "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+      "source": "The Hacker News",
+      "published": "2026-12-10T06:41:22+00:00",
+      "tags": [
+        "Vulnerability",
+        "Vendors"
+      ],
+      "delivered": "2026-12-10T10:20:44.579026+00:00"
+    },
+    {
+      "id": "dfc768aefd1c474599c52840415788874406fa0be5a4be488e8bd8ce39b34fd3",
+      "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+      "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+      "source": "The Hacker News",
+      "published": "2026-12-10T06:25:53+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-10T10:20:44.579026+00:00"
+    },
+    {
+      "id": "35c3cef3576b1f692dfe3f92d70c26948baff9d387d3f81798466e1ec48723a2",
+      "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+      "source": "The Hacker News",
+      "published": "2026-12-10T06:20:08+00:00",
+      "tags": [
+        "Vulnerability",
+        "Vendors"
+      ],
+      "delivered": "2026-12-10T10:20:44.579026+00:00"
     }
   ],
   "health": {
@@ -5235,6 +5541,6 @@
   ],
   "kev_initialized": true,
   "paused": false,
-  "digest": "2026-12-09",
+  "digest": "2026-12-10",
   "custom": {}
 }
