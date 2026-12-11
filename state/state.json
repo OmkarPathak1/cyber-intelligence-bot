@@ -332,7 +332,32 @@
     "c0d91ec868b763089b53d1e772d925e98aac4e39de2fd41c19f618d3cdb49eda": "2026-12-11T03:41:02.176998+00:00",
     "e20c9e834ef1c920364ee86177cda59c6d63b6d7f3e9a0ab92c97e08e67fc911": "2026-12-11T03:41:02.176998+00:00",
     "48672aa4edcffb501c544c054975f093ef48446b57862aa48dfdc9751a3063b7": "2026-12-11T03:41:02.176998+00:00",
-    "b29f786483315b7c4bf94b3529aa9b7461ab4086614aabb6b749ef0a5d2cc3b4": "2026-12-11T03:41:02.176998+00:00"
+    "b29f786483315b7c4bf94b3529aa9b7461ab4086614aabb6b749ef0a5d2cc3b4": "2026-12-11T03:41:02.176998+00:00",
+    "b706845ced677753faccd31f2e0e2d557d4e37e555dc5bd2701c92e26f765f35": "2026-12-11T20:13:20.310485+00:00",
+    "f27d402f627baea7f8d9dd8a3df08bb039dbd517ed2299f3791c61384088de28": "2026-12-11T20:13:20.310485+00:00",
+    "a02ccaf8ba890b80b0847813ca72e72424e7949d10b3180b75a541970c52bac9": "2026-12-11T20:13:20.310485+00:00",
+    "91539dc53589fc7b14c8ef525638d9d7d51479ca3f4f66c34989158976753d09": "2026-12-11T20:13:20.310485+00:00",
+    "0338ff82f9ec236f964870d0716834d64ff81a44790c62dba54c6d9852673c59": "2026-12-11T20:13:20.310485+00:00",
+    "e64401f043a852b328d2d619106ef0fe37d38e75d2bfe46c81f31fe755610bbb": "2026-12-11T20:13:20.310485+00:00",
+    "8fe78625748d675dd7773f7549afb4eca6135618e5ff9bfe3ff000db3347e259": "2026-12-11T20:13:20.310485+00:00",
+    "39a082dd1c140134cba83060ff5d97426e35b1b978b7d4bd3d1982c3207e15ef": "2026-12-11T20:13:20.310485+00:00",
+    "0f4c262b5b00cee91829006c1a327ce8c9b9d69e254434e41d21b432ed8265d5": "2026-12-11T20:13:20.310485+00:00",
+    "60d029777a4c68f058d0f205cc3a840be8cb02dc4f636e46808f4fbf9dc79835": "2026-12-11T20:13:20.310485+00:00",
+    "592f0241946cb9aff6a500ea0a1382ad9a7525e2b6da4f19aaf302b7b56c4cd0": "2026-12-11T20:13:20.310485+00:00",
+    "c5370382d23092288e0d48bd6f5a83a2469babaf10821ac1c16b0cf27be7d48f": "2026-12-11T20:13:20.310485+00:00",
+    "f8444138be700bfeb7f9ae18e2c58a168a332719f2dd3ce41a131ba30fbb562a": "2026-12-11T20:13:20.310485+00:00",
+    "11973f77aa6901a7e5d203dc19c09a0ad5f191efafd7c30949fa22bad531cca8": "2026-12-11T20:13:20.310485+00:00",
+    "1376607a39102cf1a88a3378b78aef158320d31bcc5c1ebc353d3801bd911db6": "2026-12-11T20:13:20.310485+00:00",
+    "883d7c8c818f4b8fb20fe298157d2de8dc33272b05d3f614969860abdf39d520": "2026-12-11T20:13:20.310485+00:00",
+    "17bc04fa544c2d02e634ac85ed7e28924e04a0bb2f04176fa05ebf0ed5231bca": "2026-12-11T20:13:20.310485+00:00",
+    "79f69bd5631ca38f27b9e857305b3297d9a59d4d2f632b77d59029bbc9c6dbac": "2026-12-11T20:13:20.310485+00:00",
+    "63327e0a1b0e1fbd73644df6af733d328ff3fd82b7bc746e974079e1ae123eaa": "2026-12-11T20:13:20.310485+00:00",
+    "fc447ed0d236572b07cd70d3463c7819b35b6a63e8f1ff39d7c3edb0bc00efbd": "2026-12-11T20:13:20.310485+00:00",
+    "feafd21c7f803d14f2e5c48709373f84da22ec8e3e861c4e48ed5afb219a7ac4": "2026-12-11T20:13:20.310485+00:00",
+    "0d851ef6775a994fe62996f5d4359bd9bae476a140a1053fe8d380fa42d47a73": "2026-12-11T20:13:20.310485+00:00",
+    "bf2c074d5306b9dd69a820f5a988204f608eb8b80ea4252e2874548d643196b2": "2026-12-11T20:13:20.310485+00:00",
+    "6d70cfd407aa6f6fd009622779907e4248b270477524646d66577c4224d86c13": "2026-12-11T20:13:20.310485+00:00",
+    "23f93a75417682c672202bc7fa86db2471247c7178e4a418f7a034e61e5a53b3": "2026-12-11T20:13:20.310485+00:00"
   },
   "history": [
     {
@@ -4030,6 +4055,284 @@
         "Vulnerability"
       ],
       "delivered": "2026-12-11T03:41:02.176998+00:00"
+    },
+    {
+      "id": "b706845ced677753faccd31f2e0e2d557d4e37e555dc5bd2701c92e26f765f35",
+      "title": "Microsoft issues emergency patch for second actively exploited IIS zero-day in days - CEO Economy",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTFh1MnFIZkpTM053aVpsN1FHYno5ZGwwU05Dd2tLR3NycTk5RDlubXN2Wmh2UEVfTU5uRnFZcTVmM3ZJdS04VWJOQVZWTjA3RlNuOTUtcHU3bzVEYktEMGN2Q005cHNHVGtvQWZ0dTg4bEkyQUliZ1g2OFl3b2FFRlZ1WE1rU21EYWZ6SmZpclJNZHAtdWQweW9vcTAxQUtoSmlR?oc=5",
+      "source": "Google News: cybersecurity zero-day actively exploited",
+      "published": "2026-12-11T19:48:50+00:00",
+      "tags": [
+        "Vulnerability",
+        "Vendors"
+      ],
+      "delivered": "2026-12-11T20:13:20.310485+00:00"
+    },
+    {
+      "id": "f27d402f627baea7f8d9dd8a3df08bb039dbd517ed2299f3791c61384088de28",
+      "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+      "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+      "source": "BleepingComputer",
+      "published": "2026-12-11T19:28:28+00:00",
+      "tags": [
+        "CyberNews"
+      ],
+      "delivered": "2026-12-11T20:13:20.310485+00:00"
+    },
+    {
+      "id": "a02ccaf8ba890b80b0847813ca72e72424e7949d10b3180b75a541970c52bac9",
+      "title": "CERT-In Issues Critical Google Chrome Warning, Flags Multiple Vulnerabilities In Microsoft Products - Mashable India",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNanI0NjVEU3doTFZBalNmN2c1OEtpRXJLLS1LQTc0NTluM0J4cmdFOWdZS2tSancxNWh6azhibXNETFJfNW9nYjFEVldhU0QweVREUGtwem5xeGpraVNiR1FpZDdOQkVEZmdsckp5S3BucGYyZXp4cmtWa3NvSnNhMkdLRldLR3RieW83aElIcnozN09oVXE5SVJwT1Rlc2lMSEd6a3Z6dUJ2SUdra3BQNnZyMDkzcks2YlhUdnVpTTRQaHREWFctVVdIVTRCdlE?oc=5",
+      "source": "Google News: India cybersecurity CERT-In",
+      "published": "2026-12-11T19:24:58+00:00",
+      "tags": [
+        "Vendors",
+        "India"
+      ],
+      "delivered": "2026-12-11T20:13:20.310485+00:00"
+    },
+    {
+      "id": "91539dc53589fc7b14c8ef525638d9d7d51479ca3f4f66c34989158976753d09",
+      "title": "Läderach cyberattack exposes data of around 36K customers - Beinsure",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeEdSQ0YxTGNhYVlmV3VQZUlXTExSaUU0dmNmLVlqVDI3QWM5UmNCaTh3VlJPZV9Mb0JZUVgtNlQ0Tk04TVhsbFhsTzlmVnhJVDB3dm1ZYjk3dGM3WnlCWGlYQVZPSjlLQkcxMzdac0kwemdCRlppRjREaHV6ZkJMNXEtcw?oc=5",
+      "source": "Google News: cybersecurity data breach ransomware",
+      "published": "2026-12-11T19:11:28+00:00",
+      "tags": [
+        "Breach"
+      ],
+      "delivered": "2026-12-11T20:13:20.310485+00:00"
+    },
+    {
+      "id": "0338ff82f9ec236f964870d0716834d64ff81a44790c62dba54c6d9852673c59",
+      "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
+      "url": "https://isc.sans.edu/diary/rss/33616",
+      "source": "SANS ISC",
+      "published": "2026-12-11T18:57:58+00:00",
+      "tags": [
+        "CyberNews"
+      ],
+      "delivered": "2026-12-11T20:13:20.310485+00:00"
+    },
+    {
+      "id": "e64401f043a852b328d2d619106ef0fe37d38e75d2bfe46c81f31fe755610bbb",
+      "title": "NemesIIS: Critical Unauthenticated Vulnerabilities in Microsoft IIS, ASP.NET Actively Exploited (Updated Dec 11)",
+      "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/",
+      "source": "Unit 42",
+      "published": "2026-12-11T18:38:29+00:00",
+      "tags": [
+        "Vulnerability",
+        "Vendors"
+      ],
+      "delivered": "2026-12-11T20:13:20.310485+00:00"
+    },
+    {
+      "id": "8fe78625748d675dd7773f7549afb4eca6135618e5ff9bfe3ff000db3347e259",
+      "title": "CVE-2026-72002 - Homarr before 2.5.0 Cross-Site Request Forgery in MCP OAuth Authorization Endpoint",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-72002",
+      "source": "CVEFeed",
+      "published": "2026-12-11T18:37:10+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-11T20:13:20.310485+00:00"
+    },
+    {
+      "id": "39a082dd1c140134cba83060ff5d97426e35b1b978b7d4bd3d1982c3207e15ef",
+      "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
+      "source": "Dark Reading",
+      "published": "2026-12-11T18:26:41+00:00",
+      "tags": [
+        "Vendors"
+      ],
+      "delivered": "2026-12-11T20:13:20.310485+00:00"
+    },
+    {
+      "id": "0f4c262b5b00cee91829006c1a327ce8c9b9d69e254434e41d21b432ed8265d5",
+      "title": "CVE-2026-148129 - WordPress Order Delivery Date for WooCommerce plugin < 5.0.0 - Cross Site Request Forgery (CSRF) vulnerability",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-148129",
+      "source": "CVEFeed",
+      "published": "2026-12-11T18:24:11+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-11T20:13:20.310485+00:00"
+    },
+    {
+      "id": "60d029777a4c68f058d0f205cc3a840be8cb02dc4f636e46808f4fbf9dc79835",
+      "title": "CVE-2026-148128 - WordPress SaveTo Wishlist Lite plugin < 1.1.9.1 - Cross Site Request Forgery (CSRF) vulnerability",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-148128",
+      "source": "CVEFeed",
+      "published": "2026-12-11T18:24:11+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-11T20:13:20.310485+00:00"
+    },
+    {
+      "id": "592f0241946cb9aff6a500ea0a1382ad9a7525e2b6da4f19aaf302b7b56c4cd0",
+      "title": "CVE-2026-144168 - WordPress WP w3all phpBB plugin < 3.2.8.9 - Privilege Escalation vulnerability",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-144168",
+      "source": "CVEFeed",
+      "published": "2026-12-11T18:23:55+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-11T20:13:20.310485+00:00"
+    },
+    {
+      "id": "c5370382d23092288e0d48bd6f5a83a2469babaf10821ac1c16b0cf27be7d48f",
+      "title": "CVE-2026-136498 - PostgreSQL Anonymizer: privilege escalation to superuser via a pg_temp type shadowing an unqualified cast in SECURITY DEFINER functions",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-136498",
+      "source": "CVEFeed",
+      "published": "2026-12-11T18:23:12+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-11T20:13:20.310485+00:00"
+    },
+    {
+      "id": "f8444138be700bfeb7f9ae18e2c58a168a332719f2dd3ce41a131ba30fbb562a",
+      "title": "CVE-2026-136494 - PostgreSQL Anonymizer: any role can execute code as the superuser through the polymorphic pseudonymization functions",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-136494",
+      "source": "CVEFeed",
+      "published": "2026-12-11T18:23:11+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-11T20:13:20.310485+00:00"
+    },
+    {
+      "id": "11973f77aa6901a7e5d203dc19c09a0ad5f191efafd7c30949fa22bad531cca8",
+      "title": "CVE-2026-126930 - Dynon SkyView HDX EFIS Exposed Dangerous Method or Function",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-126930",
+      "source": "CVEFeed",
+      "published": "2026-12-11T18:22:10+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-11T20:13:20.310485+00:00"
+    },
+    {
+      "id": "1376607a39102cf1a88a3378b78aef158320d31bcc5c1ebc353d3801bd911db6",
+      "title": "CVE-2026-126929 - Dynon SkyView HDX EFIS Missing Authentication for Critical Function",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-126929",
+      "source": "CVEFeed",
+      "published": "2026-12-11T18:22:10+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-11T20:13:20.310485+00:00"
+    },
+    {
+      "id": "883d7c8c818f4b8fb20fe298157d2de8dc33272b05d3f614969860abdf39d520",
+      "title": "CVE-2026-125938 - Sungrow Logger1000A Use of Hard-coded Cryptographic Key",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-125938",
+      "source": "CVEFeed",
+      "published": "2026-12-11T18:22:07+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-11T20:13:20.310485+00:00"
+    },
+    {
+      "id": "17bc04fa544c2d02e634ac85ed7e28924e04a0bb2f04176fa05ebf0ed5231bca",
+      "title": "CVE-2026-125937 - Sungrow Logger1000A Improper Verification of Cryptographic Signature",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-125937",
+      "source": "CVEFeed",
+      "published": "2026-12-11T18:22:07+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-11T20:13:20.310485+00:00"
+    },
+    {
+      "id": "79f69bd5631ca38f27b9e857305b3297d9a59d4d2f632b77d59029bbc9c6dbac",
+      "title": "CVE-2026-125936 - Sungrow Logger1000A Hidden Functionality",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-125936",
+      "source": "CVEFeed",
+      "published": "2026-12-11T18:22:07+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-11T20:13:20.310485+00:00"
+    },
+    {
+      "id": "63327e0a1b0e1fbd73644df6af733d328ff3fd82b7bc746e974079e1ae123eaa",
+      "title": "Czech government shuts down IT systems to contain cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+      "source": "BleepingComputer",
+      "published": "2026-12-11T18:20:25+00:00",
+      "tags": [
+        "Breach"
+      ],
+      "delivered": "2026-12-11T20:13:20.310485+00:00"
+    },
+    {
+      "id": "fc447ed0d236572b07cd70d3463c7819b35b6a63e8f1ff39d7c3edb0bc00efbd",
+      "title": "Unpatched critical orjson Python library flaws allow code execution",
+      "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+      "source": "BleepingComputer",
+      "published": "2026-12-11T17:48:35+00:00",
+      "tags": [
+        "CyberNews"
+      ],
+      "delivered": "2026-12-11T20:13:20.310485+00:00"
+    },
+    {
+      "id": "feafd21c7f803d14f2e5c48709373f84da22ec8e3e861c4e48ed5afb219a7ac4",
+      "title": "UK DIY giants B&Q, Wickes and Travis Perkins hit by suspected ransomware attack - TechRadar",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWk1oS0F3Z2E3V0pGc0psTlNNd1ZNSUJuZ2dkUkQ0cThkY3JKVzhLTTVlbDZGdkg4R1kxUWZnV2hCeUNReURvY19YWk1xTG42N1Fnb01QZGdrZE1PVmxlSFUtV0FFU2dHMk0yaTFMMU5XNS1Pa0l4WV9UU296dTFCQkoxbEcyRjZLNTN2YVh1eVN4UnIwVHR1YVpMV0lTVDNpczB4ODFBSTFDRG5mdktmQXBiS2c1TXlBNlQ3UVp3?oc=5",
+      "source": "Google News: cybersecurity data breach ransomware",
+      "published": "2026-12-11T17:31:24+00:00",
+      "tags": [
+        "Breach"
+      ],
+      "delivered": "2026-12-11T20:13:20.310485+00:00"
+    },
+    {
+      "id": "0d851ef6775a994fe62996f5d4359bd9bae476a140a1053fe8d380fa42d47a73",
+      "title": "FL Studio tells users 'please update' to fix code execution flaw",
+      "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+      "source": "BleepingComputer",
+      "published": "2026-12-11T17:30:58+00:00",
+      "tags": [
+        "CyberNews"
+      ],
+      "delivered": "2026-12-11T20:13:20.310485+00:00"
+    },
+    {
+      "id": "bf2c074d5306b9dd69a820f5a988204f608eb8b80ea4252e2874548d643196b2",
+      "title": "CVE-2026-91031 - Sunhillo Sureline Command Injection",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-91031",
+      "source": "CVEFeed",
+      "published": "2026-12-11T17:20:57+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-11T20:13:20.310485+00:00"
+    },
+    {
+      "id": "6d70cfd407aa6f6fd009622779907e4248b270477524646d66577c4224d86c13",
+      "title": "CVE-2026-73521 - gopcua opcua before 0.9.4 Uncontrolled Recursion via Nested DiagnosticInfo Decoding",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-73521",
+      "source": "CVEFeed",
+      "published": "2026-12-11T17:20:55+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-11T20:13:20.310485+00:00"
+    },
+    {
+      "id": "23f93a75417682c672202bc7fa86db2471247c7178e4a418f7a034e61e5a53b3",
+      "title": "CVE-2026-150266 - Bruno 3.3.0 before 4.4.0 GitHub Token Exposure via Git Clone Deep Link",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-150266",
+      "source": "CVEFeed",
+      "published": "2026-12-11T17:20:52+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-11T20:13:20.310485+00:00"
     }
   ],
   "health": {
