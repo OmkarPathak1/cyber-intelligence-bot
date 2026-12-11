@@ -303,7 +303,36 @@
     "21a5478e6905fd89b679592fcdf4ef5d7eaec9b6e06e718c3cd9016fc0ef961a": "2026-12-10T10:20:44.579026+00:00",
     "37d2927d0d8237573a14c7464723db51d43034c756ac582202d9a98c8bc4b1f2": "2026-12-10T10:20:44.579026+00:00",
     "dfc768aefd1c474599c52840415788874406fa0be5a4be488e8bd8ce39b34fd3": "2026-12-10T10:20:44.579026+00:00",
-    "35c3cef3576b1f692dfe3f92d70c26948baff9d387d3f81798466e1ec48723a2": "2026-12-10T10:20:44.579026+00:00"
+    "35c3cef3576b1f692dfe3f92d70c26948baff9d387d3f81798466e1ec48723a2": "2026-12-10T10:20:44.579026+00:00",
+    "kev:CVE-2026-136858": "2026-12-11T03:41:02.176998+00:00",
+    "kev:CVE-2026-147577": "2026-12-11T03:41:02.176998+00:00",
+    "kev:CVE-2026-0342": "2026-12-11T03:41:02.176998+00:00",
+    "kev:CVE-2026-105519": "2026-12-11T03:41:02.176998+00:00",
+    "bf2656941e54b76f62047a33cea428cda51d00fb93fa7de93ddb591a4bc79a2b": "2026-12-11T03:41:02.176998+00:00",
+    "9f343d9731d018caf1f982b99e331a5c2877333ea6d98ebcf1c93a3fc7b358ae": "2026-12-11T03:41:02.176998+00:00",
+    "70ccacc07d25ab87c971a074daedae0f2a8efdddf2abf6fdcc1fdc7d353f29dd": "2026-12-11T03:41:02.176998+00:00",
+    "3f9712d022f4a2ee47aabde92b9c6eed281d665cf903457fa7c5b3c2cf3fb016": "2026-12-11T03:41:02.176998+00:00",
+    "9c29151d73443fe3531a1fdec080c628f01207098abf16d758767c961f43c1d1": "2026-12-11T03:41:02.176998+00:00",
+    "4601a1591700f5b23116aa47f092441dd69d6232983f9ec7c50d2e178d36c4f1": "2026-12-11T03:41:02.176998+00:00",
+    "a7900bb06d9fab79cbda38dc45035b6effc010ea6e5df7967146e24d5ae9d5f3": "2026-12-11T03:41:02.176998+00:00",
+    "f94a3e3340382434617bc46508731918661c6d69f51b293f081cc6f222ecf186": "2026-12-11T03:41:02.176998+00:00",
+    "dd41c699ba1340c261816726911cd0f8816da168cf9d15140ab8df8b2c9bcd19": "2026-12-11T03:41:02.176998+00:00",
+    "e32b4c06464c381b9145608b7c1a1ebf93518dcabb52e059afc37ed28fc163c6": "2026-12-11T03:41:02.176998+00:00",
+    "223a31464b8748deffaec2c26767bfda62ec53852acd0cc6c339d07519caba58": "2026-12-11T03:41:02.176998+00:00",
+    "352fbbc99ab56653b13238be3f3b8c4c4fdcf96d9f1c578342a2ab14e0c2a1eb": "2026-12-11T03:41:02.176998+00:00",
+    "a6d5be25a5ab83289cb313796dcecd99b35e8fc4ba2fca843bc2185ddc1f4e36": "2026-12-11T03:41:02.176998+00:00",
+    "0a5593fcd27c48e4a1a72a3eaa60ab3c4e4bbac9ae641fde93b775a1954dd4d8": "2026-12-11T03:41:02.176998+00:00",
+    "6d9151017375ceb3e6f737fa5d90fa182152b73d56620ec60e4e7d549bd077aa": "2026-12-11T03:41:02.176998+00:00",
+    "4258754eedc1ca84971e217a72a319af4846b593661820ee983244e6706fa6a4": "2026-12-11T03:41:02.176998+00:00",
+    "d46b40fedade916dbd2d1f0a49b5892008f453f23104fa8e3c2a63e96c032d86": "2026-12-11T03:41:02.176998+00:00",
+    "589aaa252b55deac5efc546446dc528c4ad7f4f4906255ecefc9a6c6942f6aee": "2026-12-11T03:41:02.176998+00:00",
+    "5d5f25fce4ac04591c262cd51609292c09e97cd44737d1ce7ee309f248bd4050": "2026-12-11T03:41:02.176998+00:00",
+    "78184a07ad0814d5f65c429ce4c352fcce8259cf430df0d8f9e80664b34e4dab": "2026-12-11T03:41:02.176998+00:00",
+    "31f4553f14694463436818ce5bde76f690685bc640d5307b8d9583343e790891": "2026-12-11T03:41:02.176998+00:00",
+    "c0d91ec868b763089b53d1e772d925e98aac4e39de2fd41c19f618d3cdb49eda": "2026-12-11T03:41:02.176998+00:00",
+    "e20c9e834ef1c920364ee86177cda59c6d63b6d7f3e9a0ab92c97e08e67fc911": "2026-12-11T03:41:02.176998+00:00",
+    "48672aa4edcffb501c544c054975f093ef48446b57862aa48dfdc9751a3063b7": "2026-12-11T03:41:02.176998+00:00",
+    "b29f786483315b7c4bf94b3529aa9b7461ab4086614aabb6b749ef0a5d2cc3b4": "2026-12-11T03:41:02.176998+00:00"
   },
   "history": [
     {
@@ -3676,6 +3705,331 @@
         "Vendors"
       ],
       "delivered": "2026-12-10T10:20:44.579026+00:00"
+    },
+    {
+      "id": "kev:CVE-2026-136858",
+      "title": "CVE-2026-136858 — JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability (KEV added 2026-12-10)",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "source": "CISA KEV",
+      "published": null,
+      "tags": [
+        "CISAKEV",
+        "ActiveExploitation"
+      ],
+      "delivered": "2026-12-11T03:41:02.176998+00:00"
+    },
+    {
+      "id": "kev:CVE-2026-147577",
+      "title": "CVE-2026-147577 — Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability (KEV added 2026-12-10)",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "source": "CISA KEV",
+      "published": null,
+      "tags": [
+        "CISAKEV",
+        "ActiveExploitation"
+      ],
+      "delivered": "2026-12-11T03:41:02.176998+00:00"
+    },
+    {
+      "id": "kev:CVE-2026-0342",
+      "title": "CVE-2026-0342 — Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability (KEV added 2026-12-10)",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "source": "CISA KEV",
+      "published": null,
+      "tags": [
+        "CISAKEV",
+        "ActiveExploitation"
+      ],
+      "delivered": "2026-12-11T03:41:02.176998+00:00"
+    },
+    {
+      "id": "kev:CVE-2026-105519",
+      "title": "CVE-2026-105519 — Microsoft Windows Improper Resolution of Path Equivalence Vulnerability (KEV added 2026-12-10)",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "source": "CISA KEV",
+      "published": null,
+      "tags": [
+        "CISAKEV",
+        "ActiveExploitation"
+      ],
+      "delivered": "2026-12-11T03:41:02.176998+00:00"
+    },
+    {
+      "id": "bf2656941e54b76f62047a33cea428cda51d00fb93fa7de93ddb591a4bc79a2b",
+      "title": "Active Exploitation of Critical Vulnerability in Microsoft IIS and ASP.NET Framework (NemesIIS) - Cyber Security Agency of Singapore",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RRTd4RFl2T1BGVEtDdHU5YTJnbHpCa1cxSzNaLXRyZ1RxM1J5WnNvdi1TMXJraWlZX3R3TzZhOEw0dmRzTE5Tc1YzeFo3WFRFQXhoczVVNmlWYlAwc2lnaHBXWFhSaElPc19xdF9FX2hXQQ?oc=5",
+      "source": "Google News: NIST NVD vulnerability CVE",
+      "published": "2026-12-11T02:58:28+00:00",
+      "tags": [
+        "Vendors"
+      ],
+      "delivered": "2026-12-11T03:41:02.176998+00:00"
+    },
+    {
+      "id": "9f343d9731d018caf1f982b99e331a5c2877333ea6d98ebcf1c93a3fc7b358ae",
+      "title": "ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, (Fri, Dec 11th)",
+      "url": "https://isc.sans.edu/diary/rss/33606",
+      "source": "SANS ISC",
+      "published": "2026-12-11T02:00:03+00:00",
+      "tags": [
+        "CyberNews"
+      ],
+      "delivered": "2026-12-11T03:41:02.176998+00:00"
+    },
+    {
+      "id": "70ccacc07d25ab87c971a074daedae0f2a8efdddf2abf6fdcc1fdc7d353f29dd",
+      "title": "CVE-2026-57593 - HikCentral Professional Command Injection Vulnerability",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-57593",
+      "source": "CVEFeed",
+      "published": "2026-12-11T01:52:40+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-11T03:41:02.176998+00:00"
+    },
+    {
+      "id": "3f9712d022f4a2ee47aabde92b9c6eed281d665cf903457fa7c5b3c2cf3fb016",
+      "title": "CVE-2026-57592 - HikCentral Professional Access Control Vulnerability",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-57592",
+      "source": "CVEFeed",
+      "published": "2026-12-11T01:52:05+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-11T03:41:02.176998+00:00"
+    },
+    {
+      "id": "9c29151d73443fe3531a1fdec080c628f01207098abf16d758767c961f43c1d1",
+      "title": "CVE-2026-57591 - HikCentral Professional ISAPI Command Injection Vulnerability",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-57591",
+      "source": "CVEFeed",
+      "published": "2026-12-11T01:51:02+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-11T03:41:02.176998+00:00"
+    },
+    {
+      "id": "4601a1591700f5b23116aa47f092441dd69d6232983f9ec7c50d2e178d36c4f1",
+      "title": "Microsoft Releases Update to Address CVE-2026-105519",
+      "url": "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/",
+      "source": "Cisco Talos",
+      "published": "2026-12-11T01:30:30+00:00",
+      "tags": [
+        "Vulnerability",
+        "Vendors"
+      ],
+      "delivered": "2026-12-11T03:41:02.176998+00:00"
+    },
+    {
+      "id": "a7900bb06d9fab79cbda38dc45035b6effc010ea6e5df7967146e24d5ae9d5f3",
+      "title": "CVE-2026-123004 - CyberPower Systems PowerPanel Business Edition (PPBE) Path Traversal",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-123004",
+      "source": "CVEFeed",
+      "published": "2026-12-11T01:07:18+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-11T03:41:02.176998+00:00"
+    },
+    {
+      "id": "f94a3e3340382434617bc46508731918661c6d69f51b293f081cc6f222ecf186",
+      "title": "CVE-2026-120992 - CyberPower Systems PowerPanel Business Edition (PPBE) Unrestricted Upload of File with Dangerous Type",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-120992",
+      "source": "CVEFeed",
+      "published": "2026-12-11T01:04:22+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-11T03:41:02.176998+00:00"
+    },
+    {
+      "id": "dd41c699ba1340c261816726911cd0f8816da168cf9d15140ab8df8b2c9bcd19",
+      "title": "CVE-2026-18407 - node-wkhtmltopdf 0.3.0 through 0.4.0 command injection via shell parsing of option names",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-18407",
+      "source": "CVEFeed",
+      "published": "2026-12-11T00:17:22+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-11T03:41:02.176998+00:00"
+    },
+    {
+      "id": "e32b4c06464c381b9145608b7c1a1ebf93518dcabb52e059afc37ed28fc163c6",
+      "title": "CVE-2026-149991 - Ocelot through 25.0.3 IP Block List Bypass via IPv4-Mapped IPv6 Addresses",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-149991",
+      "source": "CVEFeed",
+      "published": "2026-12-11T00:17:21+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-11T03:41:02.176998+00:00"
+    },
+    {
+      "id": "223a31464b8748deffaec2c26767bfda62ec53852acd0cc6c339d07519caba58",
+      "title": "CVE-2026-149986 - Mailu before 2024.06.74 DKIM Private Key Disclosure via Unanchored API Location",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-149986",
+      "source": "CVEFeed",
+      "published": "2026-12-11T00:17:20+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-11T03:41:02.176998+00:00"
+    },
+    {
+      "id": "352fbbc99ab56653b13238be3f3b8c4c4fdcf96d9f1c578342a2ab14e0c2a1eb",
+      "title": "CVE-2026-149967 - Pangolin before 1.27.0 Incorrect Authorization via Cross-Organization Target Site Binding",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-149967",
+      "source": "CVEFeed",
+      "published": "2026-12-11T00:17:17+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-11T03:41:02.176998+00:00"
+    },
+    {
+      "id": "a6d5be25a5ab83289cb313796dcecd99b35e8fc4ba2fca843bc2185ddc1f4e36",
+      "title": "CVE-2026-149960 - Authorizer 2.4.0-rc.5 before 2.4.8 Cross-Organization Account Takeover via SCIM PATCH",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-149960",
+      "source": "CVEFeed",
+      "published": "2026-12-11T00:17:16+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-11T03:41:02.176998+00:00"
+    },
+    {
+      "id": "0a5593fcd27c48e4a1a72a3eaa60ab3c4e4bbac9ae641fde93b775a1954dd4d8",
+      "title": "CVE-2026-149959 - Kite before 0.19.0 Cross-Site WebSocket Hijacking via Missing Origin Validation",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-149959",
+      "source": "CVEFeed",
+      "published": "2026-12-11T00:17:15+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-11T03:41:02.176998+00:00"
+    },
+    {
+      "id": "6d9151017375ceb3e6f737fa5d90fa182152b73d56620ec60e4e7d549bd077aa",
+      "title": "CVE-2026-149958 - Exarch 0.2.4 before 0.8.0 Link Following via Pre-Existing Destination Symlink",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-149958",
+      "source": "CVEFeed",
+      "published": "2026-12-11T00:17:15+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-11T03:41:02.176998+00:00"
+    },
+    {
+      "id": "4258754eedc1ca84971e217a72a319af4846b593661820ee983244e6706fa6a4",
+      "title": "CVE-2026-149957 - VoidAuth 1.18.1 before 1.19.2 Infinite Loop via Negative BER Length in LDAP",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-149957",
+      "source": "CVEFeed",
+      "published": "2026-12-11T00:17:15+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-11T03:41:02.176998+00:00"
+    },
+    {
+      "id": "d46b40fedade916dbd2d1f0a49b5892008f453f23104fa8e3c2a63e96c032d86",
+      "title": "CVE-2026-149956 - aiortc before 1.17.0 Infinite Loop via Zero-Length SCTP Parameter",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-149956",
+      "source": "CVEFeed",
+      "published": "2026-12-11T00:17:15+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-11T03:41:02.176998+00:00"
+    },
+    {
+      "id": "589aaa252b55deac5efc546446dc528c4ad7f4f4906255ecefc9a6c6942f6aee",
+      "title": "CVE-2026-149952 - Pangolin 1.19.3 before 1.27.2 Missing Authorization via p-host Header in Browser Gateway",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-149952",
+      "source": "CVEFeed",
+      "published": "2026-12-11T00:17:14+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-11T03:41:02.176998+00:00"
+    },
+    {
+      "id": "5d5f25fce4ac04591c262cd51609292c09e97cd44737d1ce7ee309f248bd4050",
+      "title": "CVE-2026-134908 - Cirrus Link Solutions MQTT Engine module for Inductive Automation Ignition Use of Hard-coded Password",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-134908",
+      "source": "CVEFeed",
+      "published": "2026-12-11T00:15:37+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-11T03:41:02.176998+00:00"
+    },
+    {
+      "id": "78184a07ad0814d5f65c429ce4c352fcce8259cf430df0d8f9e80664b34e4dab",
+      "title": "CVE-2026-129747 - Cirrus Link Solutions MQTT Engine module for Inductive Automation Ignition Empty Password in Configuration File",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-129747",
+      "source": "CVEFeed",
+      "published": "2026-12-11T00:11:23+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-11T03:41:02.176998+00:00"
+    },
+    {
+      "id": "31f4553f14694463436818ce5bde76f690685bc640d5307b8d9583343e790891",
+      "title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
+      "url": "https://isc.sans.edu/diary/rss/33604",
+      "source": "SANS ISC",
+      "published": "2026-12-11T00:05:04+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-11T03:41:02.176998+00:00"
+    },
+    {
+      "id": "c0d91ec868b763089b53d1e772d925e98aac4e39de2fd41c19f618d3cdb49eda",
+      "title": "NemesiIIS Malware Upload, (Thu, Dec 10th)",
+      "url": "https://isc.sans.edu/diary/rss/33602",
+      "source": "SANS ISC",
+      "published": "2026-12-11T00:04:25+00:00",
+      "tags": [
+        "ThreatIntel",
+        "Vendors"
+      ],
+      "delivered": "2026-12-11T03:41:02.176998+00:00"
+    },
+    {
+      "id": "e20c9e834ef1c920364ee86177cda59c6d63b6d7f3e9a0ab92c97e08e67fc911",
+      "title": "CVE-2026-96779 - NewClaw: Dashboard UI password mode signs auth tokens with an empty HMAC key",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-96779",
+      "source": "CVEFeed",
+      "published": "2026-12-10T23:17:34+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-11T03:41:02.176998+00:00"
+    },
+    {
+      "id": "48672aa4edcffb501c544c054975f093ef48446b57862aa48dfdc9751a3063b7",
+      "title": "CVE-2026-86010 - Move Examples Gallery: Path traversal in examples file API routes",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-86010",
+      "source": "CVEFeed",
+      "published": "2026-12-10T23:17:33+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-11T03:41:02.176998+00:00"
+    },
+    {
+      "id": "b29f786483315b7c4bf94b3529aa9b7461ab4086614aabb6b749ef0a5d2cc3b4",
+      "title": "CVE-2026-85280 - go-openapi swag: Uncontrolled resource consumption via YAML anchor/alias expansion in YAMLToJSON (\"billion laughs\") (DoS)",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-85280",
+      "source": "CVEFeed",
+      "published": "2026-12-10T23:17:33+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-11T03:41:02.176998+00:00"
     }
   ],
   "health": {
@@ -5537,10 +5891,14 @@
     "CVE-2026-142748",
     "CVE-2026-145717",
     "CVE-2026-144435",
-    "CVE-2026-131530"
+    "CVE-2026-131530",
+    "CVE-2026-136858",
+    "CVE-2026-147577",
+    "CVE-2026-0342",
+    "CVE-2026-105519"
   ],
   "kev_initialized": true,
   "paused": false,
-  "digest": "2026-12-10",
+  "digest": "2026-12-11",
   "custom": {}
 }
