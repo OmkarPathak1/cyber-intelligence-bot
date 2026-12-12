@@ -357,7 +357,33 @@
     "0d851ef6775a994fe62996f5d4359bd9bae476a140a1053fe8d380fa42d47a73": "2026-12-11T20:13:20.310485+00:00",
     "bf2c074d5306b9dd69a820f5a988204f608eb8b80ea4252e2874548d643196b2": "2026-12-11T20:13:20.310485+00:00",
     "6d70cfd407aa6f6fd009622779907e4248b270477524646d66577c4224d86c13": "2026-12-11T20:13:20.310485+00:00",
-    "23f93a75417682c672202bc7fa86db2471247c7178e4a418f7a034e61e5a53b3": "2026-12-11T20:13:20.310485+00:00"
+    "23f93a75417682c672202bc7fa86db2471247c7178e4a418f7a034e61e5a53b3": "2026-12-11T20:13:20.310485+00:00",
+    "kev:CVE-2026-140097": "2026-12-12T10:37:08.437691+00:00",
+    "483f937385b5f7fd4d1c8c2382854e6b281c6bb4cf4a6f2953fb41835bfa3db7": "2026-12-12T10:37:08.437691+00:00",
+    "e3da77ab42768fbcca9928272eaeb1dcf9e0f7ae02748a1f2cce9f3289aa4526": "2026-12-12T10:37:08.437691+00:00",
+    "1522aea5f2ad1804d47fb3661078734198e44e1e3d179f3681b8134276530daa": "2026-12-12T10:37:08.437691+00:00",
+    "0a8c34c6397d42815936a688d4281950e092c6f82b053f515eb53c9aef2a0799": "2026-12-12T10:37:08.437691+00:00",
+    "d1218729cfe6d0942f9d86f209de3522ab2a62f27276b4e80242e465640f0909": "2026-12-12T10:37:08.437691+00:00",
+    "3a7ef88597cb59447ee25e969b7801990790c730fe0e1e664bb130f160478410": "2026-12-12T10:37:08.437691+00:00",
+    "45f23a0ffe48a921d3420c0ec3b7e6ac20e0cc2fb333ed8646f44cd97cbf3f2b": "2026-12-12T10:37:08.437691+00:00",
+    "f0db96701d128977930a8b5f3891c02c0481a2c72b3ae0bba0ab2fbb911d4805": "2026-12-12T10:37:08.437691+00:00",
+    "38c9e526f558168605f18f969732e8f4481e8abf792807191c767b5764cd77ad": "2026-12-12T10:37:08.437691+00:00",
+    "c04381d65e96a428677a315ef403a5e0cf61701c2d5a4f565ae4ace7cf6222b1": "2026-12-12T10:37:08.437691+00:00",
+    "ba42f92d9c9773e8530522d6abb928048387bedb9cb539fd33684107debfbb9e": "2026-12-12T10:37:08.437691+00:00",
+    "7bdf73daadac4543c814372be4390e3b740341b3e70cf34eefc410bdc06d233f": "2026-12-12T10:37:08.437691+00:00",
+    "984443e20c10dc2b5a5e0c7b5220f941c4668efa8bd51eb37a6fc783236bc3e1": "2026-12-12T10:37:08.437691+00:00",
+    "7633554826ce30955ed60719369c08fa8cc66496b690bff783847ebb06124555": "2026-12-12T10:37:08.437691+00:00",
+    "3f50c0d2dbb2e253a012af1642ee542d71b320e37591c3e711cfaff610231dd5": "2026-12-12T10:37:08.437691+00:00",
+    "e664e7359323aa4dc8a3eb41dda4b438c22292eafe68f7f8dfdf34b7bd8ca5a6": "2026-12-12T10:37:08.437691+00:00",
+    "26a8722a1bacd33b443cf61771fd7c21d360b19daac1e420a35ca6ccf0e78a78": "2026-12-12T10:37:08.437691+00:00",
+    "36351f77bcd4b88ef1f39e7230b0e00fdb85584db4ba35d03589d7e5a0911526": "2026-12-12T10:37:08.437691+00:00",
+    "1f1fc5472d2f27f0544f023db30ca38901b959ec3fb34b6f183d6db853781dd8": "2026-12-12T10:37:08.437691+00:00",
+    "f3740e1c793c972f70790b7a56bf792adc2c26057928eb60c44b240817e37b46": "2026-12-12T10:37:08.437691+00:00",
+    "e7e1b436922f242cdabd0326aac1b78efa80e8da316a11a578327aae97cba999": "2026-12-12T10:37:08.437691+00:00",
+    "8b86987500e0bdeb893641f433401e19a81b73fcba6663fe619d346b13d840e2": "2026-12-12T10:37:08.437691+00:00",
+    "efda1a89c196db12c989ba1a49b92d80a79079f03bbedafdc83fa5d8f679ea73": "2026-12-12T10:37:08.437691+00:00",
+    "d8aa281574c731280e783cec3debbd9a17245a55bb46e101c55545a033a78c2d": "2026-12-12T10:37:08.437691+00:00",
+    "4dbf7fcb6b5aecca698ac823220647372b344c55ce44caac11bd216cf5459916": "2026-12-12T10:37:08.437691+00:00"
   },
   "history": [
     {
@@ -4333,6 +4359,294 @@
         "Vulnerability"
       ],
       "delivered": "2026-12-11T20:13:20.310485+00:00"
+    },
+    {
+      "id": "kev:CVE-2026-140097",
+      "title": "CVE-2026-140097 — Vite Improper Encoding or Escaping of Output Vulnerability (KEV added 2026-12-11)",
+      "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "source": "CISA KEV",
+      "published": null,
+      "tags": [
+        "CISAKEV",
+        "ActiveExploitation"
+      ],
+      "delivered": "2026-12-12T10:37:08.437691+00:00"
+    },
+    {
+      "id": "483f937385b5f7fd4d1c8c2382854e6b281c6bb4cf4a6f2953fb41835bfa3db7",
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "source": "The Hacker News",
+      "published": "2026-12-12T10:10:06+00:00",
+      "tags": [
+        "Vendors"
+      ],
+      "delivered": "2026-12-12T10:37:08.437691+00:00"
+    },
+    {
+      "id": "e3da77ab42768fbcca9928272eaeb1dcf9e0f7ae02748a1f2cce9f3289aa4526",
+      "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+      "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+      "source": "SecurityWeek",
+      "published": "2026-12-12T10:06:50+00:00",
+      "tags": [
+        "CyberNews"
+      ],
+      "delivered": "2026-12-12T10:37:08.437691+00:00"
+    },
+    {
+      "id": "1522aea5f2ad1804d47fb3661078734198e44e1e3d179f3681b8134276530daa",
+      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "source": "The Hacker News",
+      "published": "2026-12-12T09:44:28+00:00",
+      "tags": [
+        "ThreatIntel",
+        "Vendors"
+      ],
+      "delivered": "2026-12-12T10:37:08.437691+00:00"
+    },
+    {
+      "id": "0a8c34c6397d42815936a688d4281950e092c6f82b053f515eb53c9aef2a0799",
+      "title": "German Police Seize Chaos Ransomware Leak Sites, Link Group to BlackSuit - UrduPoint",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdFZuR0s0Ulg5T3NjMnE0VDdreU5ZNW5wczZzMWpBOUNINGdpWkhjRDVsa05nNml3WVdDNFJNZDVnM0p2RnBJSG1vQW1SYkttUGQ2Vl9XT1ZKRjk1Qlh6LUpiTEJFclRIREdlUXF1REM0QzBBcnBaNWZoelhwZFlVTXVNQ2pLc1BONUJZYUZUWko0eE8yakRPeEJ1SWlfSXZEWVJZVjFfZzhCNkJMcmtkNnFDSzJ0ODVibW5RdzlSTzI0V05tQ0htZUYzSXM2WHhtWGRmanRfTGNaZw?oc=5",
+      "source": "Google News: cybersecurity data breach ransomware",
+      "published": "2026-12-12T09:30:01+00:00",
+      "tags": [
+        "Breach"
+      ],
+      "delivered": "2026-12-12T10:37:08.437691+00:00"
+    },
+    {
+      "id": "d1218729cfe6d0942f9d86f209de3522ab2a62f27276b4e80242e465640f0909",
+      "title": "CVE-2026-150287 - Imou LC-TA4D RTSP OPTIONS Header resource consumption",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-150287",
+      "source": "CVEFeed",
+      "published": "2026-12-12T07:17:43+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-12T10:37:08.437691+00:00"
+    },
+    {
+      "id": "3a7ef88597cb59447ee25e969b7801990790c730fe0e1e664bb130f160478410",
+      "title": "CVE-2026-148824 - AliNext <= 3.7.6 - Unauthenticated Local File Inclusion via 'controller' Parameter",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-148824",
+      "source": "CVEFeed",
+      "published": "2026-12-12T04:17:29+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-12T10:37:08.437691+00:00"
+    },
+    {
+      "id": "45f23a0ffe48a921d3420c0ec3b7e6ac20e0cc2fb333ed8646f44cd97cbf3f2b",
+      "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+      "source": "Microsoft Security",
+      "published": "2026-12-12T03:20:24+00:00",
+      "tags": [
+        "Vendors"
+      ],
+      "delivered": "2026-12-12T10:37:08.437691+00:00"
+    },
+    {
+      "id": "f0db96701d128977930a8b5f3891c02c0481a2c72b3ae0bba0ab2fbb911d4805",
+      "title": "Exchange Zero-Day, AI Attacks, and Mega-Breaches Define the Week - eSecurity Planet",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSzBEOUdtZExScENfWGtUaktZTWt0WUxtbGtXMHVTWlFZcW1pb2w2QnpLWHpsR1c3YXpqME1SS0JVYV9WRFlaU2pNbnlwSjNEQmRGQ1h1ajFKVlNXQkc1REI4TDZiQzc0cS01TEd5RGpDalQ4N1RHbmRlQXJmQjQ2bWdLcVpfTXNqQ2xDdXAzNUh4YS1YcWVNTkpubGlDTGlzNmUtQkNSQnVpLWs0Qm5R?oc=5",
+      "source": "Google News: cybersecurity zero-day actively exploited",
+      "published": "2026-12-12T02:35:35+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-12T10:37:08.437691+00:00"
+    },
+    {
+      "id": "38c9e526f558168605f18f969732e8f4481e8abf792807191c767b5764cd77ad",
+      "title": "CVE-2026-150516 - Hacdias WebDAV 5.14.2 before 5.15.1 Authorization Bypass via Path Rule Shadowing",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-150516",
+      "source": "CVEFeed",
+      "published": "2026-12-12T01:17:12+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-12T10:37:08.437691+00:00"
+    },
+    {
+      "id": "c04381d65e96a428677a315ef403a5e0cf61701c2d5a4f565ae4ace7cf6222b1",
+      "title": "CVE-2026-150515 - Hacdias WebDAV before 5.14.2 Authorization Bypass via Dot Segments",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-150515",
+      "source": "CVEFeed",
+      "published": "2026-12-12T01:17:12+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-12T10:37:08.437691+00:00"
+    },
+    {
+      "id": "ba42f92d9c9773e8530522d6abb928048387bedb9cb539fd33684107debfbb9e",
+      "title": "CVE-2026-150514 - Wollomatic socket-proxy 1.8.0 before 1.13.0 Bind Mount Restriction Bypass via -allowbindmountfrom",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-150514",
+      "source": "CVEFeed",
+      "published": "2026-12-12T01:17:12+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-12T10:37:08.437691+00:00"
+    },
+    {
+      "id": "7bdf73daadac4543c814372be4390e3b740341b3e70cf34eefc410bdc06d233f",
+      "title": "CVE-2026-150513 - Luzifer nginx-sso before 0.27.8 Incorrect Authorization via ACL Group Deny Ordering",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-150513",
+      "source": "CVEFeed",
+      "published": "2026-12-12T01:17:11+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-12T10:37:08.437691+00:00"
+    },
+    {
+      "id": "984443e20c10dc2b5a5e0c7b5220f941c4668efa8bd51eb37a6fc783236bc3e1",
+      "title": "CVE-2026-150511 - Wiki.js 3.0.0 before 3.3.1 RCE via Git Storage Symlink Following",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-150511",
+      "source": "CVEFeed",
+      "published": "2026-12-12T01:17:11+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-12T10:37:08.437691+00:00"
+    },
+    {
+      "id": "7633554826ce30955ed60719369c08fa8cc66496b690bff783847ebb06124555",
+      "title": "CVE-2026-150505 - Cockpit CMS before 2.14.2 Unrestricted File Upload via Assets Extension Blocklist",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-150505",
+      "source": "CVEFeed",
+      "published": "2026-12-12T01:17:10+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-12T10:37:08.437691+00:00"
+    },
+    {
+      "id": "3f50c0d2dbb2e253a012af1642ee542d71b320e37591c3e711cfaff610231dd5",
+      "title": "CVE-2026-150504 - Wizarr 2025.7.5 before 2026.12.0 Authentication Bypass via /complete-2fa Passkey",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-150504",
+      "source": "CVEFeed",
+      "published": "2026-12-12T01:17:10+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-12T10:37:08.437691+00:00"
+    },
+    {
+      "id": "e664e7359323aa4dc8a3eb41dda4b438c22292eafe68f7f8dfdf34b7bd8ca5a6",
+      "title": "CVE-2026-150139 - Gstreamer1-plugins-good: gstreamer1-plugins-good: integer overflow leading to an out-of-bounds write in the iir equalizer plugins",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-150139",
+      "source": "CVEFeed",
+      "published": "2026-12-12T01:17:10+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-12T10:37:08.437691+00:00"
+    },
+    {
+      "id": "26a8722a1bacd33b443cf61771fd7c21d360b19daac1e420a35ca6ccf0e78a78",
+      "title": "CVE-2026-150496 - Openshift-lightspeed/lightspeed-rhel9-operator: openshift-lightspeed/lightspeed-agentic-rhel9-operator: lightspeed-operator: potential privilege escalation due to olmv0 rbac role aggregation",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-150496",
+      "source": "CVEFeed",
+      "published": "2026-12-12T00:17:54+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-12T10:37:08.437691+00:00"
+    },
+    {
+      "id": "36351f77bcd4b88ef1f39e7230b0e00fdb85584db4ba35d03589d7e5a0911526",
+      "title": "CVE-2026-150494 - Rhoai/odh-rhel9-operator: rhods-operator: potential privilege escalation due to olmv0 rbac role aggregation",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-150494",
+      "source": "CVEFeed",
+      "published": "2026-12-12T00:17:53+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-12T10:37:08.437691+00:00"
+    },
+    {
+      "id": "1f1fc5472d2f27f0544f023db30ca38901b959ec3fb34b6f183d6db853781dd8",
+      "title": "CVE-2026-63488 - OpenAM: Pre-authentication LDAP injection (certificate authentication)",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-63488",
+      "source": "CVEFeed",
+      "published": "2026-12-11T23:17:55+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-12T10:37:08.437691+00:00"
+    },
+    {
+      "id": "f3740e1c793c972f70790b7a56bf792adc2c26057928eb60c44b240817e37b46",
+      "title": "CVE-2026-62261 - OpenAM: Groovy script sandbox escape leads to authenticated RCE",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-62261",
+      "source": "CVEFeed",
+      "published": "2026-12-11T23:17:53+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-12T10:37:08.437691+00:00"
+    },
+    {
+      "id": "e7e1b436922f242cdabd0326aac1b78efa80e8da316a11a578327aae97cba999",
+      "title": "CVE-2026-150286 - Imou LC-TA4D RTSP OPTION Request resource consumption",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-150286",
+      "source": "CVEFeed",
+      "published": "2026-12-11T23:17:50+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-12T10:37:08.437691+00:00"
+    },
+    {
+      "id": "8b86987500e0bdeb893641f433401e19a81b73fcba6663fe619d346b13d840e2",
+      "title": "CVE-2026-150285 - Imou LC-TA4D RTSP Request Header resource consumption",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-150285",
+      "source": "CVEFeed",
+      "published": "2026-12-11T23:17:50+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-12T10:37:08.437691+00:00"
+    },
+    {
+      "id": "efda1a89c196db12c989ba1a49b92d80a79079f03bbedafdc83fa5d8f679ea73",
+      "title": "CVE-2026-102348 - NextCRM: Server-Side Request Forgery (SSRF) in nextcrm-app",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-102348",
+      "source": "CVEFeed",
+      "published": "2026-12-11T23:17:48+00:00",
+      "tags": [
+        "Vulnerability"
+      ],
+      "delivered": "2026-12-12T10:37:08.437691+00:00"
+    },
+    {
+      "id": "d8aa281574c731280e783cec3debbd9a17245a55bb46e101c55545a033a78c2d",
+      "title": "Illinois Cybersecurity — Public Networks Hit by Ransomware Attacks - The Korea Daily",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKWnBYZzZ1cTdvUXZINVViUFpnTngtbl95NkdwV0xzOWRQZ2IwTlJnS0xyOVZJYS1TaURuV3Q0cm9YNkxzSy1seFotbXNHUUsyMkdwVkg5bHJRckdBUjUyN0RKLVF5R202YTV6d0pxa2xJUXVFMVFPNQ?oc=5",
+      "source": "Google News: cybersecurity data breach ransomware",
+      "published": "2026-12-11T22:45:30+00:00",
+      "tags": [
+        "Breach"
+      ],
+      "delivered": "2026-12-12T10:37:08.437691+00:00"
+    },
+    {
+      "id": "4dbf7fcb6b5aecca698ac823220647372b344c55ce44caac11bd216cf5459916",
+      "title": "Who hacked Deloitte? The firm hasn't said, but a ransomware group claimed an attack in October - Nacionale",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTXFoZWZRTXdzMnpvNWthU2dJM0wyUGpjS3R4QVJVXzJDTDhBeldqazEwRXlFc3Q2eFFPN0FOLXdCdmgxUXplaGh0dDk4a2FDYmhXbU1DQTY1SW1uZGNQRVFzWk5veDhRbmptTVJSSlc1NDlXQmh6UWQtc2tPeEZKdEg4MFN6M3dsUGtlN2dSV2JJOWpubVB2UU1PQ3VBVkRRc3hhMjln?oc=5",
+      "source": "Google News: cybersecurity data breach ransomware",
+      "published": "2026-12-11T22:31:27+00:00",
+      "tags": [
+        "Breach"
+      ],
+      "delivered": "2026-12-12T10:37:08.437691+00:00"
     }
   ],
   "health": {
@@ -6198,10 +6512,11 @@
     "CVE-2026-136858",
     "CVE-2026-147577",
     "CVE-2026-0342",
-    "CVE-2026-105519"
+    "CVE-2026-105519",
+    "CVE-2026-140097"
   ],
   "kev_initialized": true,
   "paused": false,
-  "digest": "2026-12-11",
+  "digest": "2026-12-12",
   "custom": {}
 }
